@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>4.2 Calidad de Software — EGEL Plus ISOFT</title>
+  <link rel="stylesheet" href="../../css/styles.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a class="nav-brand" href="../../index.html">EGEL Plus ISOFT</a>
+    <button class="hamburger" onclick="toggleMenu()" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-links" id="navLinks">
+      <a href="../../index.html">Inicio</a>
+      <a href="index.html">Gestión</a>
+      <a href="1-tiempos-costos-riesgo.html">Tiempos</a>
+      <a href="3-metodologias.html">Metodologías</a>
+    </div>
+  </div>
+</nav>
+
+<div class="hero" style="background:linear-gradient(135deg,#1a3a5c 0%,#c0392b 100%);">
+  <nav class="breadcrumb">
+    <a href="../../index.html">Inicio</a> ›
+    <a href="index.html">Área 4 · Gestión</a> ›
+    <span>4.2 Calidad de Software</span>
+  </nav>
+  <h1>4.2 · Calidad de Software</h1>
+  <p>Modelos de calidad, métricas, CMMI e inspecciones</p>
+  <div class="badge-row">
+    <span class="badge">10 reactivos en el examen</span>
+    <span class="badge">33.3% del Área 4</span>
+  </div>
+</div>
+
+<div class="container">
+
+  <section id="contenido">
+    <h2>Contenido</h2>
+
+    <h3>ISO/IEC 25010 — Modelo de calidad SQuaRE</h3>
+    <div class="card" style="overflow-x:auto;margin-bottom:1rem;">
+      <table style="width:100%;border-collapse:collapse;font-size:.88rem;">
+        <thead>
+          <tr style="background:var(--primary);color:#fff;">
+            <th style="padding:.5rem .7rem;">Característica</th>
+            <th style="padding:.5rem .7rem;">Descripción breve</th>
+            <th style="padding:.5rem .7rem;">Subcaracterísticas clave</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom:1px solid var(--border);">
+            <td style="padding:.5rem .7rem;font-weight:700;">Adecuación funcional</td>
+            <td style="padding:.5rem .7rem;">Qué tanto el software provee las funciones especificadas</td>
+            <td style="padding:.5rem .7rem;">Completitud, corrección, pertinencia</td>
+          </tr>
+          <tr style="border-bottom:1px solid var(--border);">
+            <td style="padding:.5rem .7rem;font-weight:700;">Eficiencia de desempeño</td>
+            <td style="padding:.5rem .7rem;">Rendimiento relativo a los recursos usados</td>
+            <td style="padding:.5rem .7rem;">Comportamiento temporal, uso de recursos, capacidad</td>
+          </tr>
+          <tr style="border-bottom:1px solid var(--border);">
+            <td style="padding:.5rem .7rem;font-weight:700;">Compatibilidad</td>
+            <td style="padding:.5rem .7rem;">Capacidad de intercambiar información con otros sistemas</td>
+            <td style="padding:.5rem .7rem;">Coexistencia, interoperabilidad</td>
+          </tr>
+          <tr style="border-bottom:1px solid var(--border);">
+            <td style="padding:.5rem .7rem;font-weight:700;">Usabilidad</td>
+            <td style="padding:.5rem .7rem;">Facilidad de uso por usuarios específicos</td>
+            <td style="padding:.5rem .7rem;">Aprendizaje, operabilidad, protección contra errores</td>
+          </tr>
+          <tr style="border-bottom:1px solid var(--border);">
+            <td style="padding:.5rem .7rem;font-weight:700;">Confiabilidad</td>
+            <td style="padding:.5rem .7rem;">Capacidad de funcionar bajo condiciones especificadas</td>
+            <td style="padding:.5rem .7rem;">Madurez, disponibilidad, tolerancia a fallos, recuperabilidad</td>
+          </tr>
+          <tr style="border-bottom:1px solid var(--border);">
+            <td style="padding:.5rem .7rem;font-weight:700;">Seguridad</td>
+            <td style="padding:.5rem .7rem;">Protección de información y datos</td>
+            <td style="padding:.5rem .7rem;">Confidencialidad, integridad, no repudio, autenticidad</td>
+          </tr>
+          <tr style="border-bottom:1px solid var(--border);">
+            <td style="padding:.5rem .7rem;font-weight:700;">Mantenibilidad</td>
+            <td style="padding:.5rem .7rem;">Facilidad de modificación para corregir, mejorar o adaptar</td>
+            <td style="padding:.5rem .7rem;">Modularidad, reusabilidad, analizabilidad, modificabilidad, comprobabilidad</td>
+          </tr>
+          <tr>
+            <td style="padding:.5rem .7rem;font-weight:700;">Portabilidad</td>
+            <td style="padding:.5rem .7rem;">Capacidad de trasladarse a otro entorno</td>
+            <td style="padding:.5rem .7rem;">Adaptabilidad, instalabilidad, reemplazabilidad</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>QA vs. QC</h3>
+    <div class="two-col">
+      <div class="card">
+        <h4 style="color:var(--primary);">QA — Quality Assurance (Aseguramiento)</h4>
+        <ul style="padding-left:1.1rem;line-height:1.9;">
+          <li>Orientado al <strong>proceso</strong></li>
+          <li>Preventivo: evita que los defectos ocurran</li>
+          <li>Mejora el proceso de desarrollo</li>
+          <li>Auditorías, revisiones de proceso, estándares</li>
+          <li>Involucra a todo el equipo</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h4 style="color:var(--primary);">QC — Quality Control (Control)</h4>
+        <ul style="padding-left:1.1rem;line-height:1.9;">
+          <li>Orientado al <strong>producto</strong></li>
+          <li>Detectivo: encuentra defectos en el producto</li>
+          <li>Verifica que el producto cumple los requerimientos</li>
+          <li>Pruebas, inspecciones, revisiones de código</li>
+          <li>Equipo de QA / testers</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3 style="margin-top:1.5rem;">CMMI — Capability Maturity Model Integration</h3>
+    <div class="card" style="overflow-x:auto;">
+      <table style="width:100%;border-collapse:collapse;font-size:.88rem;">
+        <thead>
+          <tr style="background:var(--primary);color:#fff;">
+            <th style="padding:.5rem .7rem;text-align:center;">Nivel</th>
+            <th style="padding:.5rem .7rem;">Nombre</th>
+            <th style="padding:.5rem .7rem;">Descripción</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom:1px solid var(--border);">
+            <td style="padding:.5rem .7rem;text-align:center;font-weight:700;">1</td>
+            <td style="padding:.5rem .7rem;font-weight:700;">Inicial</td>
+            <td style="padding:.5rem .7rem;">Procesos impredecibles, caóticos; depende de héroes individuales</td>
+          </tr>
+          <tr style="border-bottom:1px solid var(--border);">
+            <td style="padding:.5rem .7rem;text-align:center;font-weight:700;">2</td>
+            <td style="padding:.5rem .7rem;font-weight:700;">Gestionado</td>
+            <td style="padding:.5rem .7rem;">Procesos planificados y ejecutados según política; gestionados para proyectos individuales</td>
+          </tr>
+          <tr style="border-bottom:1px solid var(--border);">
+            <td style="padding:.5rem .7rem;text-align:center;font-weight:700;">3</td>
+            <td style="padding:.5rem .7rem;font-weight:700;">Definido</td>
+            <td style="padding:.5rem .7rem;">Procesos bien caracterizados y definidos para la organización; hay un proceso estándar</td>
+          </tr>
+          <tr style="border-bottom:1px solid var(--border);">
+            <td style="padding:.5rem .7rem;text-align:center;font-weight:700;">4</td>
+            <td style="padding:.5rem .7rem;font-weight:700;">Gestionado cuantitativamente</td>
+            <td style="padding:.5rem .7rem;">Medición sistemática del proceso y producto; control estadístico del proceso</td>
+          </tr>
+          <tr>
+            <td style="padding:.5rem .7rem;text-align:center;font-weight:700;">5</td>
+            <td style="padding:.5rem .7rem;font-weight:700;">Optimizando</td>
+            <td style="padding:.5rem .7rem;">Mejora continua del proceso basada en comprensión cuantitativa; gestión de innovación</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 style="margin-top:1.5rem;">Métricas de calidad</h3>
+    <div class="two-col">
+      <div class="card">
+        <h4 style="color:var(--primary);">Complejidad ciclomática (McCabe)</h4>
+        <p>Mide el número de caminos independientes en el código: <em>CC = E − N + 2P</em></p>
+        <p>Donde E = aristas, N = nodos, P = componentes conectados.</p>
+        <p><strong>Guía:</strong> CC ≤ 10 = bajo riesgo; CC 11-20 = riesgo moderado; CC > 20 = alto riesgo.</p>
+      </div>
+      <div class="card">
+        <h4 style="color:var(--primary);">Otras métricas clave</h4>
+        <ul style="padding-left:1.1rem;line-height:1.9;">
+          <li><strong>Densidad de defectos:</strong> defectos / KLOC</li>
+          <li><strong>MTBF:</strong> tiempo medio entre fallos</li>
+          <li><strong>MTTR:</strong> tiempo medio de reparación</li>
+          <li><strong>Cobertura de pruebas:</strong> % código ejercido por pruebas</li>
+          <li><strong>Deuda técnica:</strong> costo de refactorizar decisiones de diseño subóptimas</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Práctica -->
+  <section id="practica">
+    <h2>Práctica <span id="quiz-score"></span></h2>
+
+    <div class="quiz-card" id="qca1">
+      <p class="question-text"><strong>1.</strong> Una organización tiene procesos definidos y estandarizados para toda la empresa, pero aún no realiza medición sistemática ni control estadístico de sus procesos. ¿En qué nivel CMMI se encuentra?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'qca1','incorrect','Nivel 2 (Gestionado) implica que los procesos se gestionan por proyecto, pero no están estandarizados para toda la organización.')">A) Nivel 2 — Gestionado</button>
+        <button class="option-btn" onclick="answer(this,'qca1','correct','Correcto. Nivel 3 (Definido) implica que los procesos están estandarizados para toda la organización (no solo por proyecto), pero aún no hay control estadístico sistemático.')">B) Nivel 3 — Definido</button>
+        <button class="option-btn" onclick="answer(this,'qca1','incorrect','Nivel 4 (Gestionado cuantitativamente) requiere control estadístico de los procesos, que la descripción no menciona.')">C) Nivel 4 — Gestionado cuantitativamente</button>
+        <button class="option-btn" onclick="answer(this,'qca1','incorrect','Nivel 5 (Optimizando) requiere mejora continua basada en datos cuantitativos; la descripción no indica esto.')">D) Nivel 5 — Optimizando</button>
+      </div>
+      <div class="feedback-box" id="fb-qca1"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('qca1')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="qca2">
+      <p class="question-text"><strong>2.</strong> Según ISO/IEC 25010, ¿qué característica de calidad describe la capacidad del software para ser transferido y ejecutarse correctamente en otro sistema operativo?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'qca2','incorrect','La mantenibilidad se refiere a la facilidad de modificar el software; no a trasladarlo entre entornos.')">A) Mantenibilidad</button>
+        <button class="option-btn" onclick="answer(this,'qca2','incorrect','La compatibilidad describe la capacidad de coexistir e interoperar con otros sistemas en el mismo entorno.')">B) Compatibilidad</button>
+        <button class="option-btn" onclick="answer(this,'qca2','correct','Correcto. La Portabilidad (ISO 25010) describe la capacidad del software para ser trasladado de un entorno a otro (diferente SO, hardware, etc.) con mínimas modificaciones.')">C) Portabilidad</button>
+        <button class="option-btn" onclick="answer(this,'qca2','incorrect','La confiabilidad describe la capacidad del software de funcionar correctamente bajo condiciones específicas; no de trasladarse entre plataformas.')">D) Confiabilidad</button>
+      </div>
+      <div class="feedback-box" id="fb-qca2"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('qca2')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="qca3">
+      <p class="question-text"><strong>3.</strong> Un equipo de calidad realiza auditorías al proceso de desarrollo para asegurarse de que sigan los estándares definidos. Esto corresponde a:</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'qca3','incorrect','QC (Quality Control) verifica el producto resultante mediante pruebas e inspecciones; no el proceso.')">A) QC (Quality Control)</button>
+        <button class="option-btn" onclick="answer(this,'qca3','correct','Correcto. QA (Quality Assurance) está orientado al proceso: mediante auditorías y estándares, previene defectos garantizando que el proceso sea correcto.')">B) QA (Quality Assurance)</button>
+        <button class="option-btn" onclick="answer(this,'qca3','incorrect','Las pruebas de aceptación son un tipo de QC que verifica si el producto cumple los criterios del cliente.')">C) Pruebas de aceptación</button>
+        <button class="option-btn" onclick="answer(this,'qca3','incorrect','La revisión de código es una actividad de QC sobre el producto (el código), no sobre el proceso.')">D) Revisión de código</button>
+      </div>
+      <div class="feedback-box" id="fb-qca3"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('qca3')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="qca4">
+      <p class="question-text"><strong>4.</strong> La métrica de calidad que mide el número de caminos de ejecución independientes en un módulo de código es:</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'qca4','incorrect','La densidad de defectos mide defectos por unidad de código (KLOC); no caminos de ejecución.')">A) Densidad de defectos</button>
+        <button class="option-btn" onclick="answer(this,'qca4','incorrect','El MTBF mide el tiempo medio entre fallos del sistema en producción.')">B) MTBF (Mean Time Between Failures)</button>
+        <button class="option-btn" onclick="answer(this,'qca4','correct','Correcto. La complejidad ciclomática de McCabe cuenta el número de caminos de ejecución independientes en el grafo de control de flujo del código.')">C) Complejidad ciclomática (McCabe)</button>
+        <button class="option-btn" onclick="answer(this,'qca4','incorrect','La cobertura de código mide qué porcentaje del código es ejercido por las pruebas; no los caminos posibles.')">D) Cobertura de código</button>
+      </div>
+      <div class="feedback-box" id="fb-qca4"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('qca4')">Reintentar</button>
+    </div>
+
+  </section>
+
+  <div class="page-nav">
+    <a href="1-tiempos-costos-riesgo.html" class="btn btn-secondary">← 4.1 Tiempos y Riesgo</a>
+    <a href="3-metodologias.html" class="btn btn-primary">4.3 Metodologías →</a>
+  </div>
+
+</div>
+
+<script src="../../js/quiz.js"></script>
+</body>
+</html>

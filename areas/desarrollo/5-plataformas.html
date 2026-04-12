@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>3.5 Plataformas de Desarrollo — EGEL Plus ISOFT</title>
+  <link rel="stylesheet" href="../../css/styles.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a class="nav-brand" href="../../index.html">EGEL Plus ISOFT</a>
+    <button class="hamburger" onclick="toggleMenu()" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-links" id="navLinks">
+      <a href="../../index.html">Inicio</a>
+      <a href="index.html">Desarrollo</a>
+      <a href="4-gestion-datos.html">Datos</a>
+      <a href="../gestion/index.html">Gestión</a>
+    </div>
+  </div>
+</nav>
+
+<div class="hero" style="background:linear-gradient(135deg,#1a3a5c 0%,#6c3483 100%);">
+  <nav class="breadcrumb">
+    <a href="../../index.html">Inicio</a> ›
+    <a href="index.html">Área 3 · Desarrollo</a> ›
+    <span>3.5 Plataformas de Desarrollo</span>
+  </nav>
+  <h1>3.5 · Plataformas de Desarrollo</h1>
+  <p>Web, móvil, escritorio, embebido y cloud</p>
+  <div class="badge-row">
+    <span class="badge">10 reactivos en el examen</span>
+    <span class="badge">20.4% del Área 3</span>
+  </div>
+</div>
+
+<div class="container">
+
+  <section id="contenido">
+    <h2>Contenido</h2>
+
+    <div class="tabs" style="margin-bottom:1.5rem;">
+      <button class="tab-btn active" onclick="showTab('tab-web')">Web</button>
+      <button class="tab-btn" onclick="showTab('tab-movil')">Móvil</button>
+      <button class="tab-btn" onclick="showTab('tab-cloud')">Cloud</button>
+      <button class="tab-btn" onclick="showTab('tab-embebido')">Embebido</button>
+    </div>
+
+    <div id="tab-web" class="tab-content active">
+      <h3>Desarrollo Web</h3>
+      <div class="two-col">
+        <div class="card">
+          <h4 style="color:var(--primary);">Frontend</h4>
+          <ul style="padding-left:1.1rem;line-height:1.9;">
+            <li><strong>Tecnologías base:</strong> HTML5, CSS3, JavaScript / TypeScript</li>
+            <li><strong>Frameworks:</strong> React (biblioteca), Vue (progresivo), Angular (framework completo)</li>
+            <li><strong>SPA:</strong> Single Page Application — toda la UI carga una vez; routing en el cliente</li>
+            <li><strong>SSR:</strong> Server-Side Rendering — HTML generado en el servidor (Next.js, Nuxt)</li>
+            <li><strong>SSG:</strong> Static Site Generation — HTML pre-generado en build (Gatsby, Astro)</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h4 style="color:var(--primary);">Backend y APIs</h4>
+          <ul style="padding-left:1.1rem;line-height:1.9;">
+            <li><strong>REST:</strong> arquitectura sin estado, basada en recursos y verbos HTTP (GET, POST, PUT, DELETE)</li>
+            <li><strong>GraphQL:</strong> el cliente especifica exactamente qué datos necesita; un solo endpoint</li>
+            <li><strong>Frameworks:</strong> Node.js/Express, Django (Python), Spring Boot (Java), Laravel (PHP)</li>
+            <li><strong>Autenticación:</strong> JWT (JSON Web Tokens), OAuth 2.0, OpenID Connect</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div id="tab-movil" class="tab-content">
+      <h3>Desarrollo Móvil</h3>
+      <div class="three-col">
+        <div class="card">
+          <h4 style="color:var(--primary);">Android</h4>
+          <ul style="padding-left:1.1rem;line-height:1.8;">
+            <li>Lenguajes: Kotlin (preferido), Java</li>
+            <li>IDE: Android Studio</li>
+            <li>UI: Jetpack Compose (declarativo) o XML</li>
+            <li>Distribución: Google Play Store</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h4 style="color:var(--primary);">iOS</h4>
+          <ul style="padding-left:1.1rem;line-height:1.8;">
+            <li>Lenguajes: Swift (preferido), Objective-C</li>
+            <li>IDE: Xcode</li>
+            <li>UI: SwiftUI (declarativo) o UIKit</li>
+            <li>Distribución: App Store</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h4 style="color:var(--primary);">Multiplataforma</h4>
+          <ul style="padding-left:1.1rem;line-height:1.8;">
+            <li><strong>Flutter</strong> (Google): Dart; rendimiento nativo; un codebase</li>
+            <li><strong>React Native</strong> (Meta): JS/TS; componentes nativos</li>
+            <li><strong>Xamarin/.NET MAUI</strong> (Microsoft): C#</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div id="tab-cloud" class="tab-content">
+      <h3>Cloud y Modelos de Servicio</h3>
+      <div class="three-col">
+        <div class="card">
+          <h4 style="color:var(--primary);">IaaS</h4>
+          <p><strong>Infrastructure as a Service</strong></p>
+          <p>El proveedor gestiona: hardware, red, virtualización.</p>
+          <p>El usuario gestiona: SO, middleware, runtime, datos, aplicación.</p>
+          <p><em>Ej: AWS EC2, Azure VMs, Google Compute Engine</em></p>
+        </div>
+        <div class="card">
+          <h4 style="color:var(--primary);">PaaS</h4>
+          <p><strong>Platform as a Service</strong></p>
+          <p>El proveedor gestiona: hasta el runtime inclusive.</p>
+          <p>El usuario solo gestiona: datos y aplicación.</p>
+          <p><em>Ej: Google App Engine, Heroku, Azure App Service</em></p>
+        </div>
+        <div class="card">
+          <h4 style="color:var(--primary);">SaaS</h4>
+          <p><strong>Software as a Service</strong></p>
+          <p>El proveedor gestiona todo el stack.</p>
+          <p>El usuario solo consume la aplicación via navegador/API.</p>
+          <p><em>Ej: Gmail, Salesforce, Microsoft 365, Slack</em></p>
+        </div>
+      </div>
+      <div class="card" style="margin-top:1rem;">
+        <h4 style="color:var(--primary);">Serverless</h4>
+        <p>El desarrollador despliega funciones individuales sin administrar servidores. El proveedor escala automáticamente y cobra solo por ejecución.</p>
+        <ul style="padding-left:1.2rem;line-height:1.9;">
+          <li><strong>AWS Lambda:</strong> funciones en Python, Node.js, Java, Go, etc.</li>
+          <li><strong>Azure Functions:</strong> integración con servicios Azure</li>
+          <li><strong>Google Cloud Functions / Cloud Run:</strong> contenedores o funciones</li>
+        </ul>
+      </div>
+    </div>
+
+    <div id="tab-embebido" class="tab-content">
+      <h3>Sistemas Embebidos e IoT</h3>
+      <div class="two-col">
+        <div class="card">
+          <h4 style="color:var(--primary);">Características</h4>
+          <ul style="padding-left:1.1rem;line-height:1.9;">
+            <li>Recursos limitados (ROM, RAM, CPU, energía)</li>
+            <li>Lenguajes: C, C++, ensamblador; MicroPython en microcontroladores más capaces</li>
+            <li>Sin SO o con RTOS (Real-Time Operating System): FreeRTOS, Zephyr, VxWorks</li>
+            <li>Tiempos de respuesta deterministas (soft o hard real-time)</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h4 style="color:var(--primary);">Protocolos IoT</h4>
+          <ul style="padding-left:1.1rem;line-height:1.9;">
+            <li><strong>MQTT:</strong> protocolo pub/sub ligero para IoT (bajo ancho de banda)</li>
+            <li><strong>CoAP:</strong> HTTP simplificado para dispositivos con recursos muy limitados</li>
+            <li><strong>HTTP/REST:</strong> para dispositivos con más recursos</li>
+            <li><strong>Zigbee / Z-Wave:</strong> protocolos de red de malla de baja potencia</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- Práctica -->
+  <section id="practica">
+    <h2>Práctica <span id="quiz-score"></span></h2>
+
+    <div class="quiz-card" id="qpl1">
+      <p class="question-text"><strong>1.</strong> Un equipo quiere crear una aplicación móvil que funcione en iOS y Android usando un solo codebase, con rendimiento cercano al nativo. Google desarrolló esta herramienta. ¿Cuál es?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'qpl1','incorrect','React Native es desarrollado por Meta (Facebook), no por Google; además usa JavaScript/TypeScript.')">A) React Native</button>
+        <button class="option-btn" onclick="answer(this,'qpl1','correct','Correcto. Flutter es el framework multiplataforma de Google que usa el lenguaje Dart y compila a código nativo, ofreciendo alto rendimiento en iOS y Android con un solo codebase.')">B) Flutter</button>
+        <button class="option-btn" onclick="answer(this,'qpl1','incorrect','Xamarin es de Microsoft y usa C#; fue reemplazado por .NET MAUI.')">C) Xamarin</button>
+        <button class="option-btn" onclick="answer(this,'qpl1','incorrect','Kotlin es el lenguaje preferido para Android nativo, no un framework multiplataforma.')">D) Kotlin</button>
+      </div>
+      <div class="feedback-box" id="fb-qpl1"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('qpl1')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="qpl2">
+      <p class="question-text"><strong>2.</strong> En el modelo de servicio cloud donde el proveedor gestiona el SO, el middleware y el runtime, y el desarrollador solo sube su código y gestiona los datos, se denomina:</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'qpl2','incorrect','En IaaS el usuario gestiona también el SO, middleware y runtime; solo el hardware es gestionado por el proveedor.')">A) IaaS (Infrastructure as a Service)</button>
+        <button class="option-btn" onclick="answer(this,'qpl2','correct','Correcto. PaaS gestiona toda la infraestructura hasta el runtime; el desarrollador solo sube su código y gestiona los datos y la aplicación.')">B) PaaS (Platform as a Service)</button>
+        <button class="option-btn" onclick="answer(this,'qpl2','incorrect','En SaaS el proveedor gestiona todo incluyendo la aplicación; el usuario solo la consume.')">C) SaaS (Software as a Service)</button>
+        <button class="option-btn" onclick="answer(this,'qpl2','incorrect','FaaS (Functions as a Service) es el modelo serverless; el usuario sube funciones individuales, no una aplicación completa.')">D) FaaS (Functions as a Service)</button>
+      </div>
+      <div class="feedback-box" id="fb-qpl2"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('qpl2')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="qpl3">
+      <p class="question-text"><strong>3.</strong> Una arquitectura web donde cliente y servidor están completamente separados, la comunicación es sin estado (cada request contiene toda la información necesaria) y se accede a recursos mediante URIs y verbos HTTP, corresponde a:</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'qpl3','incorrect','GraphQL usa un solo endpoint y permite al cliente especificar qué datos necesita; no es sin estado por definición.')">A) GraphQL</button>
+        <button class="option-btn" onclick="answer(this,'qpl3','correct','Correcto. REST (Representational State Transfer) es una arquitectura sin estado, basada en recursos identificados por URIs y verbos HTTP estándar (GET, POST, PUT, DELETE, PATCH).')">B) REST</button>
+        <button class="option-btn" onclick="answer(this,'qpl3','incorrect','WebSockets mantiene una conexión persistente con estado; no es sin estado.')">C) WebSockets</button>
+        <button class="option-btn" onclick="answer(this,'qpl3','incorrect','SOAP es un protocolo de mensajería XML con estrictas especificaciones; no es la arquitectura REST.')">D) SOAP</button>
+      </div>
+      <div class="feedback-box" id="fb-qpl3"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('qpl3')">Reintentar</button>
+    </div>
+
+  </section>
+
+  <div class="page-nav">
+    <a href="4-gestion-datos.html" class="btn btn-secondary">← 3.4 Gestión de Datos</a>
+    <a href="../gestion/index.html" class="btn btn-primary">Área 4 · Gestión →</a>
+  </div>
+
+</div>
+
+<script src="../../js/quiz.js"></script>
+</body>
+</html>

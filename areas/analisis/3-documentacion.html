@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>1.3 Documentación de Requerimientos — EGEL Plus ISOFT</title>
+  <link rel="stylesheet" href="../../css/styles.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a class="nav-brand" href="../../index.html">EGEL Plus ISOFT</a>
+    <button class="hamburger" onclick="toggleMenu()" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-links" id="navLinks">
+      <a href="../../index.html">Inicio</a>
+      <a href="index.html">Análisis</a>
+      <a href="1-tipos-requerimientos.html">Tipos</a>
+      <a href="2-tecnicas-obtencion.html">Obtención</a>
+    </div>
+  </div>
+</nav>
+
+<div class="hero" style="background:linear-gradient(135deg,#1a3a5c 0%,#2e86c1 100%);">
+  <nav class="breadcrumb">
+    <a href="../../index.html">Inicio</a> ›
+    <a href="index.html">Área 1 · Análisis</a> ›
+    <span>1.3 Documentación de Requerimientos</span>
+  </nav>
+  <h1>1.3 · Documentación de Requerimientos</h1>
+  <p>SRS, Casos de Uso, Historias de Usuario, DFD y modelos UML</p>
+  <div class="badge-row">
+    <span class="badge">10 reactivos en el examen</span>
+    <span class="badge">32.3% del Área 1</span>
+  </div>
+</div>
+
+<div class="container">
+
+  <section id="contenido">
+    <h2>Contenido</h2>
+
+    <h3>SRS — Software Requirements Specification (IEEE 830 / ISO/IEC/IEEE 29148)</h3>
+    <div class="card">
+      <p>El SRS es el <strong>documento maestro de requerimientos</strong>. Define qué debe hacer el sistema sin prescribir cómo implementarlo.</p>
+      <p><strong>Estructura típica (IEEE 830):</strong></p>
+      <ol style="padding-left:1.2rem;line-height:1.9;">
+        <li>Introducción (propósito, alcance, definiciones, referencias)</li>
+        <li>Descripción general del sistema (perspectiva, funciones, usuarios, restricciones)</li>
+        <li>Requerimientos específicos (funcionales por caso de uso, no funcionales, de interfaz)</li>
+        <li>Apéndices y modelos de soporte (diagramas, glosario)</li>
+      </ol>
+      <p><strong>Atributos de calidad del SRS:</strong> correcto, no ambiguo, completo, consistente, clasificado por importancia, verificable, modificable y trazable.</p>
+    </div>
+
+    <h3 style="margin-top:1.5rem;">Casos de Uso (UML)</h3>
+    <div class="two-col">
+      <div class="card">
+        <h4 style="color:var(--primary);">Elementos del diagrama</h4>
+        <ul style="margin:.4rem 0;padding-left:1.1rem;line-height:1.9;">
+          <li><strong>Actor:</strong> entidad externa que interactúa con el sistema (persona, otro sistema)</li>
+          <li><strong>Caso de uso:</strong> funcionalidad que aporta valor a un actor (óvalo)</li>
+          <li><strong>Relaciones:</strong> asociación, &lt;&lt;include&gt;&gt;, &lt;&lt;extend&gt;&gt;, herencia de actor</li>
+          <li><strong>Límite del sistema:</strong> rectángulo que engloba los casos de uso</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h4 style="color:var(--primary);">Estructura de la especificación</h4>
+        <ol style="margin:.4rem 0;padding-left:1.1rem;line-height:1.9;">
+          <li>Nombre del caso de uso</li>
+          <li>Actor(es) primario y secundario</li>
+          <li>Precondición</li>
+          <li>Flujo básico (pasos del escenario exitoso)</li>
+          <li>Flujos alternativos y de excepción</li>
+          <li>Postcondición</li>
+        </ol>
+      </div>
+    </div>
+
+    <h3 style="margin-top:1.5rem;">Historias de Usuario</h3>
+    <div class="card">
+      <p><strong>Formato estándar:</strong> <em>"Como [rol], quiero [funcionalidad] para [beneficio]."</em></p>
+      <p><strong>Criterios INVEST</strong> (una buena Historia de Usuario debe ser):</p>
+      <ul style="margin:.4rem 0;padding-left:1.2rem;line-height:1.9;">
+        <li><strong>I</strong>ndependiente — no depende de otra HU para implementarse</li>
+        <li><strong>N</strong>egociable — el detalle se negocia entre PO y equipo</li>
+        <li><strong>V</strong>aliosa — aporta valor al usuario o al negocio</li>
+        <li><strong>E</strong>stimable — el equipo puede estimar su esfuerzo</li>
+        <li><strong>S</strong>mall — cabe en un sprint (o menor)</li>
+        <li><strong>T</strong>estable — tiene criterios de aceptación verificables</li>
+      </ul>
+    </div>
+
+    <h3 style="margin-top:1.5rem;">DFD — Diagrama de Flujo de Datos</h3>
+    <div class="card">
+      <p>Modela el flujo de información a través del sistema. Cuatro elementos:</p>
+      <ul style="margin:.4rem 0;padding-left:1.2rem;line-height:1.9;">
+        <li><strong>Entidad externa:</strong> origen o destino de datos fuera del sistema (rectángulo)</li>
+        <li><strong>Proceso:</strong> transforma o manipula datos (círculo/rectángulo redondeado)</li>
+        <li><strong>Flujo de datos:</strong> datos en movimiento (flecha con etiqueta)</li>
+        <li><strong>Almacén de datos:</strong> datos en reposo (dos líneas paralelas)</li>
+      </ul>
+      <p>Niveles: Nivel 0 (diagrama de contexto) → Nivel 1 (principales procesos) → Nivel 2 (descomposición detallada).</p>
+    </div>
+
+    <h3 style="margin-top:1.5rem;">Diagramas UML relevantes para requerimientos</h3>
+    <div class="card" style="overflow-x:auto;">
+      <table style="width:100%;border-collapse:collapse;font-size:.88rem;">
+        <thead>
+          <tr style="background:var(--primary);color:#fff;">
+            <th style="padding:.5rem .7rem;">Diagrama</th>
+            <th style="padding:.5rem .7rem;">Propósito</th>
+            <th style="padding:.5rem .7rem;">Cuándo usarlo</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom:1px solid var(--border);">
+            <td style="padding:.5rem .7rem;font-weight:700;">Casos de Uso</td>
+            <td style="padding:.5rem .7rem;">Qué hace el sistema desde perspectiva del actor</td>
+            <td style="padding:.5rem .7rem;">Elicitación y validación con el cliente</td>
+          </tr>
+          <tr style="border-bottom:1px solid var(--border);">
+            <td style="padding:.5rem .7rem;font-weight:700;">Secuencia</td>
+            <td style="padding:.5rem .7rem;">Interacciones con orden temporal entre objetos/actores</td>
+            <td style="padding:.5rem .7rem;">Documentar flujos de un caso de uso con mensajes</td>
+          </tr>
+          <tr style="border-bottom:1px solid var(--border);">
+            <td style="padding:.5rem .7rem;font-weight:700;">Actividad</td>
+            <td style="padding:.5rem .7rem;">Flujo de control/trabajo con bifurcaciones y paralelismo</td>
+            <td style="padding:.5rem .7rem;">Modelar procesos de negocio y flujos alternativos</td>
+          </tr>
+          <tr>
+            <td style="padding:.5rem .7rem;font-weight:700;">Estado</td>
+            <td style="padding:.5rem .7rem;">Ciclo de vida de un objeto con sus transiciones</td>
+            <td style="padding:.5rem .7rem;">Entidades con comportamiento dependiente del estado</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- Recursos -->
+  <section id="recursos">
+    <h2>Recursos Bibliográficos</h2>
+
+    <div class="resource-block">
+      <div class="resource-header">
+        <span class="resource-type-badge libro">Libro</span>
+        <strong>Booch, G., Rumbaugh, J. y Jacobson, I. (2005). <em>The unified modeling language user guide</em> (2a ed.). Addison-Wesley.</strong>
+      </div>
+      <p>Referencia estándar para UML. Caps. 16–18 cubren los diagramas de casos de uso, secuencia y actividad aplicados a la documentación de requerimientos.</p>
+    </div>
+
+    <div class="resource-block">
+      <div class="resource-header">
+        <span class="resource-type-badge web">Recurso web</span>
+        <strong>TenStep Latinoamérica (2010). <em>Técnicas de estimación.</em> Blog Proyectum.</strong>
+      </div>
+      <div class="resource-summary">
+        <h4>Resumen del recurso</h4>
+        <p>El artículo clasifica las principales técnicas de estimación de proyectos software en dos enfoques: <strong>top-down</strong> (estiman el proyecto como un todo a partir de datos históricos o analogía) y <strong>bottom-up</strong> (estiman componente por componente y suman). Las técnicas descritas incluyen estimación <strong>análoga</strong> (comparar con proyectos similares anteriores), <strong>paramétrica</strong> (modelos matemáticos como COCOMO), estimación por <strong>juicio de experto</strong> y la técnica <strong>Delphi</strong> (rondas iterativas de consulta anónima a expertos hasta llegar a consenso). Se destaca que la documentación de requerimientos de calidad es el insumo crítico para cualquier técnica de estimación precisa.</p>
+      </div>
+      <div class="resource-questions">
+        <h4>Preguntas derivadas del recurso</h4>
+
+        <div class="quiz-card" id="rq3-1">
+          <p class="question-text"><strong>RQ 3.1.</strong> Según TenStep (2010), ¿qué técnica de estimación usa modelos matemáticos con parámetros del proyecto (líneas de código, puntos de función) para calcular el esfuerzo?</p>
+          <div class="options">
+            <button class="option-btn" onclick="answer(this,'rq3-1','incorrect','La estimación análoga compara con proyectos históricos similares; no usa fórmulas matemáticas.')">A) Estimación análoga</button>
+            <button class="option-btn" onclick="answer(this,'rq3-1','correct','Correcto. La estimación paramétrica usa modelos matemáticos calibrados (ej. COCOMO: E = a×KLOC^b) para calcular el esfuerzo con base en métricas del proyecto.')">B) Estimación paramétrica</button>
+            <button class="option-btn" onclick="answer(this,'rq3-1','incorrect','El juicio de experto es subjetivo y se basa en la experiencia, no en fórmulas.')">C) Juicio de experto</button>
+            <button class="option-btn" onclick="answer(this,'rq3-1','incorrect','Delphi es un proceso iterativo de consulta anónima a expertos, no un modelo matemático.')">D) Técnica Delphi</button>
+          </div>
+          <div class="feedback-box" id="fb-rq3-1"></div>
+          <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('rq3-1')">Reintentar</button>
+        </div>
+
+        <div class="quiz-card" id="rq3-2">
+          <p class="question-text"><strong>RQ 3.2.</strong> La técnica de estimación que consulta a varios expertos de forma anónima en rondas iterativas hasta llegar a consenso se denomina:</p>
+          <div class="options">
+            <button class="option-btn" onclick="answer(this,'rq3-2','incorrect','Planning Poker es similar en espíritu pero se hace cara a cara con el equipo de desarrollo, no de forma anónima ni con múltiples rondas de expertos externos.')">A) Planning Poker</button>
+            <button class="option-btn" onclick="answer(this,'rq3-2','incorrect','La estimación análoga usa proyectos históricos como referencia, no consultas anónimas a expertos.')">B) Estimación análoga</button>
+            <button class="option-btn" onclick="answer(this,'rq3-2','correct','Correcto. La técnica Delphi busca consenso mediante rondas iterativas de consulta anónima, evitando el sesgo de la opinión dominante.')">C) Técnica Delphi</button>
+            <button class="option-btn" onclick="answer(this,'rq3-2','incorrect','COCOMO es un modelo matemático paramétrico de estimación de costo/esfuerzo, no un proceso de consulta a expertos.')">D) COCOMO</button>
+          </div>
+          <div class="feedback-box" id="fb-rq3-2"></div>
+          <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('rq3-2')">Reintentar</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Práctica -->
+  <section id="practica">
+    <h2>Práctica <span id="quiz-score"></span></h2>
+
+    <div class="quiz-card" id="q3-1">
+      <p class="question-text"><strong>1.</strong> ¿Qué documento estándar reúne todos los requerimientos del sistema — funcionales y no funcionales — en forma estandarizada (IEEE 830)?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q3-1','incorrect','Un DFD muestra el flujo de datos; no documenta requerimientos de manera integral.')">A) DFD (Diagrama de Flujo de Datos)</button>
+        <button class="option-btn" onclick="answer(this,'q3-1','correct','Correcto. El SRS (Software Requirements Specification), definido por IEEE 830 / ISO/IEC 29148, es el documento estándar que consolida todos los requerimientos del sistema.')">B) SRS (Software Requirements Specification)</button>
+        <button class="option-btn" onclick="answer(this,'q3-1','incorrect','El diagrama de casos de uso modela la interacción actor-sistema; es un artefacto de análisis, no el documento completo de requerimientos.')">C) Diagrama de casos de uso</button>
+        <button class="option-btn" onclick="answer(this,'q3-1','incorrect','El product backlog es un artefacto ágil (Scrum) que lista historias de usuario, no un documento formal de requerimientos.')">D) Product Backlog</button>
+      </div>
+      <div class="feedback-box" id="fb-q3-1"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q3-1')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q3-2">
+      <p class="question-text"><strong>2.</strong> Un diagrama UML debe representar la secuencia temporal de mensajes entre el objeto "CarritoDeCompras" y el objeto "SistemaDePrecios" durante la operación de actualizar el total. ¿Qué tipo de diagrama se debe usar?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q3-2','incorrect','El diagrama de clases muestra la estructura estática (atributos, métodos, relaciones); no refleja el orden temporal de mensajes.')">A) Diagrama de clases</button>
+        <button class="option-btn" onclick="answer(this,'q3-2','correct','Correcto. El diagrama de secuencia UML muestra la interacción entre objetos con énfasis en el orden temporal de los mensajes.')">B) Diagrama de secuencia</button>
+        <button class="option-btn" onclick="answer(this,'q3-2','incorrect','El diagrama de actividad modela flujos de control y procesos de negocio, no la interacción temporal entre objetos.')">C) Diagrama de actividad</button>
+        <button class="option-btn" onclick="answer(this,'q3-2','incorrect','El diagrama de casos de uso muestra la relación actor-funcionalidad, no el intercambio de mensajes entre objetos.')">D) Diagrama de casos de uso</button>
+      </div>
+      <div class="feedback-box" id="fb-q3-2"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q3-2')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q3-3">
+      <p class="question-text"><strong>3.</strong> ¿Cuál de los siguientes es un artefacto ágil que describe una funcionalidad desde la perspectiva del usuario, con criterios de aceptación verificables?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q3-3','incorrect','El SRS es un documento formal de metodologías tradicionales, no un artefacto ágil.')">A) SRS</button>
+        <button class="option-btn" onclick="answer(this,'q3-3','correct','Correcto. La Historia de Usuario ("Como [rol], quiero [función] para [beneficio]") es el artefacto ágil estándar con criterios de aceptación verificables.')">B) Historia de Usuario</button>
+        <button class="option-btn" onclick="answer(this,'q3-3','incorrect','El caso de uso describe interacciones actor-sistema de forma más detallada; es propio de RUP/UML, no específicamente ágil.')">C) Caso de uso UML</button>
+        <button class="option-btn" onclick="answer(this,'q3-3','incorrect','Un DFD modela flujos de datos, no funcionalidades desde la perspectiva del usuario.')">D) DFD nivel 0</button>
+      </div>
+      <div class="feedback-box" id="fb-q3-3"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q3-3')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q3-4">
+      <p class="question-text"><strong>4.</strong> Ordene los elementos de la especificación de un Caso de Uso en la secuencia correcta:</p>
+      <p style="margin:.5rem 0;font-size:.9rem;color:var(--muted);">1-Flujo básico &nbsp; 2-Nombre del CU &nbsp; 3-Postcondición &nbsp; 4-Actor &nbsp; 5-Precondición</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q3-4','incorrect','El flujo básico no va antes del nombre y del actor.')">A) 1 → 2 → 4 → 5 → 3</button>
+        <button class="option-btn" onclick="answer(this,'q3-4','correct','Correcto. La secuencia es: Nombre → Actor → Precondición → Flujo básico → Postcondición (2→4→5→1→3).')">B) 2 → 4 → 5 → 1 → 3</button>
+        <button class="option-btn" onclick="answer(this,'q3-4','incorrect','La precondición debe definirse antes del flujo, no al final.')">C) 2 → 4 → 1 → 3 → 5</button>
+        <button class="option-btn" onclick="answer(this,'q3-4','incorrect','El actor no es lo primero que se especifica en un Caso de Uso.')">D) 4 → 2 → 1 → 5 → 3</button>
+      </div>
+      <div class="feedback-box" id="fb-q3-4"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q3-4')">Reintentar</button>
+    </div>
+
+  </section>
+
+  <div class="page-nav">
+    <a href="2-tecnicas-obtencion.html" class="btn btn-secondary">← 1.2 Técnicas de Obtención</a>
+    <a href="../diseno/index.html" class="btn btn-primary">Área 2 · Diseño →</a>
+  </div>
+
+</div>
+
+<script src="../../js/quiz.js"></script>
+</body>
+</html>

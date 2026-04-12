@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>3.3 Entornos de Desarrollo — EGEL Plus ISOFT</title>
+  <link rel="stylesheet" href="../../css/styles.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a class="nav-brand" href="../../index.html">EGEL Plus ISOFT</a>
+    <button class="hamburger" onclick="toggleMenu()" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-links" id="navLinks">
+      <a href="../../index.html">Inicio</a>
+      <a href="index.html">Desarrollo</a>
+      <a href="2-paradigmas.html">Paradigmas</a>
+      <a href="4-gestion-datos.html">Datos</a>
+    </div>
+  </div>
+</nav>
+
+<div class="hero" style="background:linear-gradient(135deg,#1a3a5c 0%,#6c3483 100%);">
+  <nav class="breadcrumb">
+    <a href="../../index.html">Inicio</a> ›
+    <a href="index.html">Área 3 · Desarrollo</a> ›
+    <span>3.3 Entornos de Desarrollo</span>
+  </nav>
+  <h1>3.3 · Entornos de Desarrollo</h1>
+  <p>IDEs, Git, CI/CD, Docker/Kubernetes y pruebas de software</p>
+  <div class="badge-row">
+    <span class="badge">10 reactivos en el examen</span>
+    <span class="badge">20.4% del Área 3</span>
+  </div>
+</div>
+
+<div class="container">
+
+  <section id="contenido">
+    <h2>Contenido</h2>
+
+    <div class="tabs" style="margin-bottom:1.5rem;">
+      <button class="tab-btn active" onclick="showTab('tab-git')">Git y Flujos</button>
+      <button class="tab-btn" onclick="showTab('tab-cicd')">CI/CD</button>
+      <button class="tab-btn" onclick="showTab('tab-docker')">Docker y K8s</button>
+      <button class="tab-btn" onclick="showTab('tab-pruebas')">Pruebas</button>
+    </div>
+
+    <div id="tab-git" class="tab-content active">
+      <h3>Git — control de versiones</h3>
+      <div class="two-col">
+        <div class="card">
+          <h4 style="color:var(--primary);">Comandos y conceptos clave</h4>
+          <ul style="margin:.4rem 0;padding-left:1.1rem;line-height:1.9;">
+            <li><strong>branch:</strong> línea de desarrollo independiente</li>
+            <li><strong>merge:</strong> integra dos branches; crea un commit de fusión</li>
+            <li><strong>rebase:</strong> reaplica commits sobre otra base; reescribe el historial (historial lineal)</li>
+            <li><strong>cherry-pick:</strong> aplica un commit específico a otra branch</li>
+            <li><strong>pull request (PR):</strong> solicitud de revisión y fusión de código</li>
+            <li><strong>stash:</strong> guarda cambios temporalmente sin commitear</li>
+          </ul>
+          <p style="margin-top:.5rem;padding:.5rem;background:#f0f4f8;border-radius:.3rem;font-size:.85rem;"><strong>merge vs rebase:</strong> merge preserva el historial completo (ideal para branches públicas); rebase crea un historial lineal (ideal para branches personales antes de PR).</p>
+        </div>
+        <div class="card">
+          <h4 style="color:var(--primary);">Flujos de trabajo</h4>
+          <p><strong>Gitflow:</strong></p>
+          <ul style="padding-left:1.1rem;line-height:1.8;font-size:.9rem;">
+            <li><code>main</code> — código en producción</li>
+            <li><code>develop</code> — integración continua</li>
+            <li><code>feature/*</code> — nuevas funcionalidades</li>
+            <li><code>release/*</code> — preparación de versión</li>
+            <li><code>hotfix/*</code> — correcciones urgentes en producción</li>
+          </ul>
+          <p style="margin-top:.8rem;"><strong>Trunk-Based Development:</strong> todos los desarrolladores integran en <code>main</code> con frecuencia (diaria); favorece CI/CD.</p>
+        </div>
+      </div>
+    </div>
+
+    <div id="tab-cicd" class="tab-content">
+      <h3>Integración y Entrega Continua (CI/CD)</h3>
+      <div class="card" style="margin-bottom:1rem;">
+        <h4 style="color:var(--primary);">CI — Integración Continua</h4>
+        <p>Cada commit dispara automáticamente: lint + análisis estático → build → pruebas unitarias e integración. El objetivo es detectar errores rápidamente.</p>
+      </div>
+      <div class="card" style="margin-bottom:1rem;">
+        <h4 style="color:var(--primary);">CD — Entrega/Despliegue Continuo</h4>
+        <p><strong>Entrega continua (Continuous Delivery):</strong> el artefacto construido y probado está siempre listo para desplegarse a producción (requiere aprobación manual).</p>
+        <p><strong>Despliegue continuo (Continuous Deployment):</strong> el despliegue a producción es completamente automático sin intervención humana.</p>
+      </div>
+      <div class="card">
+        <h4 style="color:var(--primary);">Herramientas</h4>
+        <ul style="padding-left:1.1rem;line-height:1.9;">
+          <li><strong>Jenkins:</strong> servidor CI/CD open-source, altamente configurable con plugins</li>
+          <li><strong>GitHub Actions:</strong> flujos de trabajo definidos en YAML dentro del repositorio</li>
+          <li><strong>GitLab CI:</strong> integrado nativamente en GitLab; pipeline definido en <code>.gitlab-ci.yml</code></li>
+          <li><strong>CircleCI, Travis CI:</strong> servicios en la nube para pipelines</li>
+        </ul>
+      </div>
+    </div>
+
+    <div id="tab-docker" class="tab-content">
+      <h3>Contenedores — Docker y Kubernetes</h3>
+      <div class="two-col">
+        <div class="card">
+          <h4 style="color:var(--primary);">Docker</h4>
+          <ul style="padding-left:1.1rem;line-height:1.9;">
+            <li><strong>Imagen:</strong> plantilla inmutable con el SO, dependencias y la app</li>
+            <li><strong>Contenedor:</strong> instancia en ejecución de una imagen</li>
+            <li><strong>Dockerfile:</strong> script que define cómo construir la imagen</li>
+            <li><strong>docker-compose:</strong> orquesta múltiples contenedores en desarrollo local</li>
+            <li><strong>Registry:</strong> repositorio de imágenes (Docker Hub, ECR, GCR)</li>
+          </ul>
+          <p style="margin-top:.5rem;"><strong>Comando clave:</strong> <code>docker build -t nombre:tag .</code></p>
+        </div>
+        <div class="card">
+          <h4 style="color:var(--primary);">Kubernetes (K8s)</h4>
+          <ul style="padding-left:1.1rem;line-height:1.9;">
+            <li><strong>Pod:</strong> unidad mínima de despliegue (uno o más contenedores)</li>
+            <li><strong>Deployment:</strong> gestiona réplicas y actualizaciones de pods</li>
+            <li><strong>Service:</strong> expone pods a la red (interno o externo)</li>
+            <li><strong>Namespace:</strong> aislamiento lógico de recursos dentro del clúster</li>
+            <li><strong>ConfigMap / Secret:</strong> gestión de configuración y credenciales</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div id="tab-pruebas" class="tab-content">
+      <h3>Pruebas de Software</h3>
+      <div class="card" style="overflow-x:auto;margin-bottom:1rem;">
+        <table style="width:100%;border-collapse:collapse;font-size:.88rem;">
+          <thead>
+            <tr style="background:var(--primary);color:#fff;">
+              <th style="padding:.5rem .7rem;">Tipo</th>
+              <th style="padding:.5rem .7rem;">Alcance</th>
+              <th style="padding:.5rem .7rem;">Herramientas</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="border-bottom:1px solid var(--border);">
+              <td style="padding:.5rem .7rem;font-weight:700;">Unitarias</td>
+              <td style="padding:.5rem .7rem;">Una función o clase aislada (con mocks para dependencias)</td>
+              <td style="padding:.5rem .7rem;">JUnit, pytest, Jest, NUnit</td>
+            </tr>
+            <tr style="border-bottom:1px solid var(--border);">
+              <td style="padding:.5rem .7rem;font-weight:700;">Integración</td>
+              <td style="padding:.5rem .7rem;">Interacción entre componentes reales (sin mocks de dependencias externas)</td>
+              <td style="padding:.5rem .7rem;">TestContainers, Postman, REST Assured</td>
+            </tr>
+            <tr style="border-bottom:1px solid var(--border);">
+              <td style="padding:.5rem .7rem;font-weight:700;">Sistema</td>
+              <td style="padding:.5rem .7rem;">El sistema completo contra sus requerimientos</td>
+              <td style="padding:.5rem .7rem;">Selenium, Cypress, Playwright</td>
+            </tr>
+            <tr style="border-bottom:1px solid var(--border);">
+              <td style="padding:.5rem .7rem;font-weight:700;">Aceptación (BDD)</td>
+              <td style="padding:.5rem .7rem;">Criterios de aceptación del negocio; escritos en Gherkin (Given-When-Then)</td>
+              <td style="padding:.5rem .7rem;">Cucumber, Behave, SpecFlow</td>
+            </tr>
+            <tr>
+              <td style="padding:.5rem .7rem;font-weight:700;">End-to-End (E2E)</td>
+              <td style="padding:.5rem .7rem;">Flujos completos de usuario a través de toda la aplicación</td>
+              <td style="padding:.5rem .7rem;">Cypress, Playwright, Selenium</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="two-col">
+        <div class="card">
+          <h4 style="color:var(--primary);">TDD — Test-Driven Development</h4>
+          <p>Ciclo: <strong>Red → Green → Refactor</strong></p>
+          <ol style="padding-left:1.1rem;line-height:1.8;">
+            <li>Escribir una prueba que falle (Red)</li>
+            <li>Implementar el mínimo código para que pase (Green)</li>
+            <li>Refactorizar sin romper las pruebas (Refactor)</li>
+          </ol>
+        </div>
+        <div class="card">
+          <h4 style="color:var(--primary);">Cobertura de código</h4>
+          <p>Porcentaje del código ejercido por las pruebas. Tipos:</p>
+          <ul style="padding-left:1.1rem;line-height:1.8;">
+            <li><strong>Cobertura de líneas:</strong> líneas ejecutadas / total</li>
+            <li><strong>Cobertura de ramas:</strong> ramas (if/else) cubiertas</li>
+            <li><strong>Cobertura de condiciones:</strong> cada condición booleana</li>
+          </ul>
+          <p>Meta típica: ≥ 80% de cobertura de líneas.</p>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- Práctica -->
+  <section id="practica">
+    <h2>Práctica <span id="quiz-score"></span></h2>
+
+    <div class="quiz-card" id="qe1">
+      <p class="question-text"><strong>1.</strong> Una herramienta que, en cada push al repositorio, ejecuta automáticamente las pruebas, construye el artefacto y lo despliega a un entorno de staging, se denomina:</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'qe1','incorrect','Un IDE es el entorno de desarrollo local; no ejecuta pipelines automáticos en el repositorio.')">A) IDE</button>
+        <button class="option-btn" onclick="answer(this,'qe1','incorrect','Un gestor de dependencias (Maven, npm) administra librerías; no ejecuta pipelines de prueba y despliegue.')">B) Gestor de dependencias</button>
+        <button class="option-btn" onclick="answer(this,'qe1','correct','Correcto. Un pipeline de CI/CD (ej: GitHub Actions, Jenkins) automatiza el ciclo build → test → deploy en cada commit o push.')">C) Pipeline CI/CD</button>
+        <button class="option-btn" onclick="answer(this,'qe1','incorrect','Un debugger permite inspeccionar la ejecución del código; no automatiza el despliegue.')">D) Debugger</button>
+      </div>
+      <div class="feedback-box" id="fb-qe1"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('qe1')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="qe2">
+      <p class="question-text"><strong>2.</strong> La diferencia principal entre <code>git merge</code> y <code>git rebase</code> es:</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'qe2','incorrect','Ambos integran cambios; la diferencia está en cómo afectan el historial, no en si uno elimina commits.')">A) merge elimina los commits de la branch; rebase los conserva</button>
+        <button class="option-btn" onclick="answer(this,'qe2','correct','Correcto. merge crea un nuevo commit de fusión (preserva el historial real); rebase reaplica los commits sobre otra base, reescribiendo el historial para que sea lineal.')">B) merge crea un commit de fusión preservando el historial; rebase reescribe el historial haciéndolo lineal</button>
+        <button class="option-btn" onclick="answer(this,'qe2','incorrect','Ambos comandos pueden generar conflictos que el desarrollador debe resolver manualmente.')">C) merge nunca genera conflictos; rebase siempre los genera</button>
+        <button class="option-btn" onclick="answer(this,'qe2','incorrect','Ambos integran cambios de una branch a otra; la diferencia es en el historial resultante.')">D) merge solo funciona en branches locales; rebase funciona con repositorios remotos</button>
+      </div>
+      <div class="feedback-box" id="fb-qe2"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('qe2')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="qe3">
+      <p class="question-text"><strong>3.</strong> ¿Cuál es el comando Docker para construir una imagen a partir del Dockerfile en el directorio actual y etiquetarla como "miapp:v1"?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'qe3','incorrect','docker run crea y ejecuta un contenedor a partir de una imagen existente; no construye la imagen.')">A) <code>docker run -t miapp:v1 .</code></button>
+        <button class="option-btn" onclick="answer(this,'qe3','correct','Correcto. docker build lee el Dockerfile del contexto (el punto final indica el directorio actual) y construye la imagen con la etiqueta especificada.')">B) <code>docker build -t miapp:v1 .</code></button>
+        <button class="option-btn" onclick="answer(this,'qe3','incorrect','docker create crea un contenedor sin ejecutarlo; no construye imágenes.')">C) <code>docker create -t miapp:v1 .</code></button>
+        <button class="option-btn" onclick="answer(this,'qe3','incorrect','docker pull descarga una imagen existente de un registry; no construye imágenes localmente.')">D) <code>docker pull miapp:v1</code></button>
+      </div>
+      <div class="feedback-box" id="fb-qe3"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('qe3')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="qe4">
+      <p class="question-text"><strong>4.</strong> Un desarrollador escribe primero la prueba que falla, luego implementa el código mínimo para que pase, y finalmente refactoriza. Esta metodología se denomina:</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'qe4','incorrect','BDD (Behavior-Driven Development) usa el lenguaje Gherkin (Given-When-Then) y se enfoca en comportamiento desde la perspectiva del negocio.')">A) BDD (Behavior-Driven Development)</button>
+        <button class="option-btn" onclick="answer(this,'qe4','correct','Correcto. TDD (Test-Driven Development) sigue el ciclo Red-Green-Refactor: primero la prueba que falla, luego el código mínimo, luego la refactorización.')">B) TDD (Test-Driven Development)</button>
+        <button class="option-btn" onclick="answer(this,'qe4','incorrect','CI/CD es un conjunto de prácticas de integración y despliegue automático; no describe el orden en que se escribe código y pruebas.')">C) CI/CD</button>
+        <button class="option-btn" onclick="answer(this,'qe4','incorrect','El pair programming (XP) implica dos desarrolladores en una sola estación; no describe el ciclo de TDD.')">D) Pair programming</button>
+      </div>
+      <div class="feedback-box" id="fb-qe4"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('qe4')">Reintentar</button>
+    </div>
+
+  </section>
+
+  <div class="page-nav">
+    <a href="2-paradigmas.html" class="btn btn-secondary">← 3.2 Paradigmas</a>
+    <a href="4-gestion-datos.html" class="btn btn-primary">3.4 Gestión de Datos →</a>
+  </div>
+
+</div>
+
+<script src="../../js/quiz.js"></script>
+</body>
+</html>

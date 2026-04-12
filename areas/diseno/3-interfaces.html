@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2.3 Diseño de Interfaces — EGEL Plus ISOFT</title>
+  <link rel="stylesheet" href="../../css/styles.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a class="nav-brand" href="../../index.html">EGEL Plus ISOFT</a>
+    <button class="hamburger" onclick="toggleMenu()" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-links" id="navLinks">
+      <a href="../../index.html">Inicio</a>
+      <a href="index.html">Diseño</a>
+      <a href="1-arquitectonico.html">Arquitectura</a>
+      <a href="2-modulos-componentes.html">Módulos</a>
+    </div>
+  </div>
+</nav>
+
+<div class="hero" style="background:linear-gradient(135deg,#1a3a5c 0%,#1a7c3e 100%);">
+  <nav class="breadcrumb">
+    <a href="../../index.html">Inicio</a> ›
+    <a href="index.html">Área 2 · Diseño</a> ›
+    <span>2.3 Diseño de Interfaces</span>
+  </nav>
+  <h1>2.3 · Diseño de Interfaces</h1>
+  <p>Heurísticas de usabilidad, prototipos y evaluación centrada en el usuario</p>
+  <div class="badge-row">
+    <span class="badge">7 reactivos en el examen</span>
+    <span class="badge">21.2% del Área 2</span>
+  </div>
+</div>
+
+<div class="container">
+
+  <section id="contenido">
+    <h2>Contenido</h2>
+
+    <h3>10 Heurísticas de Usabilidad — Jakob Nielsen</h3>
+    <div class="resource-summary" style="margin-bottom:1rem;">
+      <p><em>Fuente: Nielsen, J. (2024). 10 Usability Heuristics for User Interface Design. Nielsen Norman Group.</em></p>
+    </div>
+    <div class="card" style="overflow-x:auto;">
+      <table style="width:100%;border-collapse:collapse;font-size:.88rem;">
+        <thead>
+          <tr style="background:var(--primary);color:#fff;">
+            <th style="padding:.5rem .7rem;">#</th>
+            <th style="padding:.5rem .7rem;">Nombre</th>
+            <th style="padding:.5rem .7rem;">Definición</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom:1px solid var(--border);">
+            <td style="padding:.5rem .7rem;font-weight:700;text-align:center;">1</td>
+            <td style="padding:.5rem .7rem;font-weight:700;">Visibilidad del estado del sistema</td>
+            <td style="padding:.5rem .7rem;">El sistema siempre informa al usuario sobre lo que está ocurriendo, con retroalimentación adecuada y oportuna.</td>
+          </tr>
+          <tr style="border-bottom:1px solid var(--border);">
+            <td style="padding:.5rem .7rem;font-weight:700;text-align:center;">2</td>
+            <td style="padding:.5rem .7rem;font-weight:700;">Coincidencia con el mundo real</td>
+            <td style="padding:.5rem .7rem;">El sistema usa lenguaje y convenciones familiares al usuario, no jerga interna del sistema.</td>
+          </tr>
+          <tr style="border-bottom:1px solid var(--border);">
+            <td style="padding:.5rem .7rem;font-weight:700;text-align:center;">3</td>
+            <td style="padding:.5rem .7rem;font-weight:700;">Control y libertad del usuario</td>
+            <td style="padding:.5rem .7rem;">Los usuarios cometen errores; necesitan "salidas de emergencia" claramente marcadas (undo, redo).</td>
+          </tr>
+          <tr style="border-bottom:1px solid var(--border);">
+            <td style="padding:.5rem .7rem;font-weight:700;text-align:center;">4</td>
+            <td style="padding:.5rem .7rem;font-weight:700;">Consistencia y estándares</td>
+            <td style="padding:.5rem .7rem;">Los usuarios no deben preguntarse si palabras, situaciones o acciones distintas significan lo mismo.</td>
+          </tr>
+          <tr style="border-bottom:1px solid var(--border);">
+            <td style="padding:.5rem .7rem;font-weight:700;text-align:center;">5</td>
+            <td style="padding:.5rem .7rem;font-weight:700;">Prevención de errores</td>
+            <td style="padding:.5rem .7rem;">Diseño cuidadoso que evita que los problemas ocurran, mediante confirmaciones y restricciones.</td>
+          </tr>
+          <tr style="border-bottom:1px solid var(--border);">
+            <td style="padding:.5rem .7rem;font-weight:700;text-align:center;">6</td>
+            <td style="padding:.5rem .7rem;font-weight:700;">Reconocimiento en vez de recuerdo</td>
+            <td style="padding:.5rem .7rem;">Minimizar la carga de memoria haciendo visibles opciones y objetos; el usuario no debe memorizar.</td>
+          </tr>
+          <tr style="border-bottom:1px solid var(--border);">
+            <td style="padding:.5rem .7rem;font-weight:700;text-align:center;">7</td>
+            <td style="padding:.5rem .7rem;font-weight:700;">Flexibilidad y eficiencia de uso</td>
+            <td style="padding:.5rem .7rem;">Los aceleradores (atajos) permiten a usuarios expertos ser más rápidos sin afectar a los novatos.</td>
+          </tr>
+          <tr style="border-bottom:1px solid var(--border);">
+            <td style="padding:.5rem .7rem;font-weight:700;text-align:center;">8</td>
+            <td style="padding:.5rem .7rem;font-weight:700;">Diseño estético y minimalista</td>
+            <td style="padding:.5rem .7rem;">Los diálogos no deben contener información irrelevante; cada elemento compite con la información esencial.</td>
+          </tr>
+          <tr style="border-bottom:1px solid var(--border);">
+            <td style="padding:.5rem .7rem;font-weight:700;text-align:center;">9</td>
+            <td style="padding:.5rem .7rem;font-weight:700;">Ayuda para reconocer, diagnosticar y recuperarse de errores</td>
+            <td style="padding:.5rem .7rem;">Los mensajes de error deben ser en lenguaje llano, indicar el problema con precisión y sugerir soluciones.</td>
+          </tr>
+          <tr>
+            <td style="padding:.5rem .7rem;font-weight:700;text-align:center;">10</td>
+            <td style="padding:.5rem .7rem;font-weight:700;">Ayuda y documentación</td>
+            <td style="padding:.5rem .7rem;">La documentación debe ser buscable, orientada a tareas y concisa, disponible en contexto.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 style="margin-top:1.5rem;">Prototipos: baja vs. alta fidelidad</h3>
+    <div class="resource-summary" style="margin-bottom:.8rem;">
+      <p><em>Fuente: Pernice, K. (2016). UX Prototypes: Low Fidelity vs. High Fidelity. Nielsen Norman Group.</em></p>
+    </div>
+    <div class="two-col">
+      <div class="card">
+        <h4 style="color:var(--primary);">Baja fidelidad</h4>
+        <p>Bocetos, wireframes en papel o herramientas simples. Sin estilos visuales ni interactividad real.</p>
+        <p><strong>Cuándo usar:</strong> exploración temprana, muchas iteraciones, cuando la flexibilidad importa más que el realismo.</p>
+        <p><strong>Ventajas:</strong> rápido, barato, invita a crítica franca (parece inacabado).</p>
+      </div>
+      <div class="card">
+        <h4 style="color:var(--primary);">Alta fidelidad</h4>
+        <p>Herramientas como Figma, Adobe XD, Axure. Simulan con precisión la apariencia y el comportamiento final.</p>
+        <p><strong>Cuándo usar:</strong> validar detalles de UI/flujo, presentar a stakeholders, pruebas de usabilidad realistas.</p>
+        <p><strong>Ventajas:</strong> comportamiento realista del usuario, detecta problemas de flujo.</p>
+      </div>
+    </div>
+    <div class="card" style="margin-top:.8rem;">
+      <p><strong>Tres dimensiones de fidelidad:</strong></p>
+      <ul style="margin:.4rem 0;padding-left:1.2rem;line-height:1.9;">
+        <li><strong>Visual:</strong> jerarquía, espaciado, tipografía, color</li>
+        <li><strong>Funcional:</strong> interactividad (clicks, transiciones, respuestas)</li>
+        <li><strong>De contenido:</strong> texto y datos reales vs. lorem ipsum / placeholders</li>
+      </ul>
+    </div>
+
+    <h3 style="margin-top:1.5rem;">Métodos de evaluación de usabilidad</h3>
+    <div class="three-col">
+      <div class="card">
+        <h4 style="color:var(--primary);">Evaluación heurística</h4>
+        <p>Expertos en usabilidad revisan la interfaz usando las 10 heurísticas de Nielsen como criterio. <strong>No requiere usuarios reales.</strong> Rápida y barata.</p>
+      </div>
+      <div class="card">
+        <h4 style="color:var(--primary);">Pruebas con usuarios</h4>
+        <p>Participantes representativos realizan tareas reales con el sistema mientras el evaluador observa. Revela problemas reales de uso. Requiere escenarios de tarea bien diseñados.</p>
+      </div>
+      <div class="card">
+        <h4 style="color:var(--primary);">Escenarios de tarea</h4>
+        <p>Descripciones contextualizadas de lo que el usuario debe lograr. Deben ser <strong>realistas, accionables y sin pistas</strong> sobre cómo usar la interfaz.</p>
+        <p><em>Mal:</em> "Haga clic en 'Buscar'"<br><em>Bien:</em> "Encuentra un vuelo de CDMX a Madrid para el mes que viene"</p>
+      </div>
+    </div>
+
+    <h3 style="margin-top:1.5rem;">Accesibilidad — WCAG 2.1</h3>
+    <div class="card">
+      <p>Las WCAG (Web Content Accessibility Guidelines) definen tres niveles de conformidad:</p>
+      <ul style="margin:.4rem 0;padding-left:1.2rem;line-height:1.9;">
+        <li><strong>Nivel A:</strong> requisitos mínimos (texto alternativo para imágenes, teclado accesible)</li>
+        <li><strong>Nivel AA:</strong> estándar legal en muchos países (contraste de color ≥ 4.5:1, subtítulos en video)</li>
+        <li><strong>Nivel AAA:</strong> accesibilidad óptima (contraste ≥ 7:1, lengua de señas)</li>
+      </ul>
+      <p>Los cuatro principios POUR: <strong>P</strong>erceptible, <strong>O</strong>perable, <strong>U</strong>nderstandable (comprensible), <strong>R</strong>obust.</p>
+    </div>
+  </section>
+
+  <!-- Recursos -->
+  <section id="recursos">
+    <h2>Recursos Bibliográficos</h2>
+
+    <div class="resource-block">
+      <div class="resource-header">
+        <span class="resource-type-badge web">Artículo web</span>
+        <strong>McCloskey, M. (2014). <em>Turn User Goals into Task Scenarios for Usability Testing.</em> Nielsen Norman Group.</strong>
+      </div>
+      <div class="resource-summary">
+        <h4>Resumen del recurso</h4>
+        <p>El artículo explica cómo convertir objetivos de usuario en escenarios de tarea para pruebas de usabilidad. Un <strong>escenario de tarea</strong> es una descripción contextualizada que sitúa al participante en una situación realista antes de pedirle que actúe. Se diferencia de las instrucciones de tarea (task instructions) en que proporciona motivación y contexto, lo que provoca comportamiento más auténtico. Los tres criterios de un buen escenario son: <strong>realista</strong> (refleja motivaciones reales del usuario), <strong>accionable</strong> (lleva a interactuar con la interfaz, no a describir hipotéticamente) y <strong>sin pistas</strong> (no menciona etiquetas de menú ni pasos específicos, para no sesgar al participante). El artículo contrasta ejemplos malos (especificidad excesiva) con buenos (contexto amplio, libertad del usuario).</p>
+      </div>
+      <div class="resource-questions">
+        <h4>Preguntas derivadas del recurso</h4>
+
+        <div class="quiz-card" id="rq-ui-1">
+          <p class="question-text"><strong>RQ UI.1.</strong> Un escenario de tarea para una prueba de usabilidad dice: "Haga clic en el menú 'Productos', luego en 'Electrónica', y compre el primer artículo que aparezca." Según McCloskey (2014), ¿cuál es el principal problema?</p>
+          <div class="options">
+            <button class="option-btn" onclick="answer(this,'rq-ui-1','incorrect','La duración no es el problema principal; el escenario podría ser corto o largo y aun así estar bien escrito.')">A) El escenario es demasiado corto</button>
+            <button class="option-btn" onclick="answer(this,'rq-ui-1','correct','Correcto. El escenario revela las etiquetas del menú y los pasos a seguir, eliminando el desafío de navegación y sesgando el comportamiento del participante. Viola el criterio de "sin pistas".')">B) El escenario da pistas sobre la interfaz y no refleja una motivación real</button>
+            <button class="option-btn" onclick="answer(this,'rq-ui-1','incorrect','La tarea sí es accionable; el problema es que da demasiadas instrucciones paso a paso.')">C) El escenario no es accionable</button>
+            <button class="option-btn" onclick="answer(this,'rq-ui-1','incorrect','La compra en línea es un escenario muy realista; el problema es otro.')">D) La tarea de compra no es realista para usuarios reales</button>
+          </div>
+          <div class="feedback-box" id="fb-rq-ui-1"></div>
+          <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('rq-ui-1')">Reintentar</button>
+        </div>
+
+        <div class="quiz-card" id="rq-ui-2">
+          <p class="question-text"><strong>RQ UI.2.</strong> Según Pernice (2016), cuando un equipo tiene poco tiempo y muchas ideas de diseño para evaluar temprano, ¿qué tipo de prototipo es más apropiado?</p>
+          <div class="options">
+            <button class="option-btn" onclick="answer(this,'rq-ui-2','correct','Correcto. Los prototipos de baja fidelidad (wireframes, bocetos) se crean rápido, permiten muchas iteraciones y no intimidan al cliente; son ideales para exploración temprana.')">A) Prototipo de baja fidelidad</button>
+            <button class="option-btn" onclick="answer(this,'rq-ui-2','incorrect','Los prototipos de alta fidelidad requieren más tiempo y esfuerzo; son mejores cuando se validan detalles específicos de UI.')">B) Prototipo de alta fidelidad en Figma</button>
+            <button class="option-btn" onclick="answer(this,'rq-ui-2','incorrect','Un MVP (producto mínimo viable) es código funcional, no un prototipo; implica mucho más esfuerzo.')">C) MVP completamente funcional</button>
+            <button class="option-btn" onclick="answer(this,'rq-ui-2','incorrect','Un storyboard visualiza el flujo de usuario, pero no es un prototipo interactivo que permita evaluar múltiples ideas.')">D) Storyboard de usuario</button>
+          </div>
+          <div class="feedback-box" id="fb-rq-ui-2"></div>
+          <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('rq-ui-2')">Reintentar</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Práctica -->
+  <section id="practica">
+    <h2>Práctica <span id="quiz-score"></span></h2>
+
+    <div class="quiz-card" id="qd1">
+      <p class="question-text"><strong>1.</strong> Una barra de progreso que muestra "Subiendo archivo… 45%" es un ejemplo de la heurística de Nielsen:</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'qd1','correct','Correcto. La barra de progreso informa al usuario del estado actual del sistema, ejemplificando la heurística #1: Visibilidad del estado del sistema.')">A) Visibilidad del estado del sistema</button>
+        <button class="option-btn" onclick="answer(this,'qd1','incorrect','La prevención de errores evita que ocurran problemas; aquí el sistema solo informa del progreso.')">B) Prevención de errores</button>
+        <button class="option-btn" onclick="answer(this,'qd1','incorrect','La coincidencia con el mundo real se refiere al lenguaje y los íconos familiares, no al reporte de estado.')">C) Coincidencia con el mundo real</button>
+        <button class="option-btn" onclick="answer(this,'qd1','incorrect','Control y libertad del usuario se refiere a tener opciones de deshacer/salir, no a mostrar el estado.')">D) Control y libertad del usuario</button>
+      </div>
+      <div class="feedback-box" id="fb-qd1"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('qd1')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="qd2">
+      <p class="question-text"><strong>2.</strong> Un equipo de usabilidad evalúa la interfaz de un sistema bancario sin involucrar usuarios finales; en cambio, tres expertos revisan cada pantalla usando las 10 heurísticas de Nielsen. ¿Qué método de evaluación es este?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'qd2','incorrect','Las pruebas de usabilidad involucran usuarios reales realizando tareas; este método no.')">A) Prueba de usabilidad</button>
+        <button class="option-btn" onclick="answer(this,'qd2','incorrect','El A/B testing compara dos versiones con usuarios reales para medir cuál funciona mejor.')">B) A/B testing</button>
+        <button class="option-btn" onclick="answer(this,'qd2','correct','Correcto. La evaluación heurística es un método de inspección en el que expertos en usabilidad, sin usuarios reales, revisan la interfaz contra las heurísticas de Nielsen.')">C) Evaluación heurística</button>
+        <button class="option-btn" onclick="answer(this,'qd2','incorrect','El card sorting revela modelos mentales de arquitectura de información, no problemas de usabilidad en la interfaz.')">D) Card sorting</button>
+      </div>
+      <div class="feedback-box" id="fb-qd2"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('qd2')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="qd3">
+      <p class="question-text"><strong>3.</strong> El nivel de conformidad WCAG 2.1 que se considera estándar legal en la mayoría de los países y exige una relación de contraste de color de al menos 4.5:1 es:</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'qd3','incorrect','El nivel A es el mínimo; no incluye requisitos de contraste de color específicos.')">A) Nivel A</button>
+        <button class="option-btn" onclick="answer(this,'qd3','correct','Correcto. El nivel AA es el estándar legal predominante e incluye requisitos de contraste mínimo de 4.5:1 para texto normal.')">B) Nivel AA</button>
+        <button class="option-btn" onclick="answer(this,'qd3','incorrect','El nivel AAA es la conformidad óptima (contraste ≥ 7:1); rara vez se exige legalmente en su totalidad.')">C) Nivel AAA</button>
+        <button class="option-btn" onclick="answer(this,'qd3','incorrect','WCAG 2.1 no tiene un nivel AB; los niveles son A, AA y AAA.')">D) Nivel AB</button>
+      </div>
+      <div class="feedback-box" id="fb-qd3"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('qd3')">Reintentar</button>
+    </div>
+
+  </section>
+
+  <div class="page-nav">
+    <a href="2-modulos-componentes.html" class="btn btn-secondary">← 2.2 Módulos y Componentes</a>
+    <a href="../desarrollo/index.html" class="btn btn-primary">Área 3 · Desarrollo →</a>
+  </div>
+
+</div>
+
+<script src="../../js/quiz.js"></script>
+</body>
+</html>

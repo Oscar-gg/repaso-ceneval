@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2.1 Diseño Arquitectónico — EGEL Plus ISOFT</title>
+  <link rel="stylesheet" href="../../css/styles.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a class="nav-brand" href="../../index.html">EGEL Plus ISOFT</a>
+    <button class="hamburger" onclick="toggleMenu()" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-links" id="navLinks">
+      <a href="../../index.html">Inicio</a>
+      <a href="index.html">Diseño</a>
+      <a href="2-modulos-componentes.html">Módulos</a>
+      <a href="3-interfaces.html">Interfaces</a>
+    </div>
+  </div>
+</nav>
+
+<div class="hero" style="background:linear-gradient(135deg,#1a3a5c 0%,#1a7c3e 100%);">
+  <nav class="breadcrumb">
+    <a href="../../index.html">Inicio</a> ›
+    <a href="index.html">Área 2 · Diseño</a> ›
+    <span>2.1 Diseño Arquitectónico</span>
+  </nav>
+  <h1>2.1 · Diseño Arquitectónico</h1>
+  <p>Estilos arquitectónicos, modelo 4+1 y evaluación de arquitecturas</p>
+  <div class="badge-row">
+    <span class="badge">10 reactivos en el examen</span>
+    <span class="badge">30.3% del Área 2</span>
+  </div>
+</div>
+
+<div class="container">
+
+  <section id="contenido">
+    <h2>Contenido</h2>
+
+    <h3>Estilos arquitectónicos</h3>
+    <div class="card" style="overflow-x:auto;">
+      <table style="width:100%;border-collapse:collapse;font-size:.88rem;">
+        <thead>
+          <tr style="background:var(--primary);color:#fff;">
+            <th style="padding:.5rem .7rem;">Estilo</th>
+            <th style="padding:.5rem .7rem;">Descripción</th>
+            <th style="padding:.5rem .7rem;">Cuándo usarlo</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom:1px solid var(--border);">
+            <td style="padding:.5rem .7rem;font-weight:700;">Capas (Layered)</td>
+            <td style="padding:.5rem .7rem;">Sistema organizado en capas donde cada capa solo interactúa con la adyacente. Ej: Presentación → Lógica → Datos.</td>
+            <td style="padding:.5rem .7rem;">Aplicaciones empresariales, separación de responsabilidades.</td>
+          </tr>
+          <tr style="border-bottom:1px solid var(--border);">
+            <td style="padding:.5rem .7rem;font-weight:700;">Cliente-Servidor</td>
+            <td style="padding:.5rem .7rem;">Clientes solicitan servicios a servidores. Separación de roles y recursos.</td>
+            <td style="padding:.5rem .7rem;">Sistemas distribuidos, aplicaciones web clásicas.</td>
+          </tr>
+          <tr style="border-bottom:1px solid var(--border);">
+            <td style="padding:.5rem .7rem;font-weight:700;">MVC / MVVM / MVP</td>
+            <td style="padding:.5rem .7rem;"><strong>MVC:</strong> Modelo (datos) · Vista (UI) · Controlador (lógica). Desacopla UI de datos.</td>
+            <td style="padding:.5rem .7rem;">Aplicaciones web y desktop con UI compleja (Django, Rails, Spring).</td>
+          </tr>
+          <tr style="border-bottom:1px solid var(--border);">
+            <td style="padding:.5rem .7rem;font-weight:700;">Microservicios</td>
+            <td style="padding:.5rem .7rem;">Servicios pequeños e independientes, desplegables por separado, que se comunican via API.</td>
+            <td style="padding:.5rem .7rem;">Sistemas de alta escala, equipos independientes, despliegue continuo.</td>
+          </tr>
+          <tr style="border-bottom:1px solid var(--border);">
+            <td style="padding:.5rem .7rem;font-weight:700;">Tubería-Filtro (Pipe &amp; Filter)</td>
+            <td style="padding:.5rem .7rem;">Datos fluyen secuencialmente a través de filtros (transformaciones). Cada filtro es independiente.</td>
+            <td style="padding:.5rem .7rem;">Compiladores, procesamiento de señales, pipelines de datos/ETL.</td>
+          </tr>
+          <tr>
+            <td style="padding:.5rem .7rem;font-weight:700;">Orientado a Eventos</td>
+            <td style="padding:.5rem .7rem;">Componentes se comunican mediante eventos asíncronos. Bajo acoplamiento temporal.</td>
+            <td style="padding:.5rem .7rem;">Sistemas reactivos, IoT, GUIs, mensajería (Kafka, RabbitMQ).</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 style="margin-top:1.5rem;">Modelo 4+1 de Kruchten (1995)</h3>
+    <div class="resource-summary" style="margin-bottom:1rem;">
+      <p><em>Basado en: Kruchten, P. (1995). Architectural Blueprints — The "4+1" View Model of Software Architecture. IEEE Software.</em></p>
+    </div>
+    <div class="card" style="overflow-x:auto;">
+      <table style="width:100%;border-collapse:collapse;font-size:.88rem;">
+        <thead>
+          <tr style="background:var(--primary);color:#fff;">
+            <th style="padding:.5rem .7rem;">Vista</th>
+            <th style="padding:.5rem .7rem;">Propósito</th>
+            <th style="padding:.5rem .7rem;">Stakeholders</th>
+            <th style="padding:.5rem .7rem;">Diagramas UML</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom:1px solid var(--border);">
+            <td style="padding:.5rem .7rem;font-weight:700;">Lógica</td>
+            <td style="padding:.5rem .7rem;">Funcionalidad del sistema; abstracciones clave</td>
+            <td style="padding:.5rem .7rem;">Arquitectos, desarrolladores</td>
+            <td style="padding:.5rem .7rem;">Clases, objetos</td>
+          </tr>
+          <tr style="border-bottom:1px solid var(--border);">
+            <td style="padding:.5rem .7rem;font-weight:700;">Proceso</td>
+            <td style="padding:.5rem .7rem;">Comportamiento en tiempo de ejecución, concurrencia</td>
+            <td style="padding:.5rem .7rem;">Ingenieros de sistemas</td>
+            <td style="padding:.5rem .7rem;">Secuencia, comunicación, máquina de estados</td>
+          </tr>
+          <tr style="border-bottom:1px solid var(--border);">
+            <td style="padding:.5rem .7rem;font-weight:700;">Desarrollo</td>
+            <td style="padding:.5rem .7rem;">Organización del código en el entorno de desarrollo</td>
+            <td style="padding:.5rem .7rem;">Desarrolladores, jefes de proyecto</td>
+            <td style="padding:.5rem .7rem;">Componentes, paquetes</td>
+          </tr>
+          <tr style="border-bottom:1px solid var(--border);">
+            <td style="padding:.5rem .7rem;font-weight:700;">Física</td>
+            <td style="padding:.5rem .7rem;">Topología del hardware y despliegue del software</td>
+            <td style="padding:.5rem .7rem;">Operaciones, administradores</td>
+            <td style="padding:.5rem .7rem;">Despliegue</td>
+          </tr>
+          <tr>
+            <td style="padding:.5rem .7rem;font-weight:700;">Escenarios (+1)</td>
+            <td style="padding:.5rem .7rem;">Valida las otras 4 vistas mediante casos de uso importantes</td>
+            <td style="padding:.5rem .7rem;">Todos</td>
+            <td style="padding:.5rem .7rem;">Casos de uso, secuencia</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 style="margin-top:1.5rem;">ATAM — Architecture Tradeoff Analysis Method</h3>
+    <div class="card">
+      <p>Método para evaluar decisiones arquitectónicas contra <strong>atributos de calidad</strong>. Pasos clave:</p>
+      <ol style="padding-left:1.2rem;line-height:1.9;">
+        <li>Presentar los <strong>escenarios de atributos de calidad</strong> (ej. "el sistema debe responder en &lt;500ms al 99% de las peticiones")</li>
+        <li>Construir el <strong>árbol de utilidades</strong> (utilidades → atributos de calidad → escenarios concretos)</li>
+        <li>Analizar <strong>puntos sensibles</strong> (decisiones que afectan fuertemente un atributo)</li>
+        <li>Identificar <strong>compensaciones (trade-offs)</strong> (decisiones que mejoran un atributo y degradan otro)</li>
+        <li>Identificar <strong>riesgos y no-riesgos arquitectónicos</strong></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Recursos -->
+  <section id="recursos">
+    <h2>Recursos Bibliográficos</h2>
+
+    <div class="resource-block">
+      <div class="resource-header">
+        <span class="resource-type-badge articulo">Artículo</span>
+        <strong>Kruchten, P. (1995). <em>Architectural Blueprints — The "4+1" View Model.</em> IEEE Software, 12(6), 42-50.</strong>
+      </div>
+      <div class="resource-summary">
+        <h4>Resumen del recurso</h4>
+        <p>El artículo propone dividir la arquitectura de software en <strong>cinco vistas complementarias</strong>, cada una orientada a distintos stakeholders. La <strong>vista lógica</strong> describe la funcionalidad del sistema con clases y objetos; la <strong>vista de proceso</strong> aborda la concurrencia y el comportamiento en tiempo de ejecución; la <strong>vista de desarrollo</strong> organiza el código en capas y paquetes para el equipo de desarrollo; la <strong>vista física</strong> mapea el software al hardware y la red; y los <strong>escenarios (+1)</strong> son casos de uso que validan y dan coherencia a las otras cuatro vistas. El modelo resuelve el problema de representar sistemas complejos en un solo diagrama, permitiendo que cada stakeholder vea la arquitectura desde su perspectiva relevante.</p>
+      </div>
+      <div class="resource-questions">
+        <h4>Preguntas derivadas del recurso</h4>
+
+        <div class="quiz-card" id="rq-arch-1">
+          <p class="question-text"><strong>RQ A.1.</strong> Según el modelo 4+1 de Kruchten, ¿qué vista describe la topología del hardware y cómo se despliegan los componentes de software en los nodos físicos?</p>
+          <div class="options">
+            <button class="option-btn" onclick="answer(this,'rq-arch-1','incorrect','La vista lógica modela clases y funcionalidad; no describe hardware.')">A) Vista Lógica</button>
+            <button class="option-btn" onclick="answer(this,'rq-arch-1','incorrect','La vista de Desarrollo organiza el código en el repositorio; no describe la infraestructura.')">B) Vista de Desarrollo</button>
+            <button class="option-btn" onclick="answer(this,'rq-arch-1','incorrect','La vista de Proceso muestra la concurrencia y los threads en tiempo de ejecución.')">C) Vista de Proceso</button>
+            <button class="option-btn" onclick="answer(this,'rq-arch-1','correct','Correcto. La Vista Física (o de Despliegue) describe la topología de hardware y cómo el software se distribuye entre los nodos, usando diagramas de despliegue UML.')">D) Vista Física</button>
+          </div>
+          <div class="feedback-box" id="fb-rq-arch-1"></div>
+          <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('rq-arch-1')">Reintentar</button>
+        </div>
+
+        <div class="quiz-card" id="rq-arch-2">
+          <p class="question-text"><strong>RQ A.2.</strong> En el modelo 4+1, los escenarios (+1) tienen como propósito principal:</p>
+          <div class="options">
+            <button class="option-btn" onclick="answer(this,'rq-arch-2','incorrect','Los escenarios no son una vista de implementación; eso corresponde a la vista de Desarrollo.')">A) Mostrar cómo está organizado el código en módulos</button>
+            <button class="option-btn" onclick="answer(this,'rq-arch-2','incorrect','El rendimiento se analiza en la vista de Proceso; los escenarios validan la arquitectura, no miden tiempos.')">B) Medir el tiempo de respuesta del sistema</button>
+            <button class="option-btn" onclick="answer(this,'rq-arch-2','correct','Correcto. Los escenarios (+1) son casos de uso importantes que validan y dan coherencia a las otras cuatro vistas, actuando como hilo conductor de la arquitectura.')">C) Validar que las cuatro vistas son coherentes y completas</button>
+            <button class="option-btn" onclick="answer(this,'rq-arch-2','incorrect','El despliegue en nodos físicos es el propósito de la Vista Física.')">D) Describir cómo el software se despliega en servidores</button>
+          </div>
+          <div class="feedback-box" id="fb-rq-arch-2"></div>
+          <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('rq-arch-2')">Reintentar</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Práctica -->
+  <section id="practica">
+    <h2>Práctica <span id="quiz-score"></span></h2>
+
+    <div class="quiz-card" id="qa1">
+      <p class="question-text"><strong>1.</strong> Un sistema web separa la interfaz de usuario, la lógica de negocio y el acceso a datos en componentes independientes, de modo que cambiar la UI no afecta la lógica. ¿Qué patrón arquitectónico se está aplicando?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'qa1','incorrect','Los microservicios son servicios independientes desplegables por separado; MVC es una división interna de capas.')">A) Microservicios</button>
+        <button class="option-btn" onclick="answer(this,'qa1','correct','Correcto. MVC (Model-View-Controller) desacopla la UI (Vista) de la lógica de negocio (Controlador) y los datos (Modelo).')">B) MVC (Model-View-Controller)</button>
+        <button class="option-btn" onclick="answer(this,'qa1','incorrect','El patrón Repositorio abstrae el acceso a datos; no describe la separación completa UI-lógica-datos.')">C) Repositorio</button>
+        <button class="option-btn" onclick="answer(this,'qa1','incorrect','Tubería-Filtro organiza transformaciones secuenciales de datos, no la separación UI/lógica/datos.')">D) Tubería-Filtro</button>
+      </div>
+      <div class="feedback-box" id="fb-qa1"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('qa1')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="qa2">
+      <p class="question-text"><strong>2.</strong> Un compilador recibe código fuente, lo analiza léxicamente, lo parsea, genera código intermedio y finalmente produce código máquina, donde cada etapa transforma la salida de la anterior. ¿Qué estilo arquitectónico describe este sistema?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'qa2','incorrect','Capas organiza el sistema en niveles de abstracción; las transformaciones secuenciales de datos corresponden a Tubería-Filtro.')">A) Capas</button>
+        <button class="option-btn" onclick="answer(this,'qa2','correct','Correcto. El estilo Tubería-Filtro (Pipe & Filter) procesa datos en etapas secuenciales donde cada filtro transforma la salida del anterior. Los compiladores son el ejemplo canónico.')">B) Tubería-Filtro</button>
+        <button class="option-btn" onclick="answer(this,'qa2','incorrect','Cliente-Servidor implica dos roles (solicitante y proveedor), no una cadena de transformaciones.')">C) Cliente-Servidor</button>
+        <button class="option-btn" onclick="answer(this,'qa2','incorrect','El modelo orientado a eventos usa mensajes asíncronos; el compilador es una cadena síncrona de transformaciones.')">D) Orientado a Eventos</button>
+      </div>
+      <div class="feedback-box" id="fb-qa2"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('qa2')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="qa3">
+      <p class="question-text"><strong>3.</strong> El método ATAM evalúa las decisiones arquitectónicas principalmente con base en:</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'qa3','incorrect','El costo de desarrollo es un criterio de gestión, no el principal foco de ATAM.')">A) El costo de desarrollo del sistema</button>
+        <button class="option-btn" onclick="answer(this,'qa3','incorrect','Las líneas de código son una métrica de tamaño, no un criterio de ATAM.')">B) Las líneas de código por módulo</button>
+        <button class="option-btn" onclick="answer(this,'qa3','correct','Correcto. ATAM evalúa las decisiones de arquitectura contra escenarios de atributos de calidad (disponibilidad, modificabilidad, desempeño, seguridad, etc.), identificando trade-offs y riesgos.')">C) Escenarios de atributos de calidad</button>
+        <button class="option-btn" onclick="answer(this,'qa3','incorrect','El número de desarrolladores es un factor de proyecto, no un criterio de evaluación arquitectónica.')">D) El número de desarrolladores disponibles</button>
+      </div>
+      <div class="feedback-box" id="fb-qa3"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('qa3')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="qa4">
+      <p class="question-text"><strong>4.</strong> ¿Cuál de los siguientes diagramas UML se usa para representar la Vista de Proceso del modelo 4+1, mostrando la concurrencia y sincronización en tiempo de ejecución?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'qa4','incorrect','El diagrama de clases pertenece a la Vista Lógica; representa estructura estática.')">A) Diagrama de clases</button>
+        <button class="option-btn" onclick="answer(this,'qa4','incorrect','El diagrama de despliegue pertenece a la Vista Física; describe la distribución en hardware.')">B) Diagrama de despliegue</button>
+        <button class="option-btn" onclick="answer(this,'qa4','correct','Correcto. El diagrama de secuencia (y comunicación) pertenece a la Vista de Proceso; muestra el orden temporal de mensajes y la sincronización entre componentes.')">C) Diagrama de secuencia</button>
+        <button class="option-btn" onclick="answer(this,'qa4','incorrect','El diagrama de componentes pertenece a la Vista de Desarrollo; muestra la organización del código.')">D) Diagrama de componentes</button>
+      </div>
+      <div class="feedback-box" id="fb-qa4"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('qa4')">Reintentar</button>
+    </div>
+
+  </section>
+
+  <div class="page-nav">
+    <a href="index.html" class="btn btn-secondary">← Área 2 · Diseño</a>
+    <a href="2-modulos-componentes.html" class="btn btn-primary">2.2 Módulos y Componentes →</a>
+  </div>
+
+</div>
+
+<script src="../../js/quiz.js"></script>
+</body>
+</html>

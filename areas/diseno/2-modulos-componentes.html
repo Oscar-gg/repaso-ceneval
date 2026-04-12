@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2.2 Módulos y Componentes — EGEL Plus ISOFT</title>
+  <link rel="stylesheet" href="../../css/styles.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a class="nav-brand" href="../../index.html">EGEL Plus ISOFT</a>
+    <button class="hamburger" onclick="toggleMenu()" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-links" id="navLinks">
+      <a href="../../index.html">Inicio</a>
+      <a href="index.html">Diseño</a>
+      <a href="1-arquitectonico.html">Arquitectura</a>
+      <a href="3-interfaces.html">Interfaces</a>
+    </div>
+  </div>
+</nav>
+
+<div class="hero" style="background:linear-gradient(135deg,#1a3a5c 0%,#1a7c3e 100%);">
+  <nav class="breadcrumb">
+    <a href="../../index.html">Inicio</a> ›
+    <a href="index.html">Área 2 · Diseño</a> ›
+    <span>2.2 Módulos y Componentes</span>
+  </nav>
+  <h1>2.2 · Diseño de Módulos y Componentes</h1>
+  <p>Cohesión, acoplamiento, patrones GoF, SOLID, normalización y replicación</p>
+  <div class="badge-row">
+    <span class="badge">16 reactivos en el examen</span>
+    <span class="badge">48.5% del Área 2 · Subárea con más peso</span>
+  </div>
+</div>
+
+<div class="container">
+
+  <section id="contenido">
+    <h2>Contenido</h2>
+
+    <div class="tabs" style="margin-bottom:1.5rem;">
+      <button class="tab-btn active" onclick="showTab('tab-cohesion')">Cohesión y Acoplamiento</button>
+      <button class="tab-btn" onclick="showTab('tab-patrones')">Patrones GoF</button>
+      <button class="tab-btn" onclick="showTab('tab-solid')">SOLID</button>
+      <button class="tab-btn" onclick="showTab('tab-bd')">Bases de Datos</button>
+    </div>
+
+    <div id="tab-cohesion" class="tab-content active">
+      <h3>Cohesión y Acoplamiento</h3>
+      <div class="two-col">
+        <div class="card">
+          <h4 style="color:var(--correct);">Cohesión — de mayor a menor (preferir alta)</h4>
+          <ol style="margin:.4rem 0;padding-left:1.2rem;line-height:1.9;">
+            <li><strong>Funcional</strong> — todas las partes contribuyen a una sola función bien definida</li>
+            <li><strong>Secuencial</strong> — la salida de una parte es la entrada de la siguiente</li>
+            <li><strong>Comunicacional</strong> — partes operan sobre los mismos datos</li>
+            <li><strong>Procedural</strong> — las partes se ejecutan en un orden definido</li>
+            <li><strong>Temporal</strong> — las partes se ejecutan al mismo tiempo (ej: inicialización)</li>
+            <li><strong>Lógica</strong> — partes clasificadas en la misma categoría lógica</li>
+            <li><strong>Coincidencial</strong> — las partes están agrupadas sin ninguna relación</li>
+          </ol>
+        </div>
+        <div class="card">
+          <h4 style="color:var(--incorrect);">Acoplamiento — de menor a mayor (preferir bajo)</h4>
+          <ol style="margin:.4rem 0;padding-left:1.2rem;line-height:1.9;">
+            <li><strong>Sin acoplamiento</strong> — módulos completamente independientes</li>
+            <li><strong>Por datos</strong> — se pasan parámetros simples</li>
+            <li><strong>Por estampilla</strong> — se pasan estructuras de datos (registros)</li>
+            <li><strong>Por control</strong> — se pasan flags que controlan el comportamiento</li>
+            <li><strong>Externo</strong> — dependencia de herramientas/formatos externos</li>
+            <li><strong>Por datos globales</strong> — acceso a variables globales compartidas</li>
+            <li><strong>Por contenido</strong> — un módulo accede directamente al interior de otro</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+
+    <div id="tab-patrones" class="tab-content">
+      <h3>Patrones de Diseño GoF (Gang of Four)</h3>
+      <div class="card" style="margin-bottom:1rem;">
+        <h4 style="color:var(--primary);">Creacionales — cómo crear objetos</h4>
+        <ul style="padding-left:1.1rem;line-height:1.9;">
+          <li><strong>Factory Method:</strong> define una interfaz para crear objetos; las subclases deciden qué clase instanciar</li>
+          <li><strong>Abstract Factory:</strong> crea familias de objetos relacionados sin especificar sus clases concretas</li>
+          <li><strong>Builder:</strong> construye objetos complejos paso a paso</li>
+          <li><strong>Prototype:</strong> crea objetos clonando una instancia existente</li>
+          <li><strong>Singleton:</strong> garantiza que solo exista una instancia de una clase y provee acceso global</li>
+        </ul>
+      </div>
+      <div class="card" style="margin-bottom:1rem;">
+        <h4 style="color:var(--primary);">Estructurales — cómo componer clases y objetos</h4>
+        <ul style="padding-left:1.1rem;line-height:1.9;">
+          <li><strong>Adapter:</strong> convierte la interfaz de una clase en otra que el cliente espera</li>
+          <li><strong>Bridge:</strong> separa una abstracción de su implementación para que ambas varíen independientemente</li>
+          <li><strong>Composite:</strong> compone objetos en estructuras de árbol para representar jerarquías parte-todo</li>
+          <li><strong>Decorator:</strong> agrega responsabilidades a un objeto dinámicamente</li>
+          <li><strong>Façade:</strong> provee una interfaz simplificada a un subsistema complejo</li>
+          <li><strong>Flyweight:</strong> usa compartición para soportar eficientemente gran número de objetos de grano fino</li>
+          <li><strong>Proxy:</strong> proporciona un sustituto o marcador de posición para controlar el acceso a otro objeto</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h4 style="color:var(--primary);">De Comportamiento — cómo se comunican los objetos</h4>
+        <ul style="padding-left:1.1rem;line-height:1.9;">
+          <li><strong>Observer:</strong> define una dependencia uno-a-muchos; cuando el sujeto cambia, notifica a todos sus observadores</li>
+          <li><strong>Strategy:</strong> define una familia de algoritmos, los encapsula e intercambia</li>
+          <li><strong>Command:</strong> encapsula una solicitud como un objeto, permitiendo deshacer/rehacer</li>
+          <li><strong>Iterator:</strong> acceso secuencial a elementos de una colección sin exponer su representación</li>
+          <li><strong>Template Method:</strong> define el esqueleto de un algoritmo; las subclases redefinen pasos específicos</li>
+          <li><strong>State:</strong> permite que un objeto cambie su comportamiento cuando cambia su estado interno</li>
+          <li><strong>Chain of Responsibility:</strong> pasa la solicitud a lo largo de una cadena de manejadores</li>
+        </ul>
+      </div>
+    </div>
+
+    <div id="tab-solid" class="tab-content">
+      <h3>Principios SOLID</h3>
+      <div class="card" style="overflow-x:auto;">
+        <table style="width:100%;border-collapse:collapse;font-size:.88rem;">
+          <thead>
+            <tr style="background:var(--primary);color:#fff;">
+              <th style="padding:.5rem .7rem;">Principio</th>
+              <th style="padding:.5rem .7rem;">Nombre</th>
+              <th style="padding:.5rem .7rem;">Definición</th>
+              <th style="padding:.5rem .7rem;">Ejemplo</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="border-bottom:1px solid var(--border);">
+              <td style="padding:.5rem .7rem;font-weight:700;text-align:center;">S</td>
+              <td style="padding:.5rem .7rem;font-weight:700;">Single Responsibility</td>
+              <td style="padding:.5rem .7rem;">Una clase debe tener una sola razón para cambiar</td>
+              <td style="padding:.5rem .7rem;">Separar <code>ReportGenerator</code> de <code>ReportPrinter</code></td>
+            </tr>
+            <tr style="border-bottom:1px solid var(--border);">
+              <td style="padding:.5rem .7rem;font-weight:700;text-align:center;">O</td>
+              <td style="padding:.5rem .7rem;font-weight:700;">Open/Closed</td>
+              <td style="padding:.5rem .7rem;">Abierta para extensión, cerrada para modificación</td>
+              <td style="padding:.5rem .7rem;">Agregar nuevo tipo de pago via herencia, sin modificar el procesador existente</td>
+            </tr>
+            <tr style="border-bottom:1px solid var(--border);">
+              <td style="padding:.5rem .7rem;font-weight:700;text-align:center;">L</td>
+              <td style="padding:.5rem .7rem;font-weight:700;">Liskov Substitution</td>
+              <td style="padding:.5rem .7rem;">Las clases derivadas deben poder sustituir a sus clases base</td>
+              <td style="padding:.5rem .7rem;"><code>Pato</code> y <code>PajaroDeGoma</code> no deben heredar de la misma clase si una no puede volar</td>
+            </tr>
+            <tr style="border-bottom:1px solid var(--border);">
+              <td style="padding:.5rem .7rem;font-weight:700;text-align:center;">I</td>
+              <td style="padding:.5rem .7rem;font-weight:700;">Interface Segregation</td>
+              <td style="padding:.5rem .7rem;">Los clientes no deben depender de interfaces que no usan</td>
+              <td style="padding:.5rem .7rem;">Dividir <code>IWorker</code> en <code>IWorkable</code> e <code>IFeedable</code></td>
+            </tr>
+            <tr>
+              <td style="padding:.5rem .7rem;font-weight:700;text-align:center;">D</td>
+              <td style="padding:.5rem .7rem;font-weight:700;">Dependency Inversion</td>
+              <td style="padding:.5rem .7rem;">Depender de abstracciones, no de implementaciones concretas</td>
+              <td style="padding:.5rem .7rem;">Inyectar <code>IRepository</code> en lugar de <code>MySQLRepository</code> directamente</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div id="tab-bd" class="tab-content">
+      <h3>Normalización y Base de Datos Distribuidas</h3>
+      <div class="card" style="margin-bottom:1rem;">
+        <h4 style="color:var(--primary);">Formas Normales</h4>
+        <ul style="padding-left:1.1rem;line-height:1.9;">
+          <li><strong>1FN:</strong> sin grupos repetidos; cada atributo es atómico (un solo valor por celda)</li>
+          <li><strong>2FN:</strong> en 1FN + sin dependencias parciales (todo atributo no clave depende de la clave completa)</li>
+          <li><strong>3FN:</strong> en 2FN + sin dependencias transitivas (sin A→B→C donde B no es clave)</li>
+          <li><strong>BCNF:</strong> en 3FN + cada determinante es clave candidata (más estricta que 3FN)</li>
+        </ul>
+      </div>
+      <div class="two-col">
+        <div class="card">
+          <h4 style="color:var(--primary);">Fragmentación</h4>
+          <ul style="padding-left:1.1rem;line-height:1.9;">
+            <li><strong>Horizontal:</strong> divide por filas (subconjuntos de registros según una condición)</li>
+            <li><strong>Vertical:</strong> divide por columnas (proyección de atributos)</li>
+            <li><strong>Mixta:</strong> combinación de horizontal y vertical</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h4 style="color:var(--primary);">Replicación</h4>
+          <ul style="padding-left:1.1rem;line-height:1.9;">
+            <li><strong>Síncrona:</strong> todas las réplicas se actualizan antes de confirmar la transacción</li>
+            <li><strong>Asíncrona:</strong> la réplica se actualiza después de confirmar</li>
+            <li><strong>Maestro-esclavo:</strong> un nodo maestro recibe escrituras; los esclavos solo leen</li>
+            <li><strong>Multimaster:</strong> múltiples nodos aceptan escrituras simultáneamente</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- Recursos -->
+  <section id="recursos">
+    <h2>Recursos Bibliográficos</h2>
+    <div class="resource-block">
+      <div class="resource-header">
+        <span class="resource-type-badge libro">Libro</span>
+        <strong>Gamma, E., Helm, R., Johnson, R. y Vlissides, J. (1994). <em>Design Patterns: Elements of Reusable Object-Oriented Software.</em> Addison-Wesley.</strong>
+      </div>
+      <p>El libro fundacional de los 23 patrones GoF. Referencia estándar para los patrones creacionales, estructurales y de comportamiento. Cada patrón incluye motivación, estructura, participantes y consecuencias.</p>
+    </div>
+  </section>
+
+  <!-- Práctica -->
+  <section id="practica">
+    <h2>Práctica <span id="quiz-score"></span></h2>
+
+    <div class="quiz-card" id="qm1">
+      <p class="question-text"><strong>1.</strong> En un sistema de e-commerce, varios módulos (carrito, inventario, notificaciones) necesitan reaccionar cuando cambia el estado de un pedido. ¿Qué patrón GoF es el más adecuado?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'qm1','incorrect','Strategy encapsula algoritmos intercambiables; no gestiona notificaciones a múltiples interesados.')">A) Strategy</button>
+        <button class="option-btn" onclick="answer(this,'qm1','incorrect','Singleton asegura una sola instancia; no gestiona relaciones uno-a-muchos.')">B) Singleton</button>
+        <button class="option-btn" onclick="answer(this,'qm1','correct','Correcto. Observer define una relación uno-a-muchos (pedido → carrito, inventario, notificaciones) donde al cambiar el sujeto se notifica automáticamente a todos los observadores.')">C) Observer</button>
+        <button class="option-btn" onclick="answer(this,'qm1','incorrect','Façade provee una interfaz simplificada a un subsistema; no notifica a múltiples módulos.')">D) Façade</button>
+      </div>
+      <div class="feedback-box" id="fb-qm1"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('qm1')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="qm2">
+      <p class="question-text"><strong>2.</strong> El principio SOLID que establece que "una clase debe tener una sola razón para cambiar" es:</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'qm2','correct','Correcto. SRP (Single Responsibility Principle) indica que cada clase debe encapsular una sola responsabilidad, de modo que solo una razón la haga cambiar.')">A) Single Responsibility Principle (SRP)</button>
+        <button class="option-btn" onclick="answer(this,'qm2','incorrect','OCP dice que una clase debe estar abierta para extensión y cerrada para modificación.')">B) Open/Closed Principle (OCP)</button>
+        <button class="option-btn" onclick="answer(this,'qm2','incorrect','LSP establece que las subclases deben poder sustituir a sus clases base sin alterar el comportamiento esperado.')">C) Liskov Substitution Principle (LSP)</button>
+        <button class="option-btn" onclick="answer(this,'qm2','incorrect','DIP indica que los módulos de alto nivel no deben depender de módulos de bajo nivel; ambos deben depender de abstracciones.')">D) Dependency Inversion Principle (DIP)</button>
+      </div>
+      <div class="feedback-box" id="fb-qm2"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('qm2')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="qm3">
+      <p class="question-text"><strong>3.</strong> Una base de datos distribuida tiene un solo nodo que acepta escrituras y los demás nodos solo sirven lecturas. ¿Qué tipo de replicación es esta?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'qm3','incorrect','La replicación multimaster permite que varios nodos acepten escrituras simultáneamente.')">A) Multimaster</button>
+        <button class="option-btn" onclick="answer(this,'qm3','correct','Correcto. La replicación maestro-esclavo tiene un único nodo maestro que acepta escrituras; los nodos esclavo replican los datos y solo sirven lecturas.')">B) Maestro-esclavo</button>
+        <button class="option-btn" onclick="answer(this,'qm3','incorrect','La replicación síncrona describe cuándo se actualizan las réplicas (antes/después de confirmar), no la topología de escrituras.')">C) Síncrona</button>
+        <button class="option-btn" onclick="answer(this,'qm3','incorrect','La fragmentación horizontal divide los datos por filas; no describe la topología de replicación.')">D) Fragmentación horizontal</button>
+      </div>
+      <div class="feedback-box" id="fb-qm3"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('qm3')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="qm4">
+      <p class="question-text"><strong>4.</strong> Ordene los tipos de cohesión de mayor a menor calidad (de la más deseable a la menos deseable):</p>
+      <p style="margin:.5rem 0;font-size:.9rem;color:var(--muted);">1-Temporal &nbsp; 2-Funcional &nbsp; 3-Coincidencial &nbsp; 4-Secuencial &nbsp; 5-Comunicacional</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'qm4','incorrect','La cohesión funcional es la mejor, no la temporal.')">A) 1 → 2 → 5 → 4 → 3</button>
+        <button class="option-btn" onclick="answer(this,'qm4','correct','Correcto. De mayor a menor: Funcional (2) → Secuencial (4) → Comunicacional (5) → Temporal (1) → Coincidencial (3).')">B) 2 → 4 → 5 → 1 → 3</button>
+        <button class="option-btn" onclick="answer(this,'qm4','incorrect','La coincidencial es la peor, no la temporal.')">C) 2 → 4 → 5 → 3 → 1</button>
+        <button class="option-btn" onclick="answer(this,'qm4','incorrect','La secuencial es mejor que la comunicacional en la mayoría de las clasificaciones.')">D) 2 → 5 → 4 → 1 → 3</button>
+      </div>
+      <div class="feedback-box" id="fb-qm4"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('qm4')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="qm5">
+      <p class="question-text"><strong>5.</strong> ¿Qué tipo de fragmentación de base de datos distribuida divide la tabla por columnas, asignando distintos atributos a distintos nodos?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'qm5','incorrect','La fragmentación horizontal divide por filas según una condición (ej: todos los clientes de México en un nodo).')">A) Fragmentación horizontal</button>
+        <button class="option-btn" onclick="answer(this,'qm5','correct','Correcto. La fragmentación vertical divide la tabla por columnas (proyección), distribuyendo distintos atributos en distintos nodos.')">B) Fragmentación vertical</button>
+        <button class="option-btn" onclick="answer(this,'qm5','incorrect','La replicación crea copias completas de los datos; no es lo mismo que fragmentación.')">C) Replicación síncrona</button>
+        <button class="option-btn" onclick="answer(this,'qm5','incorrect','La normalización es una técnica de diseño de esquemas; no es un tipo de fragmentación.')">D) Normalización BCNF</button>
+      </div>
+      <div class="feedback-box" id="fb-qm5"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('qm5')">Reintentar</button>
+    </div>
+
+  </section>
+
+  <div class="page-nav">
+    <a href="1-arquitectonico.html" class="btn btn-secondary">← 2.1 Diseño Arquitectónico</a>
+    <a href="3-interfaces.html" class="btn btn-primary">2.3 Interfaces →</a>
+  </div>
+
+</div>
+
+<script src="../../js/quiz.js"></script>
+</body>
+</html>

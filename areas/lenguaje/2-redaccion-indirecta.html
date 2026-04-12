@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Redacción Indirecta — EGEL Plus ISOFT</title>
+  <link rel="stylesheet" href="../../css/styles.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a class="nav-brand" href="../../index.html">EGEL Plus ISOFT</a>
+    <button class="hamburger" onclick="toggleMenu()" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-links" id="navLinks">
+      <a href="../../index.html">Inicio</a>
+      <a href="index.html">Lenguaje</a>
+      <a href="1-comprension-lectora.html">Comprensión</a>
+    </div>
+  </div>
+</nav>
+
+<div class="hero" style="background:linear-gradient(135deg,#1a3a5c 0%,#117a65 100%);">
+  <nav class="breadcrumb">
+    <a href="../../index.html">Inicio</a> ›
+    <a href="index.html">Lenguaje y Comunicación</a> ›
+    <span>Redacción Indirecta</span>
+  </nav>
+  <h1>Redacción Indirecta</h1>
+  <p>Dimensión comunicativa, gramatical/semántica y ortográfica</p>
+  <div class="badge-row">
+    <span class="badge">30 reactivos en el examen</span>
+    <span class="badge">Sección Transversal</span>
+    <span class="badge">2 subáreas · 3 dimensiones</span>
+  </div>
+</div>
+
+<div class="container">
+
+  <section id="contenido">
+    <h2>Contenido y Estrategia</h2>
+
+    <div class="card card-info" style="margin-bottom:1rem;">
+      <strong>¿Qué es la "redacción indirecta"?</strong> El examen no pide que redactes; pide que <strong>elijas</strong> el fragmento textual más adecuado entre cuatro opciones. El sustentante selecciona según criterios comunicativos, gramaticales y ortográficos — no según preferencia estética.
+    </div>
+
+    <div class="tabs" style="margin-bottom:1.5rem;">
+      <button class="tab-btn active" onclick="showTab('tab-comunicativa')">Dimensión Comunicativa</button>
+      <button class="tab-btn" onclick="showTab('tab-gramatical')">Dim. Gramatical y Semántica</button>
+      <button class="tab-btn" onclick="showTab('tab-ortografica')">Dim. Ortográfica</button>
+    </div>
+
+    <div id="tab-comunicativa" class="tab-content active">
+      <h3>Dimensión Comunicativa</h3>
+      <p>Se evalúa si el fragmento elegido es <strong>adecuado al género textual</strong> y al <strong>registro</strong> que exige la situación comunicativa.</p>
+
+      <div class="two-col">
+        <div class="card">
+          <h4 style="color:var(--primary);">Géneros textuales en Redacción Indirecta</h4>
+          <ul style="padding-left:1.1rem;line-height:1.9;">
+            <li><strong>Protocolo de investigación:</strong> formal, objetivo, tercera persona, léxico técnico</li>
+            <li><strong>Editorial de periódico:</strong> formal, argumentativo, primera persona plural o impersonal</li>
+            <li><strong>Carta formal:</strong> formal, cortés, con saludo y despedida específicos</li>
+            <li><strong>Informe técnico:</strong> formal, objetivo, impersonal</li>
+            <li><strong>Reseña:</strong> semi-formal, evaluativo</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h4 style="color:var(--primary);">Registros</h4>
+          <ul style="padding-left:1.1rem;line-height:1.9;">
+            <li><strong>Formal:</strong> vocabulario técnico/culto, oraciones complejas, sin contracciones coloquiales</li>
+            <li><strong>Informal:</strong> coloquialismos, frases cortas, primera persona</li>
+            <li><strong>Especializado:</strong> terminología disciplinar específica, poca explicación de términos</li>
+          </ul>
+          <p><strong>Error frecuente:</strong> mezclar registros (ej: iniciar con lenguaje formal y terminar con expresiones coloquiales).</p>
+        </div>
+      </div>
+    </div>
+
+    <div id="tab-gramatical" class="tab-content">
+      <h3>Dimensión Gramatical y Semántica</h3>
+
+      <h4>Concordancia</h4>
+      <div class="two-col">
+        <div class="card">
+          <h4 style="color:var(--primary);">Concordancia nominal</h4>
+          <p>El artículo, adjetivo y pronombre deben concordar en <strong>género y número</strong> con el sustantivo.</p>
+          <ul style="padding-left:1.1rem;line-height:1.9;">
+            <li>✓ <em>Las <u>nuevas</u> tecnologías</em> (femenino plural)</li>
+            <li>✗ <em>Las <u>nuevo</u> tecnologías</em></li>
+            <li><strong>Sujeto compuesto:</strong> "El diseño y la interfaz son <u>importantes</u>" (plural)</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h4 style="color:var(--primary);">Concordancia verbal</h4>
+          <p>El verbo debe concordar en <strong>número y persona</strong> con el sujeto.</p>
+          <ul style="padding-left:1.1rem;line-height:1.9;">
+            <li>✓ <em>Los estudiantes <u>aprenden</u></em></li>
+            <li>✗ <em>Los estudiantes <u>aprende</u></em></li>
+            <li><strong>Sujeto colectivo:</strong> "La mayoría <u>prefiere</u>" (singular)</li>
+          </ul>
+        </div>
+      </div>
+
+      <h4 style="margin-top:1.2rem;">Cohesión textual</h4>
+      <div class="card">
+        <p><strong>Mecanismos de cohesión</strong> que el examen evalúa:</p>
+        <ul style="padding-left:1.2rem;line-height:1.9;">
+          <li><strong>Referencia / correferencia:</strong> uso de pronombres para referirse a algo ya mencionado. <em>"El sistema falló. <u>Este</u> error ocurrió porque..."</em></li>
+          <li><strong>Elipsis:</strong> omisión de elementos que pueden recuperarse del contexto. <em>"Juan fue al congreso y [Juan] presentó su ponencia."</em></li>
+          <li><strong>Marcadores textuales:</strong>
+            <ul style="padding-left:1.1rem;line-height:1.8;">
+              <li><em>sin embargo, no obstante, aunque</em> → contraste</li>
+              <li><em>por lo tanto, en consecuencia, así</em> → consecuencia</li>
+              <li><em>asimismo, además, también</em> → adición</li>
+              <li><em>por ejemplo, es decir, en otras palabras</em> → explicación</li>
+            </ul>
+          </li>
+          <li><strong>Cohesión léxica:</strong> sinonimia, antonimia, hiponimia usadas para evitar repetición.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div id="tab-ortografica" class="tab-content">
+      <h3>Dimensión Ortográfica</h3>
+
+      <h4>Tilde diacrítica</h4>
+      <div class="card" style="overflow-x:auto;margin-bottom:1rem;">
+        <table style="width:100%;border-collapse:collapse;font-size:.88rem;">
+          <thead>
+            <tr style="background:var(--primary);color:#fff;">
+              <th style="padding:.5rem .7rem;">Con tilde</th>
+              <th style="padding:.5rem .7rem;">Función</th>
+              <th style="padding:.5rem .7rem;">Sin tilde</th>
+              <th style="padding:.5rem .7rem;">Función</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="border-bottom:1px solid var(--border);">
+              <td style="padding:.5rem .7rem;font-weight:700;">tú</td>
+              <td style="padding:.5rem .7rem;">pronombre personal (<em>tú lo sabes</em>)</td>
+              <td style="padding:.5rem .7rem;font-weight:700;">tu</td>
+              <td style="padding:.5rem .7rem;">adjetivo posesivo (<em>tu libro</em>)</td>
+            </tr>
+            <tr style="border-bottom:1px solid var(--border);">
+              <td style="padding:.5rem .7rem;font-weight:700;">él</td>
+              <td style="padding:.5rem .7rem;">pronombre personal (<em>él llegó</em>)</td>
+              <td style="padding:.5rem .7rem;font-weight:700;">el</td>
+              <td style="padding:.5rem .7rem;">artículo (<em>el libro</em>)</td>
+            </tr>
+            <tr style="border-bottom:1px solid var(--border);">
+              <td style="padding:.5rem .7rem;font-weight:700;">sé</td>
+              <td style="padding:.5rem .7rem;">verbo saber/ser (<em>yo sé, sé bueno</em>)</td>
+              <td style="padding:.5rem .7rem;font-weight:700;">se</td>
+              <td style="padding:.5rem .7rem;">pronombre reflexivo (<em>se fue</em>)</td>
+            </tr>
+            <tr style="border-bottom:1px solid var(--border);">
+              <td style="padding:.5rem .7rem;font-weight:700;">mí</td>
+              <td style="padding:.5rem .7rem;">pronombre (<em>para mí</em>)</td>
+              <td style="padding:.5rem .7rem;font-weight:700;">mi</td>
+              <td style="padding:.5rem .7rem;">adjetivo posesivo (<em>mi casa</em>)</td>
+            </tr>
+            <tr style="border-bottom:1px solid var(--border);">
+              <td style="padding:.5rem .7rem;font-weight:700;">sí</td>
+              <td style="padding:.5rem .7rem;">afirmación / pronombre reflexivo (<em>sí, claro; para sí mismo</em>)</td>
+              <td style="padding:.5rem .7rem;font-weight:700;">si</td>
+              <td style="padding:.5rem .7rem;">condicional (<em>si llueve</em>)</td>
+            </tr>
+            <tr style="border-bottom:1px solid var(--border);">
+              <td style="padding:.5rem .7rem;font-weight:700;">más</td>
+              <td style="padding:.5rem .7rem;">adverbio de cantidad (<em>quiero más</em>)</td>
+              <td style="padding:.5rem .7rem;font-weight:700;">mas</td>
+              <td style="padding:.5rem .7rem;">conjunción adversativa = pero (<em>quise mas no pude</em>)</td>
+            </tr>
+            <tr>
+              <td style="padding:.5rem .7rem;font-weight:700;">aún</td>
+              <td style="padding:.5rem .7rem;">adverbio = todavía (<em>aún no llega</em>)</td>
+              <td style="padding:.5rem .7rem;font-weight:700;">aun</td>
+              <td style="padding:.5rem .7rem;">= incluso / aunque (<em>aun así, lo hizo</em>)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h4>Acentuación por tipo de palabra</h4>
+      <div class="card">
+        <ul style="margin:.4rem 0;padding-left:1.2rem;line-height:1.9;">
+          <li><strong>Agudas</strong> (acento en última sílaba): se tildan si terminan en <em>n, s</em> o vocal. Ej: <em>ca-fé, can-ción, a-más</em></li>
+          <li><strong>Graves/llanas</strong> (acento en penúltima): se tildan si NO terminan en <em>n, s</em> o vocal. Ej: <em>lá-piz, ár-bol, ál-bum</em></li>
+          <li><strong>Esdrújulas</strong> (acento en antepenúltima): siempre se tildan. Ej: <em>mé-di-co, pá-ja-ro, mú-si-ca</em></li>
+          <li><strong>Sobreesdrújulas</strong> (acento en ante-antepenúltima): siempre se tildan. Ej: <em>dí-ga-me-lo, cuén-ta-me-lo</em></li>
+        </ul>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- Práctica -->
+  <section id="practica">
+    <h2>Práctica <span id="quiz-score"></span></h2>
+
+    <div class="quiz-card" id="qr1">
+      <p class="question-text"><strong>ql-r1. (Comunicativa)</strong> Un investigador necesita redactar el objetivo de un protocolo de investigación académica. ¿Cuál de las siguientes opciones tiene el registro adecuado?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'qr1','incorrect','El uso de "queremos saber" es demasiado coloquial para un protocolo de investigación formal.')">A) "Queremos saber qué tan bueno es el sistema para los usuarios."</button>
+        <button class="option-btn" onclick="answer(this,'qr1','correct','Correcto. El lenguaje es formal, objetivo, impersonal ("se pretende") y usa terminología técnica ("evaluar la usabilidad"); adecuado para un protocolo académico.')">B) "El presente estudio pretende evaluar la usabilidad del sistema propuesto mediante una muestra representativa de usuarios."</button>
+        <button class="option-btn" onclick="answer(this,'qr1','incorrect','El tono es informal y coloquial ("está bueno", "nos pidieron"); no adecuado para un protocolo formal.')">C) "Este trabajo está bueno porque nos pidieron medir qué tan usable es el sistema."</button>
+        <button class="option-btn" onclick="answer(this,'qr1','incorrect','Aunque empieza más formal, "es muy importante hacerlo bien" es vago e informal para un objetivo de investigación.')">D) "Vamos a medir la usabilidad del sistema porque es muy importante hacerlo bien."</button>
+      </div>
+      <div class="feedback-box" id="fb-qr1"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('qr1')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="qr2">
+      <p class="question-text"><strong>ql-r2. (Gramatical — concordancia)</strong> Identifique la opción con concordancia correcta entre sujeto y verbo:</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'qr2','incorrect','"Los sistema" tiene falta de concordancia nominal: sistema es masculino singular, el artículo plural correcto es "los sistemas".')">A) "Los sistema de información permite la toma de decisiones eficientes."</button>
+        <button class="option-btn" onclick="answer(this,'qr2','incorrect','"permiten" no concuerda con "el sistema" (singular); debería ser "permite".')">B) "El sistema de información permiten la toma de decisiones eficientes."</button>
+        <button class="option-btn" onclick="answer(this,'qr2','correct','Correcto. "Los sistemas" (sujeto, plural) concuerda con "permiten" (verbo, plural); la concordancia nominal y verbal es correcta.')">C) "Los sistemas de información permiten la toma de decisiones eficientes."</button>
+        <button class="option-btn" onclick="answer(this,'qr2','incorrect','"Los sistemas" es plural, por lo que el verbo "permite" (singular) no concuerda.')">D) "Los sistemas de información permite la toma de decisiones eficientes."</button>
+      </div>
+      <div class="feedback-box" id="fb-qr2"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('qr2')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="qr3">
+      <p class="question-text"><strong>ql-r3. (Ortográfica — tilde diacrítica)</strong> Elija la oración con uso correcto de las tildes diacríticas (mi/mí, se/sé, el/él):</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'qr3','incorrect','"el" debería ser "él" (pronombre personal); "mi" debería ser "mí" (pronombre prepositivo).')">A) "No se si el vino para mi o para alguien más."</button>
+        <button class="option-btn" onclick="answer(this,'qr3','incorrect','"sé" está bien, pero "él" no tiene tilde cuando es artículo (debería ser "el libro").')">B) "No sé si él libro está sobre mi escritorio."</button>
+        <button class="option-btn" onclick="answer(this,'qr3','correct','Correcto. "sé" = verbo saber (1ª persona); "él" = pronombre personal (sujeto); "mí" = pronombre prepositivo (después de "para"). Todas las tildes son correctas.')">C) "No sé si él lo hizo para mí o para otra persona."</button>
+        <button class="option-btn" onclick="answer(this,'qr3','incorrect','"él" debería ser "el" (artículo); y "mi" necesita tilde al ser pronombre prepositivo: "para mí".')">D) "No sé si él sistema fue diseñado para mi comodidad."</button>
+      </div>
+      <div class="feedback-box" id="fb-qr3"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('qr3')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="qr4">
+      <p class="question-text"><strong>ql-r4. (Gramatical — marcadores textuales)</strong> Se quiere expresar una consecuencia entre dos ideas: "El sistema tuvo varios fallos de seguridad. _______, los datos de los usuarios quedaron expuestos." ¿Qué marcador es el más adecuado?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'qr4','incorrect','"Sin embargo" introduce un contraste o refutación; no una consecuencia.')">A) Sin embargo</button>
+        <button class="option-btn" onclick="answer(this,'qr4','incorrect','"Asimismo" introduce una idea adicional o equivalente; no una consecuencia.')">B) Asimismo</button>
+        <button class="option-btn" onclick="answer(this,'qr4','correct','Correcto. "En consecuencia" introduce la consecuencia lógica de lo anterior: los fallos de seguridad son la causa y la exposición de datos es el efecto.')">C) En consecuencia</button>
+        <button class="option-btn" onclick="answer(this,'qr4','incorrect','"Por ejemplo" introduce una ilustración o caso específico; no expresa consecuencia.')">D) Por ejemplo</button>
+      </div>
+      <div class="feedback-box" id="fb-qr4"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('qr4')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="qr5">
+      <p class="question-text"><strong>ql-r5. (Ortográfica — acentuación)</strong> ¿Cuál de las siguientes palabras tiene la tilde correctamente colocada según las reglas de acentuación?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'qr5','incorrect','"Exámen" es incorrecta: es palabra grave que termina en "n", por lo que NO se acentúa. La forma correcta es "examen".')">A) Exámen</button>
+        <button class="option-btn" onclick="answer(this,'qr5','incorrect','"Informatica" es incorrecta: es esdrújula (la sílaba tónica es IN-for-má-ti-ca) y siempre se acentúa: "Informática".')">B) Informatica</button>
+        <button class="option-btn" onclick="answer(this,'qr5','correct','Correcto. "Médico" es esdrújula (la carga tonal está en la antepenúltima sílaba MÉ-di-co), y las esdrújulas siempre llevan tilde.')">C) Médico</button>
+        <button class="option-btn" onclick="answer(this,'qr5','incorrect','"Computadór" es incorrecta: es palabra grave que termina en "r", por lo que NO lleva tilde. La forma correcta es "computador".')">D) Computadór</button>
+      </div>
+      <div class="feedback-box" id="fb-qr5"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('qr5')">Reintentar</button>
+    </div>
+
+  </section>
+
+  <div class="page-nav">
+    <a href="1-comprension-lectora.html" class="btn btn-secondary">← Comprensión Lectora</a>
+    <a href="../../index.html" class="btn btn-primary">Inicio →</a>
+  </div>
+
+</div>
+
+<script src="../../js/quiz.js"></script>
+</body>
+</html>

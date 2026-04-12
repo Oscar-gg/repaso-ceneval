@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>4.1 Tiempos, Costos y Riesgo — EGEL Plus ISOFT</title>
+  <link rel="stylesheet" href="../../css/styles.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a class="nav-brand" href="../../index.html">EGEL Plus ISOFT</a>
+    <button class="hamburger" onclick="toggleMenu()" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-links" id="navLinks">
+      <a href="../../index.html">Inicio</a>
+      <a href="index.html">Gestión</a>
+      <a href="2-calidad.html">Calidad</a>
+      <a href="3-metodologias.html">Metodologías</a>
+    </div>
+  </div>
+</nav>
+
+<div class="hero" style="background:linear-gradient(135deg,#1a3a5c 0%,#c0392b 100%);">
+  <nav class="breadcrumb">
+    <a href="../../index.html">Inicio</a> ›
+    <a href="index.html">Área 4 · Gestión</a> ›
+    <span>4.1 Tiempos, Costos y Riesgo</span>
+  </nav>
+  <h1>4.1 · Gestión de Tiempos, Costos y Riesgo</h1>
+  <p>Estimación, cronograma, valor ganado y gestión de riesgos</p>
+  <div class="badge-row">
+    <span class="badge">8 reactivos en el examen</span>
+    <span class="badge">26.7% del Área 4</span>
+  </div>
+</div>
+
+<div class="container">
+
+  <section id="contenido">
+    <h2>Contenido</h2>
+
+    <h3>Técnicas de estimación</h3>
+    <div class="card" style="overflow-x:auto;margin-bottom:1rem;">
+      <table style="width:100%;border-collapse:collapse;font-size:.88rem;">
+        <thead>
+          <tr style="background:var(--primary);color:#fff;">
+            <th style="padding:.5rem .7rem;">Técnica</th>
+            <th style="padding:.5rem .7rem;">Descripción</th>
+            <th style="padding:.5rem .7rem;">Enfoque</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom:1px solid var(--border);">
+            <td style="padding:.5rem .7rem;font-weight:700;">COCOMO</td>
+            <td style="padding:.5rem .7rem;">Modelo paramétrico basado en KLOC: <em>E = a × (KLOC)^b</em>. Variantes: básico, intermedio, detallado.</td>
+            <td style="padding:.5rem .7rem;">Bottom-up paramétrico</td>
+          </tr>
+          <tr style="border-bottom:1px solid var(--border);">
+            <td style="padding:.5rem .7rem;font-weight:700;">Puntos de Función (FPA)</td>
+            <td style="padding:.5rem .7rem;">Cuenta entradas, salidas, consultas, archivos e interfaces, independientemente del lenguaje.</td>
+            <td style="padding:.5rem .7rem;">Funcionalidad del usuario</td>
+          </tr>
+          <tr style="border-bottom:1px solid var(--border);">
+            <td style="padding:.5rem .7rem;font-weight:700;">Story Points / Planning Poker</td>
+            <td style="padding:.5rem .7rem;">El equipo asigna puntos relativos de complejidad mediante cartas Fibonacci; se itera hasta consenso.</td>
+            <td style="padding:.5rem .7rem;">Ágil, relativo</td>
+          </tr>
+          <tr style="border-bottom:1px solid var(--border);">
+            <td style="padding:.5rem .7rem;font-weight:700;">Estimación análoga</td>
+            <td style="padding:.5rem .7rem;">Se basa en datos históricos de proyectos similares como referencia.</td>
+            <td style="padding:.5rem .7rem;">Top-down</td>
+          </tr>
+          <tr>
+            <td style="padding:.5rem .7rem;font-weight:700;">Técnica Delphi</td>
+            <td style="padding:.5rem .7rem;">Rondas iterativas de consulta anónima a expertos hasta llegar a consenso.</td>
+            <td style="padding:.5rem .7rem;">Juicio de expertos</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>Cronograma — herramientas</h3>
+    <div class="three-col">
+      <div class="card">
+        <h4 style="color:var(--primary);">Diagrama de Gantt</h4>
+        <p>Barras horizontales que representan la duración de cada tarea en el tiempo. Muestra dependencias y holguras. Fácil de leer por stakeholders no técnicos.</p>
+      </div>
+      <div class="card">
+        <h4 style="color:var(--primary);">CPM — Ruta Crítica</h4>
+        <p>Identifica la secuencia de actividades más larga (ruta crítica). Cualquier retraso en ella retrasa el proyecto completo. Las actividades fuera de la ruta crítica tienen holgura.</p>
+      </div>
+      <div class="card">
+        <h4 style="color:var(--primary);">PERT</h4>
+        <p>Usa tres estimaciones por tarea:</p>
+        <ul style="padding-left:1.1rem;line-height:1.8;font-size:.9rem;">
+          <li><strong>O:</strong> Optimista</li>
+          <li><strong>M:</strong> Más probable</li>
+          <li><strong>P:</strong> Pesimista</li>
+        </ul>
+        <p>Duración esperada: <em>t = (O + 4M + P) / 6</em></p>
+      </div>
+    </div>
+
+    <h3 style="margin-top:1.5rem;">Valor Ganado — EVM (Earned Value Management)</h3>
+    <div class="card" style="overflow-x:auto;">
+      <table style="width:100%;border-collapse:collapse;font-size:.88rem;">
+        <thead>
+          <tr style="background:var(--primary);color:#fff;">
+            <th style="padding:.5rem .7rem;">Métrica</th>
+            <th style="padding:.5rem .7rem;">Nombre</th>
+            <th style="padding:.5rem .7rem;">Significado</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom:1px solid var(--border);">
+            <td style="padding:.5rem .7rem;font-weight:700;">PV</td>
+            <td style="padding:.5rem .7rem;">Planned Value</td>
+            <td style="padding:.5rem .7rem;">Valor del trabajo planificado a esta fecha</td>
+          </tr>
+          <tr style="border-bottom:1px solid var(--border);">
+            <td style="padding:.5rem .7rem;font-weight:700;">EV</td>
+            <td style="padding:.5rem .7rem;">Earned Value</td>
+            <td style="padding:.5rem .7rem;">Valor del trabajo realmente completado</td>
+          </tr>
+          <tr style="border-bottom:1px solid var(--border);">
+            <td style="padding:.5rem .7rem;font-weight:700;">AC</td>
+            <td style="padding:.5rem .7rem;">Actual Cost</td>
+            <td style="padding:.5rem .7rem;">Costo real incurrido hasta la fecha</td>
+          </tr>
+          <tr style="border-bottom:1px solid var(--border);">
+            <td style="padding:.5rem .7rem;font-weight:700;">CPI</td>
+            <td style="padding:.5rem .7rem;">Cost Performance Index</td>
+            <td style="padding:.5rem .7rem;">EV/AC · CPI &lt; 1 = sobre presupuesto; CPI &gt; 1 = bajo presupuesto</td>
+          </tr>
+          <tr>
+            <td style="padding:.5rem .7rem;font-weight:700;">SPI</td>
+            <td style="padding:.5rem .7rem;">Schedule Performance Index</td>
+            <td style="padding:.5rem .7rem;">EV/PV · SPI &lt; 1 = retrasado; SPI &gt; 1 = adelantado</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 style="margin-top:1.5rem;">Gestión de riesgos</h3>
+    <div class="card">
+      <p><strong>Proceso:</strong> Identificar → Analizar (probabilidad × impacto) → Planificar respuesta → Monitorear y controlar</p>
+      <p><strong>Estrategias de respuesta:</strong></p>
+      <ul style="margin:.4rem 0;padding-left:1.2rem;line-height:1.9;">
+        <li><strong>Evitar (Avoid):</strong> eliminar la causa del riesgo cambiando el plan</li>
+        <li><strong>Mitigar (Mitigate):</strong> reducir la probabilidad o el impacto</li>
+        <li><strong>Transferir (Transfer):</strong> trasladar el impacto a un tercero (seguros, outsourcing)</li>
+        <li><strong>Aceptar (Accept):</strong> reconocer el riesgo y preparar un plan de contingencia</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Práctica -->
+  <section id="practica">
+    <h2>Práctica <span id="quiz-score"></span></h2>
+
+    <div class="quiz-card" id="qg1">
+      <p class="question-text"><strong>1.</strong> En Planning Poker, el desarrollador A propone 3 puntos, B propone 8, C propone 3 y D propone 13. El CPI del sprint pasado fue 0.85. ¿Qué indica el CPI &lt; 1?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'qg1','incorrect','CPI > 1 indicaría que el proyecto está bajo presupuesto.')">A) El proyecto está bajo presupuesto (gastando menos de lo planeado)</button>
+        <button class="option-btn" onclick="answer(this,'qg1','correct','Correcto. CPI = EV/AC. Si CPI < 1, el costo real (AC) es mayor al valor ganado (EV), lo que significa que el proyecto está gastando más de lo que produce: está sobre presupuesto.')">B) El proyecto está sobre presupuesto (costo real > valor ganado)</button>
+        <button class="option-btn" onclick="answer(this,'qg1','incorrect','El CPI mide costo, no tiempo. SPI < 1 indica retraso en el cronograma.')">C) El proyecto está retrasado respecto al cronograma</button>
+        <button class="option-btn" onclick="answer(this,'qg1','incorrect','CPI = 1 indicaría que el proyecto está exactamente en presupuesto.')">D) El proyecto está exactamente en presupuesto</button>
+      </div>
+      <div class="feedback-box" id="fb-qg1"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('qg1')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="qg2">
+      <p class="question-text"><strong>2.</strong> Un proyecto de software contrata un seguro para cubrir las pérdidas económicas si el proveedor de cloud sufre una caída mayor. Esta estrategia de respuesta al riesgo es:</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'qg2','incorrect','Evitar implica eliminar el riesgo cambiando el plan (ej. no usar cloud); aquí el riesgo permanece.')">A) Evitar</button>
+        <button class="option-btn" onclick="answer(this,'qg2','incorrect','Mitigar reduce la probabilidad o el impacto, pero el impacto financiero aquí se traslada a la aseguradora.')">B) Mitigar</button>
+        <button class="option-btn" onclick="answer(this,'qg2','correct','Correcto. Transferir traslada el impacto económico a un tercero (aseguradora, proveedor externo). El riesgo no desaparece pero otro absorbe el costo si ocurre.')">C) Transferir</button>
+        <button class="option-btn" onclick="answer(this,'qg2','incorrect','Aceptar implicaría reconocer el riesgo sin tomar acción, o preparar un plan de contingencia, no contratar un seguro.')">D) Aceptar</button>
+      </div>
+      <div class="feedback-box" id="fb-qg2"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('qg2')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="qg3">
+      <p class="question-text"><strong>3.</strong> Una actividad está en la ruta crítica de un proyecto. ¿Cuál es la implicación directa?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'qg3','incorrect','No necesariamente; la ruta crítica incluye las actividades más largas/dependientes, no las más costosas.')">A) La actividad tiene el mayor costo del proyecto</button>
+        <button class="option-btn" onclick="answer(this,'qg3','correct','Correcto. Las actividades en la ruta crítica tienen holgura = 0. Cualquier retraso en ellas retrasará directamente la fecha de entrega del proyecto completo.')">B) Cualquier retraso en ella retrasa la fecha de entrega del proyecto</button>
+        <button class="option-btn" onclick="answer(this,'qg3','incorrect','Las actividades en la ruta crítica tienen holgura = 0; no tienen tiempo de holgura para absorber retrasos.')">C) La actividad tiene mayor holgura para absorber retrasos</button>
+        <button class="option-btn" onclick="answer(this,'qg3','incorrect','Las actividades en la ruta crítica son parte del cronograma normal; no son "adicionales".')">D) La actividad es adicional y puede eliminarse sin afectar el proyecto</button>
+      </div>
+      <div class="feedback-box" id="fb-qg3"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('qg3')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="qg4">
+      <p class="question-text"><strong>4.</strong> Ordene el proceso de gestión de riesgos en la secuencia correcta:</p>
+      <p style="font-size:.9rem;color:var(--muted);">1-Monitorear y controlar &nbsp; 2-Identificar &nbsp; 3-Planificar respuesta &nbsp; 4-Analizar</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'qg4','incorrect','No se puede analizar antes de identificar los riesgos.')">A) 4 → 2 → 3 → 1</button>
+        <button class="option-btn" onclick="answer(this,'qg4','correct','Correcto. El proceso es: Identificar (2) → Analizar probabilidad e impacto (4) → Planificar respuesta (3) → Monitorear y controlar (1).')">B) 2 → 4 → 3 → 1</button>
+        <button class="option-btn" onclick="answer(this,'qg4','incorrect','El monitoreo es continuo y se hace después de planificar respuestas, no antes.')">C) 2 → 3 → 1 → 4</button>
+        <button class="option-btn" onclick="answer(this,'qg4','incorrect','No se puede planificar respuestas antes de analizar los riesgos.')">D) 2 → 3 → 4 → 1</button>
+      </div>
+      <div class="feedback-box" id="fb-qg4"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('qg4')">Reintentar</button>
+    </div>
+
+  </section>
+
+  <div class="page-nav">
+    <a href="index.html" class="btn btn-secondary">← Área 4 · Gestión</a>
+    <a href="2-calidad.html" class="btn btn-primary">4.2 Calidad →</a>
+  </div>
+
+</div>
+
+<script src="../../js/quiz.js"></script>
+</body>
+</html>

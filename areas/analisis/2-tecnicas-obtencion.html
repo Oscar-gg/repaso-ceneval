@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>1.2 Técnicas de Obtención — EGEL Plus ISOFT</title>
+  <link rel="stylesheet" href="../../css/styles.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a class="nav-brand" href="../../index.html">EGEL Plus ISOFT</a>
+    <button class="hamburger" onclick="toggleMenu()" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-links" id="navLinks">
+      <a href="../../index.html">Inicio</a>
+      <a href="index.html">Análisis</a>
+      <a href="1-tipos-requerimientos.html">Tipos</a>
+      <a href="3-documentacion.html">Documentación</a>
+    </div>
+  </div>
+</nav>
+
+<div class="hero" style="background:linear-gradient(135deg,#1a3a5c 0%,#2e86c1 100%);">
+  <nav class="breadcrumb">
+    <a href="../../index.html">Inicio</a> ›
+    <a href="index.html">Área 1 · Análisis</a> ›
+    <span>1.2 Técnicas de Obtención</span>
+  </nav>
+  <h1>1.2 · Técnicas de Obtención de Requerimientos</h1>
+  <p>Elicitación, priorización y validación de requerimientos</p>
+  <div class="badge-row">
+    <span class="badge">9 reactivos en el examen</span>
+    <span class="badge">29% del Área 1</span>
+  </div>
+</div>
+
+<div class="container">
+
+  <section id="contenido">
+    <h2>Contenido</h2>
+
+    <h3>Técnicas de elicitación</h3>
+    <div class="card" style="overflow-x:auto;">
+      <table style="width:100%;border-collapse:collapse;font-size:.88rem;">
+        <thead>
+          <tr style="background:var(--primary);color:#fff;">
+            <th style="padding:.5rem .7rem;text-align:left;">Técnica</th>
+            <th style="padding:.5rem .7rem;text-align:left;">Descripción</th>
+            <th style="padding:.5rem .7rem;text-align:left;">Mejor para</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom:1px solid var(--border);">
+            <td style="padding:.5rem .7rem;font-weight:700;">Entrevistas</td>
+            <td style="padding:.5rem .7rem;">Conversaciones directas con stakeholders. Pueden ser estructuradas (preguntas fijas) o no estructuradas (abiertas).</td>
+            <td style="padding:.5rem .7rem;">Explorar necesidades, motivaciones y contexto con expertos clave.</td>
+          </tr>
+          <tr style="border-bottom:1px solid var(--border);">
+            <td style="padding:.5rem .7rem;font-weight:700;">Cuestionarios / encuestas</td>
+            <td style="padding:.5rem .7rem;">Preguntas escritas distribuidas a muchos usuarios simultáneamente.</td>
+            <td style="padding:.5rem .7rem;">Obtener datos cuantitativos de poblaciones grandes.</td>
+          </tr>
+          <tr style="border-bottom:1px solid var(--border);">
+            <td style="padding:.5rem .7rem;font-weight:700;">Observación / etnografía</td>
+            <td style="padding:.5rem .7rem;">El analista observa cómo los usuarios trabajan en su entorno real, sin interrumpirlos.</td>
+            <td style="padding:.5rem .7rem;">Capturar procesos implícitos que los usuarios no saben describir o que dan por sentados.</td>
+          </tr>
+          <tr style="border-bottom:1px solid var(--border);">
+            <td style="padding:.5rem .7rem;font-weight:700;">Talleres JAD / RAD</td>
+            <td style="padding:.5rem .7rem;">Joint / Rapid Application Development: sesiones grupales facilitadas con stakeholders y desarrolladores.</td>
+            <td style="padding:.5rem .7rem;">Llegar a consenso rápido; reducir tiempo de elicitación.</td>
+          </tr>
+          <tr style="border-bottom:1px solid var(--border);">
+            <td style="padding:.5rem .7rem;font-weight:700;">Prototipado</td>
+            <td style="padding:.5rem .7rem;">Construcción de una versión preliminar (baja o alta fidelidad) para obtener retroalimentación.</td>
+            <td style="padding:.5rem .7rem;">Requerimientos de UI/UX difusos; validar comprensión.</td>
+          </tr>
+          <tr>
+            <td style="padding:.5rem .7rem;font-weight:700;">Análisis de documentos</td>
+            <td style="padding:.5rem .7rem;">Revisión de manuales, formularios, reportes y sistemas existentes.</td>
+            <td style="padding:.5rem .7rem;">Sistemas de reemplazo; cuando existen procesos formalizados.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 style="margin-top:1.5rem;">Técnicas de priorización</h3>
+    <div class="three-col">
+      <div class="card">
+        <h4 style="color:var(--primary);">MoSCoW</h4>
+        <p>Clasifica requerimientos en cuatro categorías:</p>
+        <ul style="margin:.4rem 0;padding-left:1.1rem;line-height:1.8;">
+          <li><strong>M</strong>ust have — imprescindible</li>
+          <li><strong>S</strong>hould have — importante pero no crítico</li>
+          <li><strong>C</strong>ould have — deseable si hay tiempo</li>
+          <li><strong>W</strong>on't have (now) — fuera de alcance</li>
+        </ul>
+        <p>Muy usado en contextos ágiles (Scrum, XP).</p>
+      </div>
+      <div class="card">
+        <h4 style="color:var(--primary);">100 puntos (Wiegers)</h4>
+        <p>Cada stakeholder distribuye 100 puntos entre todos los requerimientos según su valor percibido. Los requerimientos con más puntos tienen mayor prioridad.</p>
+        <p>Ventaja: fuerza decisiones explícitas de compensación entre requerimientos.</p>
+      </div>
+      <div class="card">
+        <h4 style="color:var(--primary);">Planning Poker</h4>
+        <p>El equipo estima el esfuerzo relativo usando cartas con valores de la serie Fibonacci (1, 2, 3, 5, 8, 13, 21…). Todos revelan su estimación al mismo tiempo para evitar sesgos.</p>
+        <p>Se repite hasta llegar a consenso. Combina estimación con priorización.</p>
+      </div>
+    </div>
+
+    <h3 style="margin-top:1.5rem;">Validación de requerimientos</h3>
+    <div class="card">
+      <p>La validación garantiza que los requerimientos documentados representan correctamente las necesidades del cliente:</p>
+      <ul style="margin:.5rem 0;padding-left:1.2rem;line-height:1.9;">
+        <li><strong>Revisiones / inspecciones:</strong> equipo de pares revisa el documento SRS buscando inconsistencias, ambigüedades y omisiones.</li>
+        <li><strong>Prototipado de validación:</strong> prototipo para que el cliente confirme o corrija los requerimientos.</li>
+        <li><strong>Criterios SMART:</strong> verificar que cada requerimiento sea específico, medible, alcanzable, relevante y temporal.</li>
+        <li><strong>Trazabilidad:</strong> cada requerimiento tiene identificador único; se puede trazar hacia casos de prueba.</li>
+      </ul>
+    </div>
+
+    <h3 style="margin-top:1.5rem;">Marco de métodos UX — Rohrer (2022)</h3>
+    <div class="card card-info">
+      <p>El artículo de Rohrer (Nielsen Norman Group) presenta una <strong>matriz bidimensional</strong> para elegir el método de investigación adecuado:</p>
+      <div class="two-col" style="margin-top:1rem;">
+        <div>
+          <h5>Dimensión 1: Actitudinal vs. Conductual</h5>
+          <ul style="padding-left:1.1rem;line-height:1.8;">
+            <li><strong>Actitudinal</strong> ("qué dicen"): encuestas, grupos de enfoque</li>
+            <li><strong>Conductual</strong> ("qué hacen"): pruebas de usabilidad, eyetracking, analítica</li>
+          </ul>
+        </div>
+        <div>
+          <h5>Dimensión 2: Cualitativo vs. Cuantitativo</h5>
+          <ul style="padding-left:1.1rem;line-height:1.8;">
+            <li><strong>Cualitativo</strong>: responde "por qué" y "cómo corregirlo" (muestra pequeña)</li>
+            <li><strong>Cuantitativo</strong>: responde "cuántos" y "cuánto" (muestras grandes)</li>
+          </ul>
+        </div>
+      </div>
+      <p style="margin-top:.8rem;"><strong>Fases del proyecto:</strong> Generativa (estrategia) → Formativa (diseño) → Sumativa (lanzamiento).</p>
+    </div>
+  </section>
+
+  <!-- Recursos bibliográficos -->
+  <section id="recursos">
+    <h2>Recursos Bibliográficos</h2>
+
+    <div class="resource-block">
+      <div class="resource-header">
+        <span class="resource-type-badge web">Artículo web</span>
+        <strong>Rohrer, C. (2022). <em>When to use which user-experience research methods.</em> Nielsen Norman Group.</strong>
+      </div>
+      <div class="resource-summary">
+        <h4>Resumen del recurso</h4>
+        <p>El artículo propone un marco de tres dimensiones para seleccionar el método de investigación UX más adecuado. La dimensión <strong>actitudinal vs. conductual</strong> distingue entre lo que los usuarios dicen (encuestas, entrevistas, focus groups) y lo que realmente hacen (pruebas de usabilidad, A/B testing, analítica). La dimensión <strong>cualitativo vs. cuantitativo</strong> separa la investigación orientada a entender el "por qué" (muestras pequeñas, profundidad) de la que mide magnitudes (muestras grandes, estadística). Finalmente, el <strong>contexto de uso del producto</strong> va de scripted a natural. El artículo enfatiza que la mayoría de los equipos sólo usa uno o dos métodos, perdiendo la riqueza de la triangulación metodológica.</p>
+      </div>
+      <div class="resource-questions">
+        <h4>Preguntas derivadas del recurso</h4>
+
+        <div class="quiz-card" id="rq2-1">
+          <p class="question-text"><strong>RQ 2.1.</strong> Un equipo quiere saber <em>por qué</em> los usuarios abandonan el carrito de compra antes de pagar. Según el marco de Rohrer (2022), el método más adecuado es:</p>
+          <div class="options">
+            <button class="option-btn" onclick="answer(this,'rq2-1','incorrect','La analítica web es cuantitativa y conductual: dice CUÁNTOS abandonan, no POR QUÉ.')">A) Analítica web (Google Analytics)</button>
+            <button class="option-btn" onclick="answer(this,'rq2-1','correct','Correcto. Las pruebas de usabilidad son cualitativas y conductuales: observan lo que el usuario hace y permiten preguntar por qué, respondiendo "cómo corregirlo".')">B) Prueba de usabilidad moderada</button>
+            <button class="option-btn" onclick="answer(this,'rq2-1','incorrect','El A/B testing compara variantes cuantitativamente, no explica el motivo del abandono.')">C) A/B testing</button>
+            <button class="option-btn" onclick="answer(this,'rq2-1','incorrect','La encuesta es actitudinal; los usuarios podrían no saber o no reportar honestamente el motivo real del abandono.')">D) Encuesta cerrada a 500 usuarios</button>
+          </div>
+          <div class="feedback-box" id="fb-rq2-1"></div>
+          <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('rq2-1')">Reintentar</button>
+        </div>
+
+        <div class="quiz-card" id="rq2-2">
+          <p class="question-text"><strong>RQ 2.2.</strong> En las fases de proyecto descritas por Rohrer, ¿qué métodos corresponden a la fase <em>generativa</em> (de estrategia, al inicio del proyecto)?</p>
+          <div class="options">
+            <button class="option-btn" onclick="answer(this,'rq2-2','correct','Correcto. Los estudios de campo (field studies) y las entrevistas en profundidad son métodos generativos: ayudan a descubrir necesidades antes de diseñar.')">A) Estudios de campo y entrevistas en profundidad</button>
+            <button class="option-btn" onclick="answer(this,'rq2-2','incorrect','Las pruebas de usabilidad y el card sorting son métodos formativos, útiles durante el diseño, no al inicio.')">B) Pruebas de usabilidad y card sorting</button>
+            <button class="option-btn" onclick="answer(this,'rq2-2','incorrect','El benchmarking y el A/B testing son métodos sumativos, para evaluar después del lanzamiento.')">C) Benchmarking y A/B testing</button>
+            <button class="option-btn" onclick="answer(this,'rq2-2','incorrect','La analítica de clickstream es sumativa; requiere que el producto ya esté en producción.')">D) Analítica de clickstream</button>
+          </div>
+          <div class="feedback-box" id="fb-rq2-2"></div>
+          <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('rq2-2')">Reintentar</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="resource-block">
+      <div class="resource-header">
+        <span class="resource-type-badge libro">Libro</span>
+        <strong>Patton, J. y Economy, P. (2014). <em>User story mapping.</em> O'Reilly.</strong>
+      </div>
+      <p>Capítulos relevantes: estructura de las historias de usuario, criterios INVEST, mapeo de backlog por actividad de usuario. Complementa las técnicas de elicitación con un enfoque visual para organizar requerimientos.</p>
+    </div>
+  </section>
+
+  <!-- Práctica -->
+  <section id="practica">
+    <h2>Práctica <span id="quiz-score"></span></h2>
+
+    <div class="quiz-card" id="q2-1">
+      <p class="question-text"><strong>1.</strong> Un analista necesita capturar los procesos que los operadores de una planta realizan de forma automática, sin documentarlos ni ser conscientes de ellos. ¿Cuál es la técnica de elicitación más adecuada?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q2-1','incorrect','Las entrevistas capturan lo que los usuarios pueden articular verbalmente; los procesos implícitos no se expresan en entrevistas.')">A) Entrevista estructurada</button>
+        <button class="option-btn" onclick="answer(this,'q2-1','incorrect','Los cuestionarios dependen de que el usuario conozca y pueda describir su propio proceso.')">B) Cuestionario</button>
+        <button class="option-btn" onclick="answer(this,'q2-1','correct','Correcto. La observación/etnografía permite capturar procesos implícitos y conocimiento tácito que los usuarios ejecutan sin ser conscientes de que lo hacen.')">C) Observación / etnografía</button>
+        <button class="option-btn" onclick="answer(this,'q2-1','incorrect','El prototipado valida requerimientos ya identificados; no sirve para descubrir procesos desconocidos.')">D) Prototipado</button>
+      </div>
+      <div class="feedback-box" id="fb-q2-1"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q2-1')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q2-2">
+      <p class="question-text"><strong>2.</strong> En una reunión de priorización, cada stakeholder recibe 100 puntos que debe distribuir entre 20 requerimientos según el valor que le asigna. La técnica usada es:</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q2-2','incorrect','MoSCoW clasifica en 4 categorías; no implica distribuir puntos.')">A) MoSCoW</button>
+        <button class="option-btn" onclick="answer(this,'q2-2','correct','Correcto. La técnica de los 100 puntos (Wiegers) distribuye un presupuesto fijo de puntos entre los requerimientos para forzar decisiones explícitas.')">B) 100 puntos (Wiegers)</button>
+        <button class="option-btn" onclick="answer(this,'q2-2','incorrect','Planning Poker usa cartas y sirve para estimar esfuerzo, no para distribuir valor entre requerimientos.')">C) Planning Poker</button>
+        <button class="option-btn" onclick="answer(this,'q2-2','incorrect','El análisis costo-beneficio compara valor económico vs. costo de implementación.')">D) Análisis costo-beneficio</button>
+      </div>
+      <div class="feedback-box" id="fb-q2-2"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q2-2')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q2-3">
+      <p class="question-text"><strong>3.</strong> La técnica de priorización MoSCoW clasifica los requerimientos en cuatro categorías. ¿Cuál de las siguientes opciones refleja correctamente el significado de la letra "W"?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q2-3','incorrect','Won\'t have (now) no significa que sea innecesario, sino que está fuera del alcance del release actual.')">A) Won't have — el requerimiento nunca se implementará</button>
+        <button class="option-btn" onclick="answer(this,'q2-3','correct','Correcto. "Won\'t have (now)" significa que el requerimiento no se incluirá en este release, pero podría incluirse en el futuro.')">B) Won't have (now) — fuera del alcance del release actual, posible en futuras versiones</button>
+        <button class="option-btn" onclick="answer(this,'q2-3','incorrect','"Would have" no es parte de la nomenclatura MoSCoW estándar.')">C) Would have — el cliente lo desearía si el presupuesto lo permitiera</button>
+        <button class="option-btn" onclick="answer(this,'q2-3','incorrect','"Worth" no es parte de la nomenclatura MoSCoW.')">D) Worth having — tiene valor pero bajo retorno de inversión</button>
+      </div>
+      <div class="feedback-box" id="fb-q2-3"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q2-3')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q2-4">
+      <p class="question-text"><strong>4.</strong> Durante una sesión de Planning Poker, el desarrollador A propone 3 puntos para una Historia de Usuario y el desarrollador B propone 13 puntos. ¿Cuál es el siguiente paso correcto?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q2-4','incorrect','Promediar elimina la discusión que hace valioso al Planning Poker y puede resultar en un número que nadie eligió.')">A) Calcular el promedio (8 puntos) y continuar</button>
+        <button class="option-btn" onclick="answer(this,'q2-4','incorrect','El Scrum Master no debe imponer una estimación; el equipo debe llegar a consenso.')">B) El Scrum Master decide el valor correcto</button>
+        <button class="option-btn" onclick="answer(this,'q2-4','correct','Correcto. La divergencia grande dispara una discusión: A y B explican su razonamiento, luego se vota de nuevo hasta llegar a consenso.')">C) Ambos explican su razonamiento y el equipo vota de nuevo</button>
+        <button class="option-btn" onclick="answer(this,'q2-4','incorrect','Desechar una historia por desacuerdo de estimación no es el propósito; la conversación es la parte valiosa.')">D) Descartar la historia y pasar a la siguiente</button>
+      </div>
+      <div class="feedback-box" id="fb-q2-4"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q2-4')">Reintentar</button>
+    </div>
+
+  </section>
+
+  <div class="page-nav">
+    <a href="1-tipos-requerimientos.html" class="btn btn-secondary">← 1.1 Tipos de Requerimientos</a>
+    <a href="3-documentacion.html" class="btn btn-primary">1.3 Documentación →</a>
+  </div>
+
+</div>
+
+<script src="../../js/quiz.js"></script>
+</body>
+</html>

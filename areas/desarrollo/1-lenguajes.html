@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>3.1 Lenguajes de Programación — EGEL Plus ISOFT</title>
+  <link rel="stylesheet" href="../../css/styles.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a class="nav-brand" href="../../index.html">EGEL Plus ISOFT</a>
+    <button class="hamburger" onclick="toggleMenu()" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-links" id="navLinks">
+      <a href="../../index.html">Inicio</a>
+      <a href="index.html">Desarrollo</a>
+      <a href="2-paradigmas.html">Paradigmas</a>
+      <a href="3-entornos.html">Entornos</a>
+    </div>
+  </div>
+</nav>
+
+<div class="hero" style="background:linear-gradient(135deg,#1a3a5c 0%,#6c3483 100%);">
+  <nav class="breadcrumb">
+    <a href="../../index.html">Inicio</a> ›
+    <a href="index.html">Área 3 · Desarrollo</a> ›
+    <span>3.1 Lenguajes de Programación</span>
+  </nav>
+  <h1>3.1 · Lenguajes de Programación</h1>
+  <p>Clasificación, tipado, estructuras de datos y uso por dominio</p>
+  <div class="badge-row">
+    <span class="badge">10 reactivos en el examen</span>
+    <span class="badge">20.4% del Área 3</span>
+  </div>
+</div>
+
+<div class="container">
+
+  <section id="contenido">
+    <h2>Contenido</h2>
+
+    <h3>Clasificación por ejecución</h3>
+    <div class="three-col">
+      <div class="card">
+        <h4 style="color:var(--primary);">Compilados</h4>
+        <p>El código fuente se traduce a código máquina <strong>antes</strong> de ejecutarse. Ejecución rápida; depuración más difícil.</p>
+        <p><strong>Ejemplos:</strong> C, C++, Go, Rust, Fortran</p>
+        <p><strong>Uso:</strong> sistemas embebidos, sistemas operativos, aplicaciones de alto desempeño.</p>
+      </div>
+      <div class="card">
+        <h4 style="color:var(--primary);">Interpretados</h4>
+        <p>Un intérprete ejecuta el código fuente <strong>línea a línea</strong> en tiempo de ejecución. Mayor flexibilidad; menor desempeño bruto.</p>
+        <p><strong>Ejemplos:</strong> Python, Ruby, PHP, Perl, JavaScript (clásicamente)</p>
+        <p><strong>Uso:</strong> scripting, IA/ML, prototipado rápido, web backend.</p>
+      </div>
+      <div class="card">
+        <h4 style="color:var(--primary);">Bytecode + JIT</h4>
+        <p>El código fuente se compila a un bytecode intermedio que ejecuta una máquina virtual, con optimización JIT (Just-In-Time).</p>
+        <p><strong>Ejemplos:</strong> Java (JVM), C# (.NET CLR), Kotlin, Scala</p>
+        <p><strong>Uso:</strong> aplicaciones empresariales, multiplataforma.</p>
+      </div>
+    </div>
+
+    <h3 style="margin-top:1.5rem;">Clasificación por tipado</h3>
+    <div class="two-col">
+      <div class="card">
+        <h4 style="color:var(--primary);">Tipado estático</h4>
+        <p>Los tipos se verifican <strong>en tiempo de compilación</strong>. El tipo de cada variable se declara explícitamente (o se infiere).</p>
+        <p><strong>Ventajas:</strong> errores detectados antes de ejecutar, mejor soporte IDE, más eficiente.</p>
+        <p><strong>Ejemplos:</strong> Java, C, C++, C#, TypeScript, Go, Swift, Kotlin</p>
+      </div>
+      <div class="card">
+        <h4 style="color:var(--primary);">Tipado dinámico</h4>
+        <p>Los tipos se verifican <strong>en tiempo de ejecución</strong>. Una variable puede contener valores de cualquier tipo.</p>
+        <p><strong>Ventajas:</strong> mayor flexibilidad, menos boilerplate, prototipado rápido.</p>
+        <p><strong>Ejemplos:</strong> Python, JavaScript, Ruby, PHP, Lisp</p>
+      </div>
+    </div>
+
+    <h3 style="margin-top:1.5rem;">Lenguajes por dominio de aplicación</h3>
+    <div class="card" style="overflow-x:auto;">
+      <table style="width:100%;border-collapse:collapse;font-size:.88rem;">
+        <thead>
+          <tr style="background:var(--primary);color:#fff;">
+            <th style="padding:.5rem .7rem;">Lenguaje</th>
+            <th style="padding:.5rem .7rem;">Paradigma</th>
+            <th style="padding:.5rem .7rem;">Tipado</th>
+            <th style="padding:.5rem .7rem;">Usos principales</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom:1px solid var(--border);">
+            <td style="padding:.5rem .7rem;font-weight:700;">Python</td>
+            <td style="padding:.5rem .7rem;">Multi (OOP, funcional, imperativo)</td>
+            <td style="padding:.5rem .7rem;">Dinámico, fuerte</td>
+            <td style="padding:.5rem .7rem;">IA/ML, análisis de datos, scripting, web (Django/Flask)</td>
+          </tr>
+          <tr style="border-bottom:1px solid var(--border);">
+            <td style="padding:.5rem .7rem;font-weight:700;">Java</td>
+            <td style="padding:.5rem .7rem;">OOP</td>
+            <td style="padding:.5rem .7rem;">Estático, fuerte</td>
+            <td style="padding:.5rem .7rem;">Aplicaciones empresariales, Android, servidores (Spring)</td>
+          </tr>
+          <tr style="border-bottom:1px solid var(--border);">
+            <td style="padding:.5rem .7rem;font-weight:700;">C / C++</td>
+            <td style="padding:.5rem .7rem;">Imperativo / OOP</td>
+            <td style="padding:.5rem .7rem;">Estático, débil</td>
+            <td style="padding:.5rem .7rem;">Sistemas operativos, sistemas embebidos, videojuegos, drivers</td>
+          </tr>
+          <tr style="border-bottom:1px solid var(--border);">
+            <td style="padding:.5rem .7rem;font-weight:700;">JavaScript / TypeScript</td>
+            <td style="padding:.5rem .7rem;">Multi (OOP, funcional, imperativo)</td>
+            <td style="padding:.5rem .7rem;">JS: dinámico · TS: estático</td>
+            <td style="padding:.5rem .7rem;">Frontend web (React, Vue), backend (Node.js)</td>
+          </tr>
+          <tr style="border-bottom:1px solid var(--border);">
+            <td style="padding:.5rem .7rem;font-weight:700;">C# / .NET</td>
+            <td style="padding:.5rem .7rem;">OOP</td>
+            <td style="padding:.5rem .7rem;">Estático, fuerte</td>
+            <td style="padding:.5rem .7rem;">Aplicaciones Windows, videojuegos (Unity), web (ASP.NET)</td>
+          </tr>
+          <tr style="border-bottom:1px solid var(--border);">
+            <td style="padding:.5rem .7rem;font-weight:700;">PHP</td>
+            <td style="padding:.5rem .7rem;">Multi</td>
+            <td style="padding:.5rem .7rem;">Dinámico, débil</td>
+            <td style="padding:.5rem .7rem;">Web backend (WordPress, Laravel)</td>
+          </tr>
+          <tr style="border-bottom:1px solid var(--border);">
+            <td style="padding:.5rem .7rem;font-weight:700;">Haskell</td>
+            <td style="padding:.5rem .7rem;">Funcional puro</td>
+            <td style="padding:.5rem .7rem;">Estático, fuerte (inferido)</td>
+            <td style="padding:.5rem .7rem;">Investigación, verificación formal, lenguajes funcionales</td>
+          </tr>
+          <tr>
+            <td style="padding:.5rem .7rem;font-weight:700;">Prolog</td>
+            <td style="padding:.5rem .7rem;">Lógico</td>
+            <td style="padding:.5rem .7rem;">Dinámico</td>
+            <td style="padding:.5rem .7rem;">IA simbólica, sistemas expertos, procesamiento de lenguaje natural</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 style="margin-top:1.5rem;">Estructuras de datos — complejidad algorítmica</h3>
+    <div class="card" style="overflow-x:auto;">
+      <table style="width:100%;border-collapse:collapse;font-size:.88rem;">
+        <thead>
+          <tr style="background:var(--primary);color:#fff;">
+            <th style="padding:.5rem .7rem;">Estructura</th>
+            <th style="padding:.5rem .7rem;">Acceso</th>
+            <th style="padding:.5rem .7rem;">Búsqueda</th>
+            <th style="padding:.5rem .7rem;">Inserción</th>
+            <th style="padding:.5rem .7rem;">Eliminación</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom:1px solid var(--border);">
+            <td style="padding:.5rem .7rem;font-weight:700;">Arreglo</td>
+            <td style="padding:.5rem .7rem;">O(1)</td><td style="padding:.5rem .7rem;">O(n)</td><td style="padding:.5rem .7rem;">O(n)</td><td style="padding:.5rem .7rem;">O(n)</td>
+          </tr>
+          <tr style="border-bottom:1px solid var(--border);">
+            <td style="padding:.5rem .7rem;font-weight:700;">Lista enlazada</td>
+            <td style="padding:.5rem .7rem;">O(n)</td><td style="padding:.5rem .7rem;">O(n)</td><td style="padding:.5rem .7rem;">O(1)</td><td style="padding:.5rem .7rem;">O(1)</td>
+          </tr>
+          <tr style="border-bottom:1px solid var(--border);">
+            <td style="padding:.5rem .7rem;font-weight:700;">Pila (Stack)</td>
+            <td style="padding:.5rem .7rem;">O(n)</td><td style="padding:.5rem .7rem;">O(n)</td><td style="padding:.5rem .7rem;">O(1)</td><td style="padding:.5rem .7rem;">O(1)</td>
+          </tr>
+          <tr style="border-bottom:1px solid var(--border);">
+            <td style="padding:.5rem .7rem;font-weight:700;">Cola (Queue)</td>
+            <td style="padding:.5rem .7rem;">O(n)</td><td style="padding:.5rem .7rem;">O(n)</td><td style="padding:.5rem .7rem;">O(1)</td><td style="padding:.5rem .7rem;">O(1)</td>
+          </tr>
+          <tr style="border-bottom:1px solid var(--border);">
+            <td style="padding:.5rem .7rem;font-weight:700;">Árbol BST (prom.)</td>
+            <td style="padding:.5rem .7rem;">O(log n)</td><td style="padding:.5rem .7rem;">O(log n)</td><td style="padding:.5rem .7rem;">O(log n)</td><td style="padding:.5rem .7rem;">O(log n)</td>
+          </tr>
+          <tr>
+            <td style="padding:.5rem .7rem;font-weight:700;">Tabla hash (prom.)</td>
+            <td style="padding:.5rem .7rem;">O(1)</td><td style="padding:.5rem .7rem;">O(1)</td><td style="padding:.5rem .7rem;">O(1)</td><td style="padding:.5rem .7rem;">O(1)</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- Práctica -->
+  <section id="practica">
+    <h2>Práctica <span id="quiz-score"></span></h2>
+
+    <div class="quiz-card" id="ql1">
+      <p class="question-text"><strong>1.</strong> Un equipo necesita implementar un sistema de análisis estadístico sobre conjuntos de datos heterogéneos, con librerías de machine learning y rápido prototipado. ¿Qué lenguaje es el más adecuado?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'ql1','incorrect','C++ es excelente para rendimiento y sistemas, pero su curva de aprendizaje y verbosidad no favorecen el prototipado rápido en análisis de datos.')">A) C++</button>
+        <button class="option-btn" onclick="answer(this,'ql1','correct','Correcto. Python tiene el ecosistema más rico para análisis de datos (NumPy, Pandas, Scikit-learn, TensorFlow) y es ideal para prototipado rápido.')">B) Python</button>
+        <button class="option-btn" onclick="answer(this,'ql1','incorrect','PHP es principalmente un lenguaje de web backend; no tiene el ecosistema de ML ni análisis de datos de Python.')">C) PHP</button>
+        <button class="option-btn" onclick="answer(this,'ql1','incorrect','Haskell tiene excelentes propiedades teóricas pero ecosistema reducido para análisis de datos práctico.')">D) Haskell</button>
+      </div>
+      <div class="feedback-box" id="fb-ql1"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('ql1')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="ql2">
+      <p class="question-text"><strong>2.</strong> Java compila el código fuente a ______, que es ejecutado por la ______.</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'ql2','incorrect','Java no compila directamente a código máquina nativo; esa es una característica de C/C++.')">A) código máquina nativo · CPU</button>
+        <button class="option-btn" onclick="answer(this,'ql2','correct','Correcto. Java compila a bytecode (.class), que es ejecutado por la JVM (Java Virtual Machine), que puede usar JIT para optimizarlo en tiempo de ejecución.')">B) bytecode · JVM (Java Virtual Machine)</button>
+        <button class="option-btn" onclick="answer(this,'ql2','incorrect','El código ensamblador es propio de lenguajes como C; Java no genera ensamblador.')">C) código ensamblador · ensamblador del SO</button>
+        <button class="option-btn" onclick="answer(this,'ql2','incorrect','El código fuente Python es interpretado línea a línea; Java usa un modelo diferente.')">D) código fuente · intérprete de Python</button>
+      </div>
+      <div class="feedback-box" id="fb-ql2"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('ql2')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="ql3">
+      <p class="question-text"><strong>3.</strong> Se necesita desarrollar el firmware de un microcontrolador con 64KB de RAM y sin sistema operativo. ¿Qué lenguaje es el más apropiado?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'ql3','correct','Correcto. C es el lenguaje estándar para sistemas embebidos con recursos limitados: compilado a código máquina, sin garbage collector, con control directo sobre el hardware.')">A) C</button>
+        <button class="option-btn" onclick="answer(this,'ql3','incorrect','Java requiere JVM, que no es viable en un microcontrolador con 64KB de RAM.')">B) Java</button>
+        <button class="option-btn" onclick="answer(this,'ql3','incorrect','Python requiere un intérprete y es demasiado pesado para un microcontrolador con 64KB; aunque existe MicroPython, C sigue siendo el estándar.')">C) Python</button>
+        <button class="option-btn" onclick="answer(this,'ql3','incorrect','JavaScript requiere motor de ejecución (como V8 o Node); no es adecuado para microcontroladores con tan pocos recursos.')">D) JavaScript</button>
+      </div>
+      <div class="feedback-box" id="fb-ql3"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('ql3')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="ql4">
+      <p class="question-text"><strong>4.</strong> El tipado dinámico permite asignar cualquier tipo a una variable en tiempo de ______, sin declaración previa del tipo.</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'ql4','incorrect','La compilación es la fase en la que el tipado estático verifica los tipos; el tipado dinámico no opera en esta fase.')">A) compilación</button>
+        <button class="option-btn" onclick="answer(this,'ql4','correct','Correcto. En el tipado dinámico, los tipos se verifican en tiempo de ejecución, lo que permite flexibilidad pero puede generar errores de tipo en producción.')">B) ejecución</button>
+        <button class="option-btn" onclick="answer(this,'ql4','incorrect','El enlazado (linking) es una fase posterior a la compilación; no es cuando se asignan tipos en lenguajes dinámicos.')">C) enlazado</button>
+        <button class="option-btn" onclick="answer(this,'ql4','incorrect','El análisis léxico es la primera fase del compilador; analiza tokens, no tipos de variables.')">D) análisis léxico</button>
+      </div>
+      <div class="feedback-box" id="fb-ql4"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('ql4')">Reintentar</button>
+    </div>
+
+  </section>
+
+  <div class="page-nav">
+    <a href="index.html" class="btn btn-secondary">← Área 3 · Desarrollo</a>
+    <a href="2-paradigmas.html" class="btn btn-primary">3.2 Paradigmas →</a>
+  </div>
+
+</div>
+
+<script src="../../js/quiz.js"></script>
+</body>
+</html>

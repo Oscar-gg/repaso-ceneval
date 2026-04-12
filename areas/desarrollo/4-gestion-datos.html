@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>3.4 Gestión de Datos — EGEL Plus ISOFT</title>
+  <link rel="stylesheet" href="../../css/styles.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a class="nav-brand" href="../../index.html">EGEL Plus ISOFT</a>
+    <button class="hamburger" onclick="toggleMenu()" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-links" id="navLinks">
+      <a href="../../index.html">Inicio</a>
+      <a href="index.html">Desarrollo</a>
+      <a href="3-entornos.html">Entornos</a>
+      <a href="5-plataformas.html">Plataformas</a>
+    </div>
+  </div>
+</nav>
+
+<div class="hero" style="background:linear-gradient(135deg,#1a3a5c 0%,#6c3483 100%);">
+  <nav class="breadcrumb">
+    <a href="../../index.html">Inicio</a> ›
+    <a href="index.html">Área 3 · Desarrollo</a> ›
+    <span>3.4 Gestión de Datos</span>
+  </nav>
+  <h1>3.4 · Gestión de Datos</h1>
+  <p>SQL, NoSQL, teorema CAP, ACID vs. BASE y bases de datos distribuidas</p>
+  <div class="badge-row">
+    <span class="badge">9 reactivos en el examen</span>
+    <span class="badge">18.4% del Área 3</span>
+  </div>
+</div>
+
+<div class="container">
+
+  <section id="contenido">
+    <h2>Contenido</h2>
+
+    <div class="tabs" style="margin-bottom:1.5rem;">
+      <button class="tab-btn active" onclick="showTab('tab-sql')">SQL</button>
+      <button class="tab-btn" onclick="showTab('tab-nosql')">NoSQL</button>
+      <button class="tab-btn" onclick="showTab('tab-cap')">CAP y ACID</button>
+    </div>
+
+    <div id="tab-sql" class="tab-content active">
+      <h3>SQL — Structured Query Language</h3>
+      <div class="two-col">
+        <div class="card">
+          <h4 style="color:var(--primary);">Sublenguajes SQL</h4>
+          <ul style="padding-left:1.1rem;line-height:1.9;">
+            <li><strong>DDL</strong> (Data Definition): CREATE, ALTER, DROP, TRUNCATE</li>
+            <li><strong>DML</strong> (Data Manipulation): INSERT, UPDATE, DELETE</li>
+            <li><strong>DQL</strong> (Data Query): SELECT</li>
+            <li><strong>DCL</strong> (Data Control): GRANT, REVOKE</li>
+            <li><strong>TCL</strong> (Transaction Control): COMMIT, ROLLBACK, SAVEPOINT</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h4 style="color:var(--primary);">Tipos de JOINs</h4>
+          <ul style="padding-left:1.1rem;line-height:1.9;">
+            <li><strong>INNER JOIN:</strong> solo filas con coincidencia en ambas tablas</li>
+            <li><strong>LEFT (OUTER) JOIN:</strong> todas las filas de la izquierda + coincidencias</li>
+            <li><strong>RIGHT (OUTER) JOIN:</strong> todas las filas de la derecha + coincidencias</li>
+            <li><strong>FULL OUTER JOIN:</strong> todas las filas de ambas tablas</li>
+            <li><strong>CROSS JOIN:</strong> producto cartesiano de ambas tablas</li>
+            <li><strong>SELF JOIN:</strong> una tabla se une consigo misma</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div id="tab-nosql" class="tab-content">
+      <h3>Bases de Datos NoSQL</h3>
+      <div class="card" style="overflow-x:auto;margin-bottom:1rem;">
+        <table style="width:100%;border-collapse:collapse;font-size:.88rem;">
+          <thead>
+            <tr style="background:var(--primary);color:#fff;">
+              <th style="padding:.5rem .7rem;">Modelo</th>
+              <th style="padding:.5rem .7rem;">Estructura</th>
+              <th style="padding:.5rem .7rem;">Ejemplos</th>
+              <th style="padding:.5rem .7rem;">Cuándo usarlo</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="border-bottom:1px solid var(--border);">
+              <td style="padding:.5rem .7rem;font-weight:700;">Documentos</td>
+              <td style="padding:.5rem .7rem;">JSON/BSON; esquema flexible por documento</td>
+              <td style="padding:.5rem .7rem;">MongoDB, CouchDB, Firestore</td>
+              <td style="padding:.5rem .7rem;">CMS, catálogos de productos, datos semiestructurados</td>
+            </tr>
+            <tr style="border-bottom:1px solid var(--border);">
+              <td style="padding:.5rem .7rem;font-weight:700;">Clave-Valor</td>
+              <td style="padding:.5rem .7rem;">Diccionario simple: clave → valor opaco</td>
+              <td style="padding:.5rem .7rem;">Redis, DynamoDB, Memcached</td>
+              <td style="padding:.5rem .7rem;">Caché, sesiones de usuario, colas simples</td>
+            </tr>
+            <tr style="border-bottom:1px solid var(--border);">
+              <td style="padding:.5rem .7rem;font-weight:700;">Columnar (Wide Column)</td>
+              <td style="padding:.5rem .7rem;">Familias de columnas; alta compresión y rendimiento en escritura masiva</td>
+              <td style="padding:.5rem .7rem;">Apache Cassandra, HBase, ScyllaDB</td>
+              <td style="padding:.5rem .7rem;">Series temporales, IoT, logs a escala masiva</td>
+            </tr>
+            <tr>
+              <td style="padding:.5rem .7rem;font-weight:700;">Grafos</td>
+              <td style="padding:.5rem .7rem;">Nodos y aristas con propiedades; traversal de relaciones eficiente</td>
+              <td style="padding:.5rem .7rem;">Neo4j, Amazon Neptune, JanusGraph</td>
+              <td style="padding:.5rem .7rem;">Redes sociales, detección de fraude, motores de recomendación</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div id="tab-cap" class="tab-content">
+      <h3>Teorema CAP</h3>
+      <div class="card" style="margin-bottom:1rem;">
+        <p>En un sistema distribuido solo se pueden garantizar <strong>2 de estas 3</strong> propiedades simultáneamente:</p>
+        <ul style="padding-left:1.2rem;line-height:1.9;">
+          <li><strong>C</strong>onsistency — todos los nodos ven los mismos datos al mismo tiempo</li>
+          <li><strong>A</strong>vailability — el sistema siempre responde (aunque la respuesta no sea la más reciente)</li>
+          <li><strong>P</strong>artition tolerance — el sistema funciona aunque haya fallos en la red entre nodos</li>
+        </ul>
+        <p><strong>Combinaciones comunes:</strong></p>
+        <ul style="padding-left:1.2rem;line-height:1.9;">
+          <li><strong>CP</strong> (Consistencia + Tolerancia): MongoDB, HBase, Zookeeper. Sacrifica disponibilidad ante particiones.</li>
+          <li><strong>AP</strong> (Disponibilidad + Tolerancia): Cassandra, DynamoDB, CouchDB. Sacrifica consistencia (consistencia eventual).</li>
+          <li><strong>CA</strong> (Consistencia + Disponibilidad): solo posible sin particiones → sistemas relacionales tradicionales en un solo nodo.</li>
+        </ul>
+      </div>
+
+      <h3>ACID vs. BASE</h3>
+      <div class="two-col">
+        <div class="card">
+          <h4 style="color:var(--correct);">ACID (bases relacionales)</h4>
+          <ul style="padding-left:1.1rem;line-height:1.9;">
+            <li><strong>A</strong>tomicity: la transacción es todo o nada</li>
+            <li><strong>C</strong>onsistency: la BD pasa de un estado válido a otro</li>
+            <li><strong>I</strong>solation: las transacciones concurrentes no interfieren</li>
+            <li><strong>D</strong>urability: los cambios confirmados persisten ante fallos</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h4 style="color:var(--accent2);">BASE (sistemas NoSQL/distribuidos)</h4>
+          <ul style="padding-left:1.1rem;line-height:1.9;">
+            <li><strong>Ba</strong>sically Available: el sistema garantiza disponibilidad</li>
+            <li><strong>S</strong>oft state: el estado puede cambiar con el tiempo (incluso sin nuevas escrituras)</li>
+            <li><strong>E</strong>ventually consistent: el sistema llegará a consistencia con el tiempo</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- Práctica -->
+  <section id="practica">
+    <h2>Práctica <span id="quiz-score"></span></h2>
+
+    <div class="quiz-card" id="qdb1">
+      <p class="question-text"><strong>1.</strong> Una empresa tiene un sistema de análisis de redes sociales donde necesita consultar eficientemente relaciones como "amigos de amigos" o "rutas de conexión entre personas". ¿Qué tipo de base de datos NoSQL es más adecuada?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'qdb1','incorrect','Las bases de datos de documentos almacenan JSON; son eficientes para catálogos y CMS, pero no para traversal de relaciones complejas.')">A) Documentos (MongoDB)</button>
+        <button class="option-btn" onclick="answer(this,'qdb1','incorrect','Las bases clave-valor son eficientes para caché y sesiones; no modelan relaciones entre entidades.')">B) Clave-Valor (Redis)</button>
+        <button class="option-btn" onclick="answer(this,'qdb1','correct','Correcto. Las bases de datos de grafos (Neo4j) modelan nodos y aristas nativiamente, lo que las hace extremadamente eficientes para traversal de relaciones como redes sociales, rutas y recomendaciones.')">C) Grafos (Neo4j)</button>
+        <button class="option-btn" onclick="answer(this,'qdb1','incorrect','Las bases columnares (Cassandra) son óptimas para series temporales y escritura masiva, no para traversal de relaciones.')">D) Columnar (Cassandra)</button>
+      </div>
+      <div class="feedback-box" id="fb-qdb1"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('qdb1')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="qdb2">
+      <p class="question-text"><strong>2.</strong> ACID garantiza que, si ocurre un fallo después de confirmar una transacción, los cambios persisten gracias a la propiedad de:</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'qdb2','incorrect','La atomicidad garantiza que la transacción es todo o nada; no se refiere a la persistencia después de un fallo.')">A) Atomicidad</button>
+        <button class="option-btn" onclick="answer(this,'qdb2','incorrect','La consistencia garantiza que la BD pasa de un estado válido a otro; no se refiere a la persistencia tras fallos.')">B) Consistencia</button>
+        <button class="option-btn" onclick="answer(this,'qdb2','incorrect','El aislamiento garantiza que las transacciones concurrentes no se interfieren entre sí.')">C) Aislamiento</button>
+        <button class="option-btn" onclick="answer(this,'qdb2','correct','Correcto. La Durabilidad garantiza que una vez que una transacción ha sido confirmada (COMMIT), sus cambios persisten incluso ante fallos del sistema (se usan logs de transacción para recuperación).')">D) Durabilidad</button>
+      </div>
+      <div class="feedback-box" id="fb-qdb2"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('qdb2')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="qdb3">
+      <p class="question-text"><strong>3.</strong> Según el teorema CAP, un sistema distribuido que prioriza Consistencia (C) y Tolerancia a particiones (P) sacrifica:</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'qdb3','correct','Correcto. Los sistemas CP (ej: MongoDB en configuración consistente) sacrifican disponibilidad: ante una partición de red, el sistema prefiere no responder a responder con datos potencialmente inconsistentes.')">A) Disponibilidad</button>
+        <button class="option-btn" onclick="answer(this,'qdb3','incorrect','La tolerancia a particiones es una de las dos propiedades que ya se están garantizando.')">B) Tolerancia a particiones</button>
+        <button class="option-btn" onclick="answer(this,'qdb3','incorrect','La consistencia es una de las dos propiedades que ya se están garantizando.')">C) Consistencia</button>
+        <button class="option-btn" onclick="answer(this,'qdb3','incorrect','La durabilidad es un concepto de ACID; no es una de las tres propiedades del teorema CAP.')">D) Durabilidad</button>
+      </div>
+      <div class="feedback-box" id="fb-qdb3"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('qdb3')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="qdb4">
+      <p class="question-text"><strong>4.</strong> ¿Qué sublenguaje SQL se utiliza para otorgar permisos de lectura sobre una tabla a un usuario específico?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'qdb4','incorrect','DML (INSERT, UPDATE, DELETE) manipula datos; no gestiona permisos.')">A) DML (Data Manipulation Language)</button>
+        <button class="option-btn" onclick="answer(this,'qdb4','incorrect','DDL (CREATE, ALTER, DROP) define la estructura de la base de datos; no gestiona permisos.')">B) DDL (Data Definition Language)</button>
+        <button class="option-btn" onclick="answer(this,'qdb4','correct','Correcto. DCL (Data Control Language) incluye GRANT (otorgar permisos) y REVOKE (retirar permisos).')">C) DCL (Data Control Language)</button>
+        <button class="option-btn" onclick="answer(this,'qdb4','incorrect','TCL (COMMIT, ROLLBACK) controla las transacciones; no gestiona permisos de usuarios.')">D) TCL (Transaction Control Language)</button>
+      </div>
+      <div class="feedback-box" id="fb-qdb4"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('qdb4')">Reintentar</button>
+    </div>
+
+  </section>
+
+  <div class="page-nav">
+    <a href="3-entornos.html" class="btn btn-secondary">← 3.3 Entornos</a>
+    <a href="5-plataformas.html" class="btn btn-primary">3.5 Plataformas →</a>
+  </div>
+
+</div>
+
+<script src="../../js/quiz.js"></script>
+</body>
+</html>

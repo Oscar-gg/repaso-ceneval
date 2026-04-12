@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>3.2 Paradigmas de Programación — EGEL Plus ISOFT</title>
+  <link rel="stylesheet" href="../../css/styles.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a class="nav-brand" href="../../index.html">EGEL Plus ISOFT</a>
+    <button class="hamburger" onclick="toggleMenu()" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-links" id="navLinks">
+      <a href="../../index.html">Inicio</a>
+      <a href="index.html">Desarrollo</a>
+      <a href="1-lenguajes.html">Lenguajes</a>
+      <a href="3-entornos.html">Entornos</a>
+    </div>
+  </div>
+</nav>
+
+<div class="hero" style="background:linear-gradient(135deg,#1a3a5c 0%,#6c3483 100%);">
+  <nav class="breadcrumb">
+    <a href="../../index.html">Inicio</a> ›
+    <a href="index.html">Área 3 · Desarrollo</a> ›
+    <span>3.2 Paradigmas de Programación</span>
+  </nav>
+  <h1>3.2 · Paradigmas de Programación</h1>
+  <p>Imperativo, OOP, funcional, lógico y reactivo</p>
+  <div class="badge-row">
+    <span class="badge">10 reactivos en el examen</span>
+    <span class="badge">20.4% del Área 3</span>
+  </div>
+</div>
+
+<div class="container">
+
+  <section id="contenido">
+    <h2>Contenido</h2>
+
+    <div class="card" style="margin-bottom:1.5rem;">
+      <h3 style="margin-top:0;">Comparativa de paradigmas</h3>
+      <table style="width:100%;border-collapse:collapse;font-size:.88rem;">
+        <thead>
+          <tr style="background:var(--primary);color:#fff;">
+            <th style="padding:.5rem .7rem;">Paradigma</th>
+            <th style="padding:.5rem .7rem;">Concepto central</th>
+            <th style="padding:.5rem .7rem;">Estado</th>
+            <th style="padding:.5rem .7rem;">Ejemplos</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom:1px solid var(--border);">
+            <td style="padding:.5rem .7rem;font-weight:700;">Imperativo / Estructurado</td>
+            <td style="padding:.5rem .7rem;">Secuencia de instrucciones que modifican el estado</td>
+            <td style="padding:.5rem .7rem;">Mutable, explícito</td>
+            <td style="padding:.5rem .7rem;">C, Pascal, COBOL</td>
+          </tr>
+          <tr style="border-bottom:1px solid var(--border);">
+            <td style="padding:.5rem .7rem;font-weight:700;">Orientado a Objetos (OOP)</td>
+            <td style="padding:.5rem .7rem;">Encapsulamiento, herencia, polimorfismo, abstracción</td>
+            <td style="padding:.5rem .7rem;">Encapsulado en objetos</td>
+            <td style="padding:.5rem .7rem;">Java, Python, C#, Ruby</td>
+          </tr>
+          <tr style="border-bottom:1px solid var(--border);">
+            <td style="padding:.5rem .7rem;font-weight:700;">Funcional</td>
+            <td style="padding:.5rem .7rem;">Funciones puras, inmutabilidad, sin efectos secundarios</td>
+            <td style="padding:.5rem .7rem;">Inmutable</td>
+            <td style="padding:.5rem .7rem;">Haskell, Erlang, Clojure, Scala, F#</td>
+          </tr>
+          <tr style="border-bottom:1px solid var(--border);">
+            <td style="padding:.5rem .7rem;font-weight:700;">Lógico</td>
+            <td style="padding:.5rem .7rem;">Hechos, reglas, motor de inferencia (backtracking)</td>
+            <td style="padding:.5rem .7rem;">Basado en unificación</td>
+            <td style="padding:.5rem .7rem;">Prolog, Mercury</td>
+          </tr>
+          <tr>
+            <td style="padding:.5rem .7rem;font-weight:700;">Reactivo / Concurrente</td>
+            <td style="padding:.5rem .7rem;">Streams de datos, observables, eventos asincrónicos</td>
+            <td style="padding:.5rem .7rem;">Propagación de cambios</td>
+            <td style="padding:.5rem .7rem;">RxJS, Akka, Erlang (actor model)</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>Programación Orientada a Objetos (OOP)</h3>
+    <div class="two-col">
+      <div class="card">
+        <h4 style="color:var(--primary);">Los 4 pilares</h4>
+        <ul style="margin:.4rem 0;padding-left:1.1rem;line-height:1.9;">
+          <li><strong>Encapsulamiento:</strong> ocultar la implementación; exponer solo la interfaz</li>
+          <li><strong>Herencia:</strong> una clase extiende otra para reutilizar y especializar comportamiento</li>
+          <li><strong>Polimorfismo:</strong> diferentes clases responden al mismo mensaje de forma distinta</li>
+          <li><strong>Abstracción:</strong> modelar entidades del dominio ignorando detalles irrelevantes</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h4 style="color:var(--primary);">Herencia: tipos</h4>
+        <ul style="margin:.4rem 0;padding-left:1.1rem;line-height:1.9;">
+          <li><strong>Simple:</strong> una clase hereda de una sola clase base (Java, C#)</li>
+          <li><strong>Múltiple:</strong> una clase hereda de varias clases base (C++, Python); puede generar el "diamante"</li>
+          <li><strong>Interfaz:</strong> en Java/C#, una clase puede implementar múltiples interfaces (polimorfismo sin herencia de implementación)</li>
+          <li><strong>Mixin:</strong> patrón que agrega comportamiento sin herencia formal (Ruby, Python)</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3 style="margin-top:1.5rem;">Paradigma Funcional — conceptos clave</h3>
+    <div class="card">
+      <ul style="margin:.4rem 0;padding-left:1.2rem;line-height:1.9;">
+        <li><strong>Función pura:</strong> dada la misma entrada, siempre produce la misma salida y no produce efectos secundarios (no modifica estado externo)</li>
+        <li><strong>Inmutabilidad:</strong> las variables/datos no se modifican; se crean nuevos valores</li>
+        <li><strong>Funciones de orden superior:</strong> funciones que reciben o retornan otras funciones (<code>map</code>, <code>filter</code>, <code>reduce</code>)</li>
+        <li><strong>Currying:</strong> transformar una función de múltiples argumentos en una cadena de funciones de un argumento</li>
+        <li><strong>Lazy evaluation:</strong> las expresiones se evalúan solo cuando su valor es necesario (Haskell)</li>
+      </ul>
+    </div>
+
+    <h3 style="margin-top:1.5rem;">Paradigma Lógico</h3>
+    <div class="card">
+      <p>Basado en la lógica de predicados de primer orden. El programador <strong>declara qué es verdad</strong>; el motor de inferencia determina <strong>cómo llegar</strong> a la respuesta.</p>
+      <ul style="margin:.4rem 0;padding-left:1.2rem;line-height:1.9;">
+        <li><strong>Hechos (facts):</strong> verdades conocidas. Ej: <code>progenitor(tom, bob).</code></li>
+        <li><strong>Reglas (rules):</strong> relaciones condicionales. Ej: <code>abuelo(X,Z) :- progenitor(X,Y), progenitor(Y,Z).</code></li>
+        <li><strong>Consultas (queries):</strong> el usuario pregunta al motor. Ej: <code>?- abuelo(tom, Who).</code></li>
+        <li><strong>Backtracking:</strong> el motor prueba todas las posibilidades hasta satisfacer la consulta</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Práctica -->
+  <section id="practica">
+    <h2>Práctica <span id="quiz-score"></span></h2>
+
+    <div class="quiz-card" id="qp1">
+      <p class="question-text"><strong>1.</strong> Una función recibe una lista de números y devuelve una nueva lista con el cuadrado de cada uno, sin modificar la lista original. ¿Qué concepto del paradigma funcional ilustra esto?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'qp1','incorrect','La herencia es un concepto de OOP, no del paradigma funcional.')">A) Herencia</button>
+        <button class="option-btn" onclick="answer(this,'qp1','correct','Correcto. Una función pura no tiene efectos secundarios (no modifica la lista original) y, dada la misma entrada, siempre devuelve el mismo resultado. La transformación con map sobre datos inmutables es un ejemplo clásico.')">B) Función pura e inmutabilidad</button>
+        <button class="option-btn" onclick="answer(this,'qp1','incorrect','El backtracking es una técnica del paradigma lógico (Prolog), no del funcional.')">C) Backtracking</button>
+        <button class="option-btn" onclick="answer(this,'qp1','incorrect','El polimorfismo permite que diferentes tipos respondan al mismo mensaje; aquí el foco está en la pureza de la función.')">D) Polimorfismo</button>
+      </div>
+      <div class="feedback-box" id="fb-qp1"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('qp1')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="qp2">
+      <p class="question-text"><strong>2.</strong> En el paradigma lógico (Prolog), el motor de inferencia aplica ______ para encontrar todas las soluciones posibles a una consulta.</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'qp2','incorrect','El garbage collection es un mecanismo de gestión de memoria, no de inferencia lógica.')">A) Garbage collection</button>
+        <button class="option-btn" onclick="answer(this,'qp2','correct','Correcto. El backtracking es el mecanismo por el cual Prolog prueba todas las posibles combinaciones de hechos y reglas hasta satisfacer (o agotar) una consulta.')">B) Backtracking</button>
+        <button class="option-btn" onclick="answer(this,'qp2','incorrect','El currying es una transformación de funciones del paradigma funcional.')">C) Currying</button>
+        <button class="option-btn" onclick="answer(this,'qp2','incorrect','El polimorfismo es un pilar del OOP; no es el mecanismo de inferencia de Prolog.')">D) Polimorfismo</button>
+      </div>
+      <div class="feedback-box" id="fb-qp2"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('qp2')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="qp3">
+      <p class="question-text"><strong>3.</strong> ¿Cuál de los siguientes es un pilar de la Programación Orientada a Objetos que permite que una clase derivada pueda ser tratada como su clase base, respondiendo de manera específica al mismo mensaje?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'qp3','incorrect','El encapsulamiento oculta los detalles internos de un objeto; no describe la capacidad de múltiples tipos de responder al mismo mensaje.')">A) Encapsulamiento</button>
+        <button class="option-btn" onclick="answer(this,'qp3','incorrect','La abstracción permite modelar entidades del dominio; no describe el comportamiento diferenciado ante el mismo mensaje.')">B) Abstracción</button>
+        <button class="option-btn" onclick="answer(this,'qp3','incorrect','La herencia permite reutilizar y extender comportamiento, pero no describe que diferentes clases respondan distinto al mismo mensaje.')">C) Herencia</button>
+        <button class="option-btn" onclick="answer(this,'qp3','correct','Correcto. El polimorfismo permite que objetos de distintas clases respondan al mismo mensaje de maneras específicas, típicamente mediante sobreescritura de métodos (override).')">D) Polimorfismo</button>
+      </div>
+      <div class="feedback-box" id="fb-qp3"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('qp3')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="qp4">
+      <p class="question-text"><strong>4.</strong> ¿Cuál paradigma de programación modela el programa como un conjunto de declaraciones sobre qué es verdad (hechos y reglas), dejando al motor la tarea de derivar respuestas?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'qp4','incorrect','El imperativo describe una secuencia de instrucciones que el programador especifica paso a paso.')">A) Imperativo</button>
+        <button class="option-btn" onclick="answer(this,'qp4','incorrect','El funcional trabaja con funciones puras y transformaciones, no con hechos y reglas declarativos.')">B) Funcional</button>
+        <button class="option-btn" onclick="answer(this,'qp4','correct','Correcto. El paradigma lógico (representado por Prolog) declara hechos y reglas; el motor de inferencia con backtracking determina cómo satisfacer las consultas.')">C) Lógico</button>
+        <button class="option-btn" onclick="answer(this,'qp4','incorrect','El reactivo trabaja con streams de eventos y propagación de cambios; no con hechos y reglas de lógica formal.')">D) Reactivo</button>
+      </div>
+      <div class="feedback-box" id="fb-qp4"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('qp4')">Reintentar</button>
+    </div>
+
+  </section>
+
+  <div class="page-nav">
+    <a href="1-lenguajes.html" class="btn btn-secondary">← 3.1 Lenguajes</a>
+    <a href="3-entornos.html" class="btn btn-primary">3.3 Entornos →</a>
+  </div>
+
+</div>
+
+<script src="../../js/quiz.js"></script>
+</body>
+</html>

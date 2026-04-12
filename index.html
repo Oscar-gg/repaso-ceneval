@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guía EGEL Plus ISOFT — Repaso Ceneval</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a class="nav-brand" href="index.html">EGEL Plus ISOFT</a>
+    <button class="hamburger" onclick="toggleMenu()" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-links" id="navLinks">
+      <a href="#estructura">Estructura</a>
+      <a href="#reactivos">Tipos de Reactivos</a>
+      <a href="#niveles">Niveles</a>
+      <a href="#calificacion">Calificación</a>
+      <a href="#logistica">Logística</a>
+      <a href="#socioemocional">Habilidades</a>
+    </div>
+  </div>
+</nav>
+
+<div class="hero" id="inicio">
+  <h1>Guía de Repaso EGEL Plus ISOFT</h1>
+  <p>Preparación completa para el Examen General para el Egreso de la Licenciatura en Ingeniería de Software (Ceneval, octubre 2025).</p>
+  <div class="badge-row">
+    <span class="badge">203 reactivos</span>
+    <span class="badge">9 horas · 2 sesiones</span>
+    <span class="badge">4 áreas disciplinares</span>
+    <span class="badge">Lenguaje y Comunicación</span>
+  </div>
+</div>
+
+<div class="container">
+
+  <!-- ══════════════ ESTRUCTURA ══════════════ -->
+  <section id="estructura">
+    <h2>Estructura del Examen</h2>
+    <p>El EGEL Plus ISOFT consta de <strong>203 reactivos</strong> en dos secciones. Selecciona un área para estudiar en detalle:</p>
+
+    <div class="card" style="margin-bottom:1.5rem;overflow-x:auto;">
+      <table style="width:100%;border-collapse:collapse;font-size:.9rem;">
+        <thead>
+          <tr style="background:var(--primary);color:#fff;">
+            <th style="padding:.6rem .8rem;text-align:left;">Sección</th>
+            <th style="padding:.6rem .8rem;text-align:left;">Área</th>
+            <th style="padding:.6rem .8rem;text-align:center;">Reactivos</th>
+            <th style="padding:.6rem .8rem;text-align:center;">% del total</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td rowspan="4" style="padding:.6rem .8rem;border-bottom:1px solid var(--border);vertical-align:middle;font-weight:700;">Disciplinar<br><small style="font-weight:400;color:var(--muted);">143 reactivos</small></td>
+            <td style="padding:.6rem .8rem;border-bottom:1px solid var(--border);">Área 1 · Análisis de Sistemas de Software</td>
+            <td style="text-align:center;padding:.6rem;border-bottom:1px solid var(--border);">31</td><td style="text-align:center;padding:.6rem;border-bottom:1px solid var(--border);">15.3%</td></tr>
+          <tr><td style="padding:.6rem .8rem;border-bottom:1px solid var(--border);">Área 2 · Diseño de Sistemas de Software</td>
+            <td style="text-align:center;padding:.6rem;border-bottom:1px solid var(--border);">33</td><td style="text-align:center;border-bottom:1px solid var(--border);">16.3%</td></tr>
+          <tr style="background:#f6f9fc;"><td style="padding:.6rem .8rem;border-bottom:1px solid var(--border);">Área 3 · Desarrollo de Sistemas de Software</td>
+            <td style="text-align:center;padding:.6rem;border-bottom:1px solid var(--border);">49</td><td style="text-align:center;border-bottom:1px solid var(--border);">24.1%</td></tr>
+          <tr style="background:#f6f9fc;"><td style="padding:.6rem .8rem;border-bottom:1px solid var(--border);">Área 4 · Gestión de Proyectos de Software</td>
+            <td style="text-align:center;padding:.6rem;border-bottom:1px solid var(--border);">30</td><td style="text-align:center;border-bottom:1px solid var(--border);">14.8%</td></tr>
+          <tr><td rowspan="2" style="padding:.6rem .8rem;border-bottom:1px solid var(--border);vertical-align:middle;font-weight:700;">Lenguaje y Comunicación<br><small style="font-weight:400;color:var(--muted);">60 reactivos</small></td>
+            <td style="padding:.6rem .8rem;border-bottom:1px solid var(--border);">Área 1 · Comprensión Lectora</td>
+            <td style="text-align:center;padding:.6rem;border-bottom:1px solid var(--border);">30</td><td style="text-align:center;border-bottom:1px solid var(--border);">14.8%</td></tr>
+          <tr><td style="padding:.6rem .8rem;border-bottom:1px solid var(--border);">Área 2 · Redacción Indirecta</td>
+            <td style="text-align:center;padding:.6rem;border-bottom:1px solid var(--border);">30</td><td style="text-align:center;border-bottom:1px solid var(--border);">14.8%</td></tr>
+          <tr style="font-weight:700;background:#eef2f8;"><td colspan="2" style="padding:.6rem .8rem;">Total</td>
+            <td style="text-align:center;padding:.6rem;">203</td><td style="text-align:center;">100%</td></tr>
+        </tbody>
+      </table>
+      <p style="font-size:.82rem;color:var(--muted);margin-top:.8rem;">⚠️ El examen incluye 15% de reactivos piloto que no cuentan para la calificación. Debes presentar <strong>ambas sesiones</strong> para que el examen sea válido.</p>
+    </div>
+
+    <div class="areas-grid">
+      <a class="area-card a1" href="areas/analisis/index.html">
+        <div class="area-num">Área 1 · Disciplinar</div>
+        <div class="area-title">Análisis de Sistemas de Software</div>
+        <div class="area-reactivos">31 reactivos · 3 subáreas</div>
+        <ul class="subareas-list">
+          <li>Tipos de requerimientos (12)</li>
+          <li>Técnicas de obtención y validación (9)</li>
+          <li>Documentación de requerimientos (10)</li>
+        </ul>
+      </a>
+      <a class="area-card a2" href="areas/diseno/index.html">
+        <div class="area-num">Área 2 · Disciplinar</div>
+        <div class="area-title">Diseño de Sistemas de Software</div>
+        <div class="area-reactivos">33 reactivos · 3 subáreas</div>
+        <ul class="subareas-list">
+          <li>Diseño arquitectónico (10)</li>
+          <li>Módulos, componentes y datos (16)</li>
+          <li>Diseño de interfaces (7)</li>
+        </ul>
+      </a>
+      <a class="area-card a3" href="areas/desarrollo/index.html">
+        <div class="area-num">Área 3 · Disciplinar</div>
+        <div class="area-title">Desarrollo de Sistemas de Software</div>
+        <div class="area-reactivos">49 reactivos · 5 subáreas</div>
+        <ul class="subareas-list">
+          <li>Lenguajes de desarrollo (10)</li>
+          <li>Paradigmas de programación (10)</li>
+          <li>Entornos de desarrollo (10)</li>
+          <li>Gestión de datos (9)</li>
+          <li>Plataformas de desarrollo (10)</li>
+        </ul>
+      </a>
+      <a class="area-card a4" href="areas/gestion/index.html">
+        <div class="area-num">Área 4 · Disciplinar</div>
+        <div class="area-title">Gestión de Proyectos de Software</div>
+        <div class="area-reactivos">30 reactivos · 3 subáreas</div>
+        <ul class="subareas-list">
+          <li>Tiempos, costos, RH y riesgo (8)</li>
+          <li>Calidad de software (10)</li>
+          <li>Metodologías de desarrollo (12)</li>
+        </ul>
+      </a>
+      <a class="area-card al" href="areas/lenguaje/index.html">
+        <div class="area-num">Sección Transversal</div>
+        <div class="area-title">Lenguaje y Comunicación</div>
+        <div class="area-reactivos">60 reactivos · 2 subáreas</div>
+        <ul class="subareas-list">
+          <li>Comprensión Lectora (30): identificación, interpretación, evaluación</li>
+          <li>Redacción Indirecta (30): comunicativa, gramatical, ortográfica</li>
+        </ul>
+      </a>
+    </div>
+  </section>
+
+  <!-- ══════════════ TIPOS DE REACTIVOS ══════════════ -->
+  <section id="reactivos">
+    <h2>Tipos de Reactivos (Preguntas)</h2>
+    <p>El EGEL Plus ISOFT usa dos formatos principales: <strong>opción múltiple con tres opciones</strong> y <strong>multirreactivos</strong>. Dentro de las de opción múltiple, hay tres subfomatos:</p>
+
+    <div class="areas-grid" style="margin-bottom:1.5rem;">
+      <div class="area-card a1">
+        <div class="area-num">Formato 1</div>
+        <div class="area-title">Cuestionamiento directo</div>
+        <p style="font-size:.88rem;margin-top:.4rem;">La base plantea un problema o tarea específica. Se elige la mejor respuesta de tres opciones.</p>
+        <p style="font-size:.83rem;color:var(--muted);margin-top:.5rem;font-style:italic;">Ej: «¿A qué atributo de calidad pertenece el requerimiento de tiempo de respuesta?»</p>
+      </div>
+      <div class="area-card a2">
+        <div class="area-num">Formato 2</div>
+        <div class="area-title">Completamiento</div>
+        <p style="font-size:.88rem;margin-top:.4rem;">Enunciados, tablas o secuencias con espacios en blanco. Las opciones proveen lo que falta.</p>
+        <p style="font-size:.83rem;color:var(--muted);margin-top:.5rem;font-style:italic;">Ej: «El lenguaje de programación que se debe utilizar es ___»</p>
+      </div>
+      <div class="area-card a3">
+        <div class="area-num">Formato 3</div>
+        <div class="area-title">Ordenamiento</div>
+        <p style="font-size:.88rem;margin-top:.4rem;">La base establece un criterio y presenta una lista de elementos. Las opciones muestran distintos ordenamientos.</p>
+        <p style="font-size:.83rem;color:var(--muted);margin-top:.5rem;font-style:italic;">Ej: «Determine el orden del ciclo de vida del modelo tradicional: A) 4,2,1,3,5  B) 2,4,1,5,3  C) …»</p>
+      </div>
+      <div class="area-card a4">
+        <div class="area-num">Formato 4</div>
+        <div class="area-title">Multirreactivo</div>
+        <p style="font-size:.88rem;margin-top:.4rem;">Un estímulo compartido (texto, gráfica o mapa) seguido de 2–5 preguntas independientes. Cada una tiene su propia calificación.</p>
+        <p style="font-size:.83rem;color:var(--muted);margin-top:.5rem;font-style:italic;">Se usa especialmente en Comprensión Lectora y Redacción Indirecta.</p>
+      </div>
+    </div>
+
+    <div class="card card-warn">
+      <strong>Estrategia clave para multirreactivos:</strong> Lee el estímulo completo <em>antes</em> de responder la primera pregunta. Invierte tiempo en la lectura inicial — las preguntas serán mucho más rápidas de responder. Si alguna pregunta es difícil, pasa a la siguiente y regresa al final.
+    </div>
+  </section>
+
+  <!-- ══════════════ NIVELES ══════════════ -->
+  <section id="niveles">
+    <h2>Niveles de Desempeño</h2>
+    <p>Los resultados se reportan en <strong>tres niveles</strong> por cada área disciplinar y por cada sección:</p>
+
+    <div style="display:flex;gap:1rem;flex-wrap:wrap;margin-bottom:1.5rem;">
+      <div style="flex:1;min-width:180px;padding:1rem;border-radius:8px;background:#fde8e8;">
+        <div style="font-weight:800;color:#c0392b;font-size:1rem;">Aún no satisfactorio</div>
+        <p style="font-size:.87rem;color:#6b1c10;margin-top:.4rem;">No alcanza el nivel mínimo requerido. Se define por exclusión.</p>
+      </div>
+      <div style="flex:1;min-width:180px;padding:1rem;border-radius:8px;background:#e8f4fd;">
+        <div style="font-weight:800;color:#1a6fa1;font-size:1rem;">Satisfactorio</div>
+        <p style="font-size:.87rem;color:#0d3d5a;margin-top:.4rem;">Demuestra dominio de conocimientos y habilidades esenciales al egreso.</p>
+      </div>
+      <div style="flex:1;min-width:180px;padding:1rem;border-radius:8px;background:#edfaf1;">
+        <div style="font-weight:800;color:#1a7c3e;font-size:1rem;">Sobresaliente</div>
+        <p style="font-size:.87rem;color:#0d4a20;margin-top:.4rem;">Supera el nivel Satisfactorio con capacidades avanzadas de análisis y aplicación. Elegible para Premio Ceneval.</p>
+      </div>
+    </div>
+
+    <h3>Descriptores por área disciplinar</h3>
+    <div style="overflow-x:auto;">
+      <table class="nivel-table">
+        <thead><tr><th>Área</th><th>Nivel Satisfactorio</th><th>Nivel Sobresaliente (adicional)</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Análisis</strong></td>
+            <td>Comprende tipos de requerimientos; aplica técnicas de obtención, análisis, priorización, validación y documentación.</td>
+            <td>Interpreta requerimientos de calidad interna y restricciones; distingue completitud, correctitud y factibilidad; implementa herramientas de administración de requerimientos y gestión de riesgos.</td></tr>
+          <tr><td><strong>Diseño</strong></td>
+            <td>Interpreta y documenta requerimientos arquitectónicos; implementa métodos de diseño (arquitectónico, módulos, componentes, datos); esquematiza interfaces HCI; aplica notaciones estándar.</td>
+            <td>Interpreta atributos de calidad arquitectónica; reconoce patrones de diseño y usabilidad; representa modelado de datos no relacional; implementa fragmentación y replicación de BDs.</td></tr>
+          <tr><td><strong>Desarrollo</strong></td>
+            <td>Distingue entornos, paradigmas y lenguajes; aplica datos primitivos y estructurados; elige herramientas para implementación web/escritorio; documenta pruebas; usa SQL para BDs relacionales.</td>
+            <td>Aplica paradigmas lógico y funcional; implementa apps móviles y embebidas; usa fragmentación/replicación en BDs distribuidas; distingue SQL y NoSQL; emplea herramientas de validación de código.</td></tr>
+          <tr><td><strong>Gestión</strong></td>
+            <td>Realiza estimaciones; determina métodos, técnicas, estándares y métricas para gestión y calidad; considera tiempo, costo, RH y riesgo.</td>
+            <td>Valora métodos/estándares de calidad de proceso y producto; realiza análisis de viabilidad técnica; infiere tipos de riesgos en gestión del proyecto.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ══════════════ CALIFICACIÓN ══════════════ -->
+  <section id="calificacion">
+    <h2>Sistema de Calificación (ICNE)</h2>
+
+    <h3>Índice Ceneval (ICNE) — escala 700 a 1,300</h3>
+    <div style="display:flex;gap:1rem;flex-wrap:wrap;margin-bottom:1.5rem;">
+      <div style="flex:1;min-width:190px;padding:1.2rem;border-radius:8px;background:#fde8e8;border:2px solid #f0b8b0;">
+        <div style="font-size:.75rem;font-weight:700;text-transform:uppercase;color:#c0392b;letter-spacing:.06em;">Aún no satisfactorio</div>
+        <div style="font-size:1.8rem;font-weight:800;color:#c0392b;margin:.3rem 0;">700 – 999</div>
+        <p style="font-size:.85rem;color:#6b1c10;">Por debajo del umbral mínimo requerido.</p>
+      </div>
+      <div style="flex:1;min-width:190px;padding:1.2rem;border-radius:8px;background:#e8f4fd;border:2px solid #a0c8f0;">
+        <div style="font-size:.75rem;font-weight:700;text-transform:uppercase;color:#1a6fa1;letter-spacing:.06em;">Satisfactorio</div>
+        <div style="font-size:1.8rem;font-weight:800;color:#1a6fa1;margin:.3rem 0;">1,000 – 1,149</div>
+        <p style="font-size:.85rem;color:#0d3d5a;">Dominio suficiente de conocimientos y habilidades.</p>
+      </div>
+      <div style="flex:1;min-width:190px;padding:1.2rem;border-radius:8px;background:#edfaf1;border:2px solid #a0dbb8;">
+        <div style="font-size:.75rem;font-weight:700;text-transform:uppercase;color:#1a7c3e;letter-spacing:.06em;">Sobresaliente</div>
+        <div style="font-size:1.8rem;font-weight:800;color:#1a7c3e;margin:.3rem 0;">1,150 – 1,300</div>
+        <p style="font-size:.85rem;color:#0d4a20;">Dominio avanzado. Candidato al Premio Ceneval.</p>
+      </div>
+    </div>
+
+    <div class="two-col">
+      <div class="card">
+        <div class="card-title">Modelo compensatorio (dentro de cada sección)</div>
+        <p style="font-size:.9rem;">Dentro de la Sección Disciplinar o de Lenguaje, las áreas se <strong>ponderan</strong> según su número de reactivos. Un alto desempeño en un área puede compensar un desempeño menor en otra.</p>
+        <p style="font-size:.88rem;color:var(--muted);">Ponderador de cada área = N° reactivos del área ÷ total de reactivos de la sección.<br>El ICNE de la sección = suma de (ICNE de cada área × su ponderador).</p>
+      </div>
+      <div class="card card-warn">
+        <div class="card-title">⚠️ Modelo conjuntivo (entre secciones)</div>
+        <p style="font-size:.9rem;">La Sección Disciplinar y la de Lenguaje y Comunicación se califican <strong>de forma independiente</strong>. El nivel global se determina por la <em>combinación</em> de ambos resultados.</p>
+        <p style="font-size:.88rem;color:var(--muted);">Sacar Sobresaliente en Disciplinar <strong>no compensa</strong> Aún no satisfactorio en Lenguaje — el nivel global sería solo Satisfactorio.</p>
+      </div>
+    </div>
+
+    <h3>Tabla de nivel global (modelo conjuntivo)</h3>
+    <div style="overflow-x:auto;margin-bottom:1.5rem;">
+      <table class="conj-table">
+        <thead>
+          <tr>
+            <th>Sección Disciplinar</th>
+            <th>Lenguaje y Comunicación</th>
+            <th>Nivel global</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td><span class="nivel-badge sob">Sobresaliente</span></td><td><span class="nivel-badge sob">Sobresaliente</span></td><td class="result-sob">Sobresaliente ★ Premio Ceneval*</td></tr>
+          <tr><td><span class="nivel-badge sob">Sobresaliente</span></td><td><span class="nivel-badge sat">Satisfactorio</span></td><td class="result-sob">Sobresaliente ★ Premio Ceneval*</td></tr>
+          <tr><td><span class="nivel-badge sob">Sobresaliente</span></td><td><span class="nivel-badge ans">Aún no sat.</span></td><td class="result-sat">Satisfactorio</td></tr>
+          <tr><td><span class="nivel-badge sat">Satisfactorio</span></td><td><span class="nivel-badge sob">Sobresaliente</span></td><td class="result-sat">Satisfactorio</td></tr>
+          <tr><td><span class="nivel-badge sat">Satisfactorio</span></td><td><span class="nivel-badge sat">Satisfactorio</span></td><td class="result-sat">Satisfactorio</td></tr>
+          <tr><td><span class="nivel-badge sat">Satisfactorio</span></td><td><span class="nivel-badge ans">Aún no sat.</span></td><td class="result-ans">Aún no satisfactorio</td></tr>
+          <tr><td><span class="nivel-badge ans">Aún no sat.</span></td><td><span class="nivel-badge sob">Sobresaliente</span></td><td class="result-ans">Aún no satisfactorio</td></tr>
+          <tr><td><span class="nivel-badge ans">Aún no sat.</span></td><td><span class="nivel-badge sat">Satisfactorio</span></td><td class="result-ans">Aún no satisfactorio</td></tr>
+          <tr><td><span class="nivel-badge ans">Aún no sat.</span></td><td><span class="nivel-badge ans">Aún no sat.</span></td><td class="result-ans">Aún no satisfactorio</td></tr>
+        </tbody>
+      </table>
+      <p style="font-size:.8rem;color:var(--muted);margin-top:.5rem;">* Para el Premio Ceneval: nivel global Sobresaliente + primera vez presentando el EGEL Plus + máximo 1 año egresado + conducta ética.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-title">Reactivos piloto (15%)</div>
+      <p style="font-size:.9rem;">El 15% de los reactivos son <strong>piloto</strong>: están mezclados entre los demás, son indistinguibles y <strong>no se califican</strong>. No afectan el ICNE. Respóndelos con tu mejor criterio como cualquier otro reactivo.</p>
+    </div>
+
+    <h3>Resultados y Testimonio de Desempeño</h3>
+    <div class="two-col">
+      <div class="card">
+        <div class="card-title">Consulta de resultados</div>
+        <ul style="font-size:.9rem;">
+          <li>Disponibles ~<strong>20 días hábiles</strong> después del examen</li>
+          <li>Portal: <code>prenlinea.ceneval.edu.mx</code> (requiere número de folio)</li>
+          <li>El reporte muestra ICNE y nivel por área, por sección y global</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title">Testimonio de Desempeño</div>
+        <ul style="font-size:.9rem;">
+          <li>Solo para sustentantes con nivel <strong>Satisfactorio o Sobresaliente</strong></li>
+          <li>Se envía al correo registrado en <strong>5 días hábiles</strong> tras publicar resultados</li>
+          <li>Envío gratuito; verifica tu correo al registrarte</li>
+          <li>No condiciona por sí mismo el título o la cédula — la institución decide</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ LOGÍSTICA ══════════════ -->
+  <section id="logistica">
+    <h2>Logística del Examen</h2>
+
+    <div class="two-col">
+      <div>
+        <h3>Cronograma del día del examen</h3>
+        <ul class="timeline">
+          <li>
+            <div class="timeline-time">8:30 — Inicio Sesión 1</div>
+            <div class="timeline-desc">Sección Disciplinar (primera parte) — Duración: 4.5 h</div>
+          </li>
+          <li>
+            <div class="timeline-time">13:00 — Fin Sesión 1 / Inicio de receso</div>
+            <div class="timeline-desc">Descanso de 1.5 h (no obligatorio quedarse en la sede)</div>
+          </li>
+          <li>
+            <div class="timeline-time">14:30 — Inicio Sesión 2a</div>
+            <div class="timeline-desc">Sección Disciplinar (segunda parte) — Duración: 2.5 h</div>
+          </li>
+          <li>
+            <div class="timeline-time">17:00 — Inicio Sesión 2b</div>
+            <div class="timeline-desc">Sección de Lenguaje y Comunicación — Duración: 2 h</div>
+          </li>
+          <li>
+            <div class="timeline-time">19:00 — Fin del examen</div>
+            <div class="timeline-desc">Entrega de hoja de respuestas y cuadernillo</div>
+          </li>
+        </ul>
+        <div class="card card-warn" style="margin-top:1rem;">
+          <strong>Obligatorio:</strong> debes presentar <strong>ambas sesiones</strong>. Si faltas a cualquiera, el examen es inválido y no se califica.
+        </div>
+      </div>
+      <div>
+        <h3>Modalidades de aplicación</h3>
+        <div class="card">
+          <div class="card-title">Presencial impreso</div>
+          <p style="font-size:.9rem;">En la sede de la institución. Cuadernillo de papel, hoja de respuestas óptica (lector óptico). Cuida la hoja: no doblar, no ensuciar.</p>
+        </div>
+        <div class="card">
+          <div class="card-title">Presencial en línea</div>
+          <p style="font-size:.9rem;">En la sede de la institución con equipo de cómputo. La plataforma en línea sustituye al cuadernillo impreso.</p>
+        </div>
+        <div class="card card-warn">
+          <div class="card-title">Examen desde casa</div>
+          <p style="font-size:.9rem;">Modalidad remota con el sistema «Examen desde casa». Requiere grabación 360° continua, cámara frontal visible, sin monitores adicionales, sin salir del espacio designado. Incumplimientos cancelan el examen.</p>
+        </div>
+      </div>
+    </div>
+
+    <h3>Requisitos y material permitido</h3>
+    <div class="three-col">
+      <div class="card">
+        <div class="card-title">Requisito para presentar</div>
+        <ul style="font-size:.9rem;">
+          <li>Haber cubierto el <strong>100% de créditos</strong> de la licenciatura, o</li>
+          <li>Estar en el <strong>último semestre</strong>, con solicitud formal de la institución</li>
+          <li>Contar con identificación oficial vigente</li>
+          <li>Tener número de folio asignado al registrarse</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title">Material permitido</div>
+        <ul style="font-size:.9rem;">
+          <li>Únicamente <strong>calculadora científica no programable</strong></li>
+          <li>No está permitido prestarla entre sustentantes</li>
+          <li>Sin celular, tableta, audífonos, smartwatch ni cámara</li>
+          <li>Sin notas, libros ni apuntes</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title">Conducta ética</div>
+        <ul style="font-size:.9rem;">
+          <li>No copiar respuestas de otro sustentante</li>
+          <li>No intentar reproducir o fotografiar reactivos</li>
+          <li>No usar dispositivos no autorizados</li>
+          <li>Incumplimientos cancelan resultados y Premio Ceneval</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3>Recomendaciones durante el examen</h3>
+    <div class="card">
+      <ul style="font-size:.9rem;">
+        <li><strong>No te detengas demasiado</strong> en preguntas difíciles. Márcalas en el cuadernillo y regresa al final si te sobra tiempo.</li>
+        <li><strong>No te presiones</strong> si otros terminan antes. Revisa y verifica tus respuestas si tienes tiempo.</li>
+        <li><strong>Contesta todas las preguntas.</strong> No hay penalización por error — una respuesta incorrecta vale lo mismo que una en blanco: cero.</li>
+        <li>Al terminar, devuelve la hoja de respuestas <em>junto con</em> el cuadernillo.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ══════════════ HABILIDADES SOCIOEMOCIONALES ══════════════ -->
+  <section id="socioemocional">
+    <h2>Reporte de Habilidades Socioemocionales</h2>
+
+    <div class="card card-info" style="margin-bottom:1.5rem;">
+      <strong>Este reporte es completamente independiente del ICNE.</strong> No afecta si apruebas o repruebas el examen ni tu nivel de desempeño. Es información adicional para tu autoconocimiento.
+    </div>
+
+    <p>Al concluir el examen, el CENEVAL te entrega un <strong>reporte de habilidades socioemocionales</strong> que evalúa cinco dimensiones:</p>
+
+    <div class="badge-row" style="justify-content:flex-start;flex-wrap:wrap;gap:.6rem;margin:1rem 0 1.5rem;">
+      <span class="badge" style="background:#e8f4fd;color:#1a6fa1;border-color:#a0c8f0;">Gusto por la escuela</span>
+      <span class="badge" style="background:#edfaf1;color:#1a7c3e;border-color:#a0dbb8;">Cooperación</span>
+      <span class="badge" style="background:#fdf6e8;color:#b7680a;border-color:#f0d9a0;">Perseverancia académica</span>
+      <span class="badge" style="background:#f0e8fd;color:#6b1aa1;border-color:#c8a0f0;">Metacognición</span>
+      <span class="badge" style="background:#fde8f0;color:#a1104a;border-color:#f0a0c8;">Compromiso académico</span>
+    </div>
+
+    <div class="card">
+      <ul style="font-size:.9rem;">
+        <li>El reporte se recibe <strong>junto con los resultados del examen</strong> (~20 días hábiles después).</li>
+        <li>Es <strong>exclusivamente para el sustentante</strong>: el CENEVAL no reporta estos datos a la institución educativa para fines de evaluación académica.</li>
+        <li>Su propósito es ofrecer información integral sobre el perfil del egresado más allá del dominio disciplinar.</li>
+        <li>No existe calificación de «aprobado» o «reprobado» en este reporte.</li>
+      </ul>
+    </div>
+  </section>
+
+</div><!-- /container -->
+
+<footer>
+  <p>Basado en: <em>Guía para el sustentante EGEL Plus ISOFT — Ceneval, octubre 2025</em></p>
+  <p>Material de repaso personal. No es un producto oficial del CENEVAL.</p>
+</footer>
+
+<script src="js/quiz.js"></script>
+</body>
+</html>

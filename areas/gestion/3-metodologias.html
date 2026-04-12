@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>4.3 Metodologías de Desarrollo — EGEL Plus ISOFT</title>
+  <link rel="stylesheet" href="../../css/styles.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a class="nav-brand" href="../../index.html">EGEL Plus ISOFT</a>
+    <button class="hamburger" onclick="toggleMenu()" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-links" id="navLinks">
+      <a href="../../index.html">Inicio</a>
+      <a href="index.html">Gestión</a>
+      <a href="1-tiempos-costos-riesgo.html">Tiempos</a>
+      <a href="2-calidad.html">Calidad</a>
+    </div>
+  </div>
+</nav>
+
+<div class="hero" style="background:linear-gradient(135deg,#1a3a5c 0%,#c0392b 100%);">
+  <nav class="breadcrumb">
+    <a href="../../index.html">Inicio</a> ›
+    <a href="index.html">Área 4 · Gestión</a> ›
+    <span>4.3 Metodologías de Desarrollo</span>
+  </nav>
+  <h1>4.3 · Metodologías de Desarrollo de Software</h1>
+  <p>Cascada, Espiral, RUP, Scrum, XP, Kanban y OpenUP</p>
+  <div class="badge-row">
+    <span class="badge">12 reactivos en el examen</span>
+    <span class="badge">40% del Área 4 · Mayor peso</span>
+  </div>
+</div>
+
+<div class="container">
+
+  <section id="contenido">
+    <h2>Contenido</h2>
+
+    <div class="tabs" style="margin-bottom:1.5rem;">
+      <button class="tab-btn active" onclick="showTab('tab-tradicional')">Tradicionales</button>
+      <button class="tab-btn" onclick="showTab('tab-scrum')">Scrum</button>
+      <button class="tab-btn" onclick="showTab('tab-xp')">XP</button>
+      <button class="tab-btn" onclick="showTab('tab-kanban')">Kanban / OpenUP</button>
+    </div>
+
+    <div id="tab-tradicional" class="tab-content active">
+      <h3>Metodologías Tradicionales</h3>
+      <div class="two-col">
+        <div class="card">
+          <h4 style="color:var(--primary);">Cascada (Waterfall)</h4>
+          <p>Fases secuenciales sin solapamiento:</p>
+          <ol style="padding-left:1.1rem;line-height:1.8;">
+            <li>Requerimientos</li>
+            <li>Diseño</li>
+            <li>Implementación</li>
+            <li>Pruebas</li>
+            <li>Despliegue y mantenimiento</li>
+          </ol>
+          <p><strong>Cuándo usar:</strong> requerimientos estables, proyectos grandes y formales, regulación estricta.</p>
+          <p><strong>Debilidades:</strong> retroalimentación tardía, rigidez ante cambios.</p>
+        </div>
+        <div class="card">
+          <h4 style="color:var(--primary);">Espiral (Boehm)</h4>
+          <p>Iteraciones en 4 cuadrantes:</p>
+          <ol style="padding-left:1.1rem;line-height:1.8;">
+            <li>Determinar objetivos y restricciones</li>
+            <li>Identificar y resolver riesgos</li>
+            <li>Desarrollar y verificar el producto</li>
+            <li>Planificar la siguiente iteración</li>
+          </ol>
+          <p><strong>Énfasis:</strong> gestión de riesgos en cada iteración. Combina prototipado con cascada.</p>
+        </div>
+      </div>
+      <div class="card" style="margin-top:1rem;">
+        <h4 style="color:var(--primary);">RUP — Rational Unified Process</h4>
+        <div class="two-col">
+          <div>
+            <p><strong>4 fases:</strong></p>
+            <ul style="padding-left:1.1rem;line-height:1.8;">
+              <li><strong>Inicio:</strong> alcance, viabilidad, stakeholders</li>
+              <li><strong>Elaboración:</strong> arquitectura base, mitigación de riesgos</li>
+              <li><strong>Construcción:</strong> desarrollo iterativo del producto</li>
+              <li><strong>Transición:</strong> entrega y despliegue al usuario</li>
+            </ul>
+          </div>
+          <div>
+            <p><strong>Características:</strong></p>
+            <ul style="padding-left:1.1rem;line-height:1.8;">
+              <li>Iterativo e incremental</li>
+              <li>Centrado en la arquitectura</li>
+              <li>Dirigido por casos de uso</li>
+              <li>Artefactos UML</li>
+              <li>Roles: analista, arquitecto, desarrollador, tester</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="tab-scrum" class="tab-content">
+      <h3>Scrum</h3>
+      <div class="resource-summary" style="margin-bottom:1rem;">
+        <p><em>Fuente: Schwaber, K. y Sutherland, J. (2020). La Guía de Scrum. Scrum.org.</em></p>
+      </div>
+      <div class="three-col">
+        <div class="card">
+          <h4 style="color:var(--primary);">3 Roles</h4>
+          <ul style="padding-left:1.1rem;line-height:1.9;">
+            <li><strong>Product Owner (PO):</strong> maximiza el valor del producto; gestiona el Product Backlog</li>
+            <li><strong>Scrum Master (SM):</strong> facilita el proceso, remueve impedimentos, coach del equipo</li>
+            <li><strong>Developers:</strong> crean el Incremento; multifuncionales y auto-organizados</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h4 style="color:var(--primary);">5 Eventos</h4>
+          <ul style="padding-left:1.1rem;line-height:1.9;">
+            <li><strong>Sprint</strong> (1-4 sem): contenedor de los otros eventos</li>
+            <li><strong>Sprint Planning</strong> (≤8h): qué y cómo se hará</li>
+            <li><strong>Daily Scrum</strong> (15 min): sincronización diaria</li>
+            <li><strong>Sprint Review</strong> (≤4h): demo + feedback</li>
+            <li><strong>Retrospectiva</strong> (≤3h): mejora del proceso</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h4 style="color:var(--primary);">3 Artefactos + Compromisos</h4>
+          <ul style="padding-left:1.1rem;line-height:1.9;">
+            <li><strong>Product Backlog</strong> → compromiso: Product Goal</li>
+            <li><strong>Sprint Backlog</strong> → compromiso: Sprint Goal</li>
+            <li><strong>Incremento</strong> → compromiso: Definition of Done</li>
+          </ul>
+          <p style="margin-top:.5rem;"><strong>5 valores:</strong> Compromiso, Foco, Apertura, Respeto, Coraje.</p>
+        </div>
+      </div>
+    </div>
+
+    <div id="tab-xp" class="tab-content">
+      <h3>XP — Extreme Programming</h3>
+      <div class="two-col">
+        <div class="card">
+          <h4 style="color:var(--primary);">12 Prácticas XP</h4>
+          <ol style="padding-left:1.1rem;line-height:1.8;font-size:.9rem;">
+            <li><strong>Pair programming:</strong> dos programadores, un teclado</li>
+            <li><strong>TDD:</strong> prueba primero, código después</li>
+            <li><strong>Integración continua:</strong> integrar varias veces al día</li>
+            <li><strong>Refactoring:</strong> mejorar el código sin cambiar su comportamiento</li>
+            <li><strong>Releases pequeños:</strong> entregar incrementos frecuentes</li>
+            <li><strong>Cliente en sitio:</strong> representante del cliente disponible</li>
+            <li><strong>Código colectivo:</strong> cualquiera modifica cualquier parte del código</li>
+            <li><strong>Estándares de codificación:</strong> código consistente en todo el equipo</li>
+            <li><strong>Metáfora:</strong> visión compartida del sistema mediante una metáfora</li>
+            <li><strong>Diseño simple:</strong> el diseño más simple que funciona</li>
+            <li><strong>Semana de 40 horas:</strong> no hay horas extra sostenidas</li>
+            <li><strong>Espacio abierto:</strong> ambiente de trabajo colaborativo</li>
+          </ol>
+        </div>
+        <div class="card">
+          <h4 style="color:var(--primary);">5 Valores XP</h4>
+          <ul style="padding-left:1.1rem;line-height:1.9;">
+            <li><strong>Comunicación:</strong> equipo siempre comunicado</li>
+            <li><strong>Simplicidad:</strong> hacer lo más simple que funcione</li>
+            <li><strong>Retroalimentación:</strong> feedback rápido y continuo</li>
+            <li><strong>Coraje:</strong> decir la verdad sobre el progreso, refactorizar sin miedo</li>
+            <li><strong>Respeto:</strong> todos se respetan mutuamente</li>
+          </ul>
+          <p style="margin-top:1rem;"><strong>Cuándo usar XP:</strong> equipos pequeños (2-12 personas), requerimientos cambiantes, cliente disponible, alta calidad requerida.</p>
+        </div>
+      </div>
+    </div>
+
+    <div id="tab-kanban" class="tab-content">
+      <h3>Kanban y OpenUP</h3>
+      <div class="two-col">
+        <div class="card">
+          <h4 style="color:var(--primary);">Kanban</h4>
+          <ul style="padding-left:1.1rem;line-height:1.9;">
+            <li><strong>Tablero visual:</strong> columnas representan estados del flujo (To Do, In Progress, Done)</li>
+            <li><strong>Límite WIP:</strong> Work In Progress — limita tareas en curso por columna para evitar cuello de botella</li>
+            <li><strong>Flujo continuo:</strong> sin sprints; las tareas fluyen de izquierda a derecha</li>
+            <li><strong>Métrica clave:</strong> Lead Time (tiempo desde que entra hasta que sale) y Cycle Time (tiempo activo en proceso)</li>
+            <li><strong>Cuándo usar:</strong> operaciones, soporte, mantenimiento, flujos continuos sin cadencia fija</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h4 style="color:var(--primary);">OpenUP</h4>
+          <p>Open Unified Process — versión ágil y ligera de RUP. Mantiene las 4 fases (Inicio, Elaboración, Construcción, Transición) pero con iteraciones cortas.</p>
+          <p><strong>Roles:</strong> analista, arquitecto, desarrollador, tester, jefe de proyecto.</p>
+          <p><strong>Diferencia vs. RUP:</strong> menos artefactos obligatorios, más flexible, adecuado para equipos pequeños.</p>
+          <p><strong>Diferencia vs. Scrum:</strong> OpenUP incluye fases de alto nivel (arquitectura explícita); Scrum es más ligero en estructura.</p>
+        </div>
+      </div>
+
+      <div class="card" style="margin-top:1rem;">
+        <h4 style="color:var(--primary);">Comparativa: ¿cuándo elegir qué metodología?</h4>
+        <table style="width:100%;border-collapse:collapse;font-size:.87rem;">
+          <thead>
+            <tr style="background:#f0f4f8;">
+              <th style="padding:.4rem .6rem;text-align:left;">Factor</th>
+              <th style="padding:.4rem .6rem;text-align:center;">Cascada</th>
+              <th style="padding:.4rem .6rem;text-align:center;">RUP</th>
+              <th style="padding:.4rem .6rem;text-align:center;">Scrum/XP</th>
+              <th style="padding:.4rem .6rem;text-align:center;">Kanban</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="border-bottom:1px solid var(--border);">
+              <td style="padding:.4rem .6rem;">Requerimientos</td>
+              <td style="padding:.4rem .6rem;text-align:center;">Estables</td>
+              <td style="padding:.4rem .6rem;text-align:center;">Semi-estables</td>
+              <td style="padding:.4rem .6rem;text-align:center;">Cambiantes</td>
+              <td style="padding:.4rem .6rem;text-align:center;">Continuos</td>
+            </tr>
+            <tr style="border-bottom:1px solid var(--border);">
+              <td style="padding:.4rem .6rem;">Equipo</td>
+              <td style="padding:.4rem .6rem;text-align:center;">Grande/formal</td>
+              <td style="padding:.4rem .6rem;text-align:center;">Mediano</td>
+              <td style="padding:.4rem .6rem;text-align:center;">Pequeño (≤12)</td>
+              <td style="padding:.4rem .6rem;text-align:center;">Cualquier tamaño</td>
+            </tr>
+            <tr>
+              <td style="padding:.4rem .6rem;">Entregas</td>
+              <td style="padding:.4rem .6rem;text-align:center;">Al final</td>
+              <td style="padding:.4rem .6rem;text-align:center;">Por fase</td>
+              <td style="padding:.4rem .6rem;text-align:center;">Cada sprint</td>
+              <td style="padding:.4rem .6rem;text-align:center;">Continuas</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- Recursos -->
+  <section id="recursos">
+    <h2>Recursos Bibliográficos</h2>
+    <div class="resource-block">
+      <div class="resource-header">
+        <span class="resource-type-badge web">PDF oficial</span>
+        <strong>Schwaber, K. y Sutherland, J. (2020). <em>La Guía de Scrum.</em> Scrum.org.</strong>
+      </div>
+      <div class="resource-summary">
+        <h4>Resumen del recurso</h4>
+        <p>La Guía de Scrum (versión 2020) define el marco de trabajo Scrum en su forma más simple. Establece tres <strong>roles</strong> (Product Owner, Scrum Master, Developers), cinco <strong>eventos</strong> (Sprint, Sprint Planning, Daily Scrum, Sprint Review, Sprint Retrospective) con duraciones máximas específicas, y tres <strong>artefactos</strong> (Product Backlog, Sprint Backlog, Incremento), cada uno con un compromiso asociado (Product Goal, Sprint Goal, Definition of Done respectivamente). La guía enfatiza que Scrum es intencionalmente incompleto: no prescribe técnicas específicas, solo define el marco mínimo. Los <strong>cinco valores</strong> de Scrum (Compromiso, Foco, Apertura, Respeto, Coraje) son la base del trabajo en equipo efectivo.</p>
+      </div>
+      <div class="resource-questions">
+        <h4>Preguntas derivadas del recurso</h4>
+
+        <div class="quiz-card" id="rq-scrum-1">
+          <p class="question-text"><strong>RQ S.1.</strong> Según la Guía de Scrum 2020, ¿cuál es el compromiso asociado al artefacto "Sprint Backlog"?</p>
+          <div class="options">
+            <button class="option-btn" onclick="answer(this,'rq-scrum-1','incorrect','El Product Goal es el compromiso del Product Backlog (visión a largo plazo del producto).')">A) Product Goal</button>
+            <button class="option-btn" onclick="answer(this,'rq-scrum-1','correct','Correcto. El Sprint Goal es el compromiso del Sprint Backlog: el objetivo concreto que el equipo persigue durante el Sprint.')">B) Sprint Goal</button>
+            <button class="option-btn" onclick="answer(this,'rq-scrum-1','incorrect','La Definition of Done es el compromiso del Incremento: el estándar de calidad que debe cumplir el trabajo.')">C) Definition of Done</button>
+            <button class="option-btn" onclick="answer(this,'rq-scrum-1','incorrect','El Increment Goal no existe en la Guía de Scrum 2020; el compromiso del Incremento es la Definition of Done.')">D) Increment Goal</button>
+          </div>
+          <div class="feedback-box" id="fb-rq-scrum-1"></div>
+          <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('rq-scrum-1')">Reintentar</button>
+        </div>
+
+        <div class="quiz-card" id="rq-scrum-2">
+          <p class="question-text"><strong>RQ S.2.</strong> La Guía de Scrum 2020 establece que el Daily Scrum tiene una duración máxima de:</p>
+          <div class="options">
+            <button class="option-btn" onclick="answer(this,'rq-scrum-2','incorrect','30 minutos sería demasiado largo para una reunión diaria de sincronización.')">A) 30 minutos</button>
+            <button class="option-btn" onclick="answer(this,'rq-scrum-2','correct','Correcto. El Daily Scrum tiene un timebox de 15 minutos para que los Developers sincronicen su progreso y planifiquen el día.')">B) 15 minutos</button>
+            <button class="option-btn" onclick="answer(this,'rq-scrum-2','incorrect','1 hora corresponde aproximadamente al Sprint Review para un Sprint de 2 semanas.')">C) 1 hora</button>
+            <button class="option-btn" onclick="answer(this,'rq-scrum-2','incorrect','La duración del Daily Scrum es fija en 15 minutos independientemente del Sprint.')">D) El tiempo que el equipo necesite cada día</button>
+          </div>
+          <div class="feedback-box" id="fb-rq-scrum-2"></div>
+          <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('rq-scrum-2')">Reintentar</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Práctica -->
+  <section id="practica">
+    <h2>Práctica <span id="quiz-score"></span></h2>
+
+    <div class="quiz-card" id="qmet1">
+      <p class="question-text"><strong>1.</strong> Ordene las fases del ciclo de vida tradicional en cascada en la secuencia correcta:</p>
+      <p style="font-size:.9rem;color:var(--muted);">1-Pruebas &nbsp; 2-Diseño &nbsp; 3-Requerimientos &nbsp; 4-Implementación &nbsp; 5-Despliegue</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'qmet1','incorrect','No se puede diseñar antes de definir los requerimientos.')">A) 2 → 3 → 4 → 1 → 5</button>
+        <button class="option-btn" onclick="answer(this,'qmet1','correct','Correcto. La secuencia en cascada es: Requerimientos (3) → Diseño (2) → Implementación (4) → Pruebas (1) → Despliegue (5).')">B) 3 → 2 → 4 → 1 → 5</button>
+        <button class="option-btn" onclick="answer(this,'qmet1','incorrect','No se puede implementar antes de diseñar.')">C) 3 → 4 → 2 → 1 → 5</button>
+        <button class="option-btn" onclick="answer(this,'qmet1','incorrect','Las pruebas no van antes de la implementación en el modelo en cascada.')">D) 3 → 2 → 1 → 4 → 5</button>
+      </div>
+      <div class="feedback-box" id="fb-qmet1"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('qmet1')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="qmet2">
+      <p class="question-text"><strong>2.</strong> En Scrum, ¿quién es responsable de gestionar el Product Backlog y de maximizar el valor del producto?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'qmet2','incorrect','El Scrum Master facilita el proceso y remueve impedimentos; no gestiona el backlog de producto.')">A) Scrum Master</button>
+        <button class="option-btn" onclick="answer(this,'qmet2','incorrect','Los Developers crean el Incremento; no gestionan el Product Backlog.')">B) Developers</button>
+        <button class="option-btn" onclick="answer(this,'qmet2','correct','Correcto. El Product Owner es responsable de maximizar el valor del producto y gestionar el Product Backlog: ordenarlo, refinarlo y asegurarse de que sea transparente.')">C) Product Owner</button>
+        <button class="option-btn" onclick="answer(this,'qmet2','incorrect','El cliente puede ser el Product Owner, pero el rol formal en Scrum es el Product Owner.')">D) El cliente directamente</button>
+      </div>
+      <div class="feedback-box" id="fb-qmet2"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('qmet2')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="qmet3">
+      <p class="question-text"><strong>3.</strong> La práctica de XP en la que dos programadores trabajan juntos en una sola estación, con uno escribiendo código y el otro revisando en tiempo real, es:</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'qmet3','incorrect','TDD es el ciclo Red-Green-Refactor; no implica necesariamente trabajar en pares.')">A) TDD (Test-Driven Development)</button>
+        <button class="option-btn" onclick="answer(this,'qmet3','incorrect','El código colectivo (Collective Code Ownership) implica que cualquier desarrollador puede modificar cualquier parte del código, no el trabajo en pares.')">B) Código colectivo</button>
+        <button class="option-btn" onclick="answer(this,'qmet3','correct','Correcto. Pair Programming (programación en pares) es la práctica de XP donde dos desarrolladores trabajan juntos en una sola computadora: el "driver" escribe y el "navigator" revisa.')">C) Pair Programming</button>
+        <button class="option-btn" onclick="answer(this,'qmet3','incorrect','La integración continua implica integrar el código varias veces al día; no es el trabajo en pares.')">D) Integración continua</button>
+      </div>
+      <div class="feedback-box" id="fb-qmet3"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('qmet3')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="qmet4">
+      <p class="question-text"><strong>4.</strong> ¿Qué metodología usa un tablero visual, limita el trabajo en progreso (WIP) y opera con flujo continuo sin iteraciones fijas?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'qmet4','incorrect','Scrum usa sprints (iteraciones fijas de 1-4 semanas); no es flujo continuo.')">A) Scrum</button>
+        <button class="option-btn" onclick="answer(this,'qmet4','incorrect','XP también opera con iteraciones; aunque puede combinar con Kanban, XP no es el que define el tablero y el límite WIP.')">B) XP</button>
+        <button class="option-btn" onclick="answer(this,'qmet4','incorrect','RUP organiza el trabajo en 4 fases (Inicio, Elaboración, Construcción, Transición); no usa límite WIP ni tablero Kanban.')">C) RUP</button>
+        <button class="option-btn" onclick="answer(this,'qmet4','correct','Correcto. Kanban visualiza el flujo de trabajo en un tablero, limita el WIP (Work In Progress) por columna y opera con flujo continuo sin sprints.')">D) Kanban</button>
+      </div>
+      <div class="feedback-box" id="fb-qmet4"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('qmet4')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="qmet5">
+      <p class="question-text"><strong>5.</strong> Completamiento: En Scrum, el ______ representa todo el trabajo pendiente del producto, y el ______ contiene las tareas seleccionadas para el Sprint actual.</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'qmet5','correct','Correcto. El Product Backlog es la lista ordenada de todo lo que necesita el producto; el Sprint Backlog contiene los ítems seleccionados del Product Backlog para el Sprint actual más el plan para lograr el Sprint Goal.')">A) Product Backlog · Sprint Backlog</button>
+        <button class="option-btn" onclick="answer(this,'qmet5','incorrect','La relación es inversa: el Product Backlog es el general y el Sprint Backlog es el del sprint actual.')">B) Sprint Backlog · Product Backlog</button>
+        <button class="option-btn" onclick="answer(this,'qmet5','incorrect','El Incremento es el resultado (el producto funcional), no una lista de trabajo pendiente.')">C) Incremento · Product Backlog</button>
+        <button class="option-btn" onclick="answer(this,'qmet5','incorrect','La Definition of Done es el estándar de calidad, no una lista de trabajo.')">D) Product Backlog · Definition of Done</button>
+      </div>
+      <div class="feedback-box" id="fb-qmet5"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('qmet5')">Reintentar</button>
+    </div>
+
+  </section>
+
+  <div class="page-nav">
+    <a href="2-calidad.html" class="btn btn-secondary">← 4.2 Calidad</a>
+    <a href="../lenguaje/index.html" class="btn btn-primary">Lenguaje y Comunicación →</a>
+  </div>
+
+</div>
+
+<script src="../../js/quiz.js"></script>
+</body>
+</html>

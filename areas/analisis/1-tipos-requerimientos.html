@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>1.1 Tipos de Requerimientos — EGEL Plus ISOFT</title>
+  <link rel="stylesheet" href="../../css/styles.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a class="nav-brand" href="../../index.html">EGEL Plus ISOFT</a>
+    <button class="hamburger" onclick="toggleMenu()" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-links" id="navLinks">
+      <a href="../../index.html">Inicio</a>
+      <a href="index.html">Análisis</a>
+      <a href="2-tecnicas-obtencion.html">Obtención</a>
+      <a href="3-documentacion.html">Documentación</a>
+    </div>
+  </div>
+</nav>
+
+<div class="hero" style="background:linear-gradient(135deg,#1a3a5c 0%,#2e86c1 100%);">
+  <nav class="breadcrumb">
+    <a href="../../index.html">Inicio</a> ›
+    <a href="index.html">Área 1 · Análisis</a> ›
+    <span>1.1 Tipos de Requerimientos</span>
+  </nav>
+  <h1>1.1 · Tipos de Requerimientos</h1>
+  <p>Clasificación, atributos de calidad y niveles de requerimientos de software</p>
+  <div class="badge-row">
+    <span class="badge">12 reactivos en el examen</span>
+    <span class="badge">38.7% del Área 1</span>
+  </div>
+</div>
+
+<div class="container">
+
+  <!-- ══════════ CONTENIDO ══════════ -->
+  <section id="contenido">
+    <h2>Contenido</h2>
+
+    <h3>Clasificación principal: funcionales vs. no funcionales</h3>
+    <div class="two-col">
+      <div class="card">
+        <h4 style="color:var(--primary);">Requerimientos Funcionales</h4>
+        <p>Describen <strong>qué debe hacer</strong> el sistema: servicios, comportamientos y funciones específicas.</p>
+        <ul style="margin:.5rem 0;padding-left:1.2rem;line-height:1.8;">
+          <li>El usuario podrá registrar una orden de compra</li>
+          <li>El sistema enviará una confirmación por correo al completar el pago</li>
+          <li>El administrador podrá generar reportes de ventas mensuales</li>
+        </ul>
+        <p><strong>Clave:</strong> se expresan como capacidades del sistema observables por el usuario.</p>
+      </div>
+      <div class="card">
+        <h4 style="color:var(--accent2);">Requerimientos No Funcionales</h4>
+        <p>Describen <strong>cómo debe comportarse</strong> el sistema: restricciones de calidad y desempeño.</p>
+        <ul style="margin:.5rem 0;padding-left:1.2rem;line-height:1.8;">
+          <li>El tiempo de respuesta deberá ser &lt; 2 segundos para el 95% de las peticiones</li>
+          <li>El sistema debe cifrar datos en reposo con AES-256</li>
+          <li>La disponibilidad deberá ser del 99.9% mensual</li>
+        </ul>
+        <p><strong>Clave:</strong> se evalúan mediante métricas y atributos de calidad.</p>
+      </div>
+    </div>
+
+    <h3 style="margin-top:1.5rem;">Restricciones</h3>
+    <div class="card">
+      <p>Las <strong>restricciones</strong> son limitaciones impuestas sobre el diseño o la implementación que no son negociables:</p>
+      <ul style="margin:.5rem 0;padding-left:1.2rem;line-height:1.8;">
+        <li><strong>Tecnológicas:</strong> "El sistema debe implementarse en Python 3.11"</li>
+        <li><strong>Normativas/de dominio:</strong> "La aplicación debe cumplir con la NOM-036-STPS"</li>
+        <li><strong>Administrativas:</strong> "El proyecto debe entregarse en 6 meses con un presupuesto de $200,000 MXN"</li>
+        <li><strong>Interoperabilidad:</strong> "Debe integrarse con el ERP SAP existente via API REST"</li>
+      </ul>
+    </div>
+
+    <h3 style="margin-top:1.5rem;">Atributos de calidad — ISO/IEC 25010 (SQuaRE)</h3>
+    <div class="card" style="overflow-x:auto;">
+      <table style="width:100%;border-collapse:collapse;font-size:.88rem;">
+        <thead>
+          <tr style="background:var(--primary);color:#fff;">
+            <th style="padding:.5rem .7rem;text-align:left;">Característica</th>
+            <th style="padding:.5rem .7rem;text-align:left;">Definición</th>
+            <th style="padding:.5rem .7rem;text-align:left;">Ejemplo de requerimiento</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom:1px solid var(--border);">
+            <td style="padding:.5rem .7rem;font-weight:700;">Desempeño / eficiencia</td>
+            <td style="padding:.5rem .7rem;">Tiempo de respuesta y uso de recursos</td>
+            <td style="padding:.5rem .7rem;">Respuesta &lt; 2 s bajo carga de 1,000 usuarios concurrentes</td>
+          </tr>
+          <tr style="border-bottom:1px solid var(--border);">
+            <td style="padding:.5rem .7rem;font-weight:700;">Seguridad</td>
+            <td style="padding:.5rem .7rem;">Protección contra accesos no autorizados y vulnerabilidades</td>
+            <td style="padding:.5rem .7rem;">Cifrado AES-256 para datos en reposo; TLS 1.3 en tránsito</td>
+          </tr>
+          <tr style="border-bottom:1px solid var(--border);">
+            <td style="padding:.5rem .7rem;font-weight:700;">Usabilidad</td>
+            <td style="padding:.5rem .7rem;">Facilidad de aprendizaje y uso</td>
+            <td style="padding:.5rem .7rem;">El usuario nuevo completará el registro en &lt; 3 minutos sin ayuda</td>
+          </tr>
+          <tr style="border-bottom:1px solid var(--border);">
+            <td style="padding:.5rem .7rem;font-weight:700;">Confiabilidad</td>
+            <td style="padding:.5rem .7rem;">Capacidad de funcionar correctamente bajo condiciones específicas</td>
+            <td style="padding:.5rem .7rem;">Disponibilidad 99.9% mensual; MTBF ≥ 720 horas</td>
+          </tr>
+          <tr style="border-bottom:1px solid var(--border);">
+            <td style="padding:.5rem .7rem;font-weight:700;">Mantenibilidad</td>
+            <td style="padding:.5rem .7rem;">Facilidad de modificación y corrección</td>
+            <td style="padding:.5rem .7rem;">Complejidad ciclomática &lt; 10 por módulo; cobertura de pruebas ≥ 80%</td>
+          </tr>
+          <tr>
+            <td style="padding:.5rem .7rem;font-weight:700;">Portabilidad</td>
+            <td style="padding:.5rem .7rem;">Capacidad de transferirse a otros entornos</td>
+            <td style="padding:.5rem .7rem;">Debe ejecutarse en Windows 10+, macOS 12+ y Ubuntu 22.04 LTS</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 style="margin-top:1.5rem;">Niveles de requerimientos</h3>
+    <div class="three-col">
+      <div class="card">
+        <h4 style="color:var(--primary);">De usuario</h4>
+        <p>Declaraciones en lenguaje natural de lo que el sistema hará para el usuario. Sin tecnicismos. Típicamente en Historias de Usuario o Casos de Uso de alto nivel.</p>
+        <p><em>"Como cliente, quiero rastrear mi pedido en tiempo real."</em></p>
+      </div>
+      <div class="card">
+        <h4 style="color:var(--primary);">De sistema</h4>
+        <p>Especificaciones detalladas del comportamiento y funciones del sistema. Técnicos y precisos. Capturados en el SRS (Software Requirements Specification).</p>
+        <p><em>"El módulo de rastreo consultará la API de mensajería cada 60 s y actualizará la vista."</em></p>
+      </div>
+      <div class="card">
+        <h4 style="color:var(--primary);">De dominio</h4>
+        <p>Requerimientos derivados del dominio de aplicación: normas, leyes, estándares de industria que el sistema debe cumplir.</p>
+        <p><em>"El sistema de facturación debe cumplir con el Anexo 20 del SAT para CFDI 4.0."</em></p>
+      </div>
+    </div>
+
+    <h3 style="margin-top:1.5rem;">Calidad de los requerimientos: criterios SMART</h3>
+    <div class="card">
+      <ul style="margin:0;padding-left:1.2rem;line-height:2;">
+        <li><strong>S</strong>pecífico (Specific): sin ambigüedad, un solo significado posible</li>
+        <li><strong>M</strong>edible (Measurable): con criterio de aceptación cuantificable</li>
+        <li><strong>A</strong>lcanzable (Achievable): técnica y económicamente factible</li>
+        <li><strong>R</strong>elevante (Relevant): aporta valor al sistema y al negocio</li>
+        <li><strong>T</strong>emporal (Time-bound): con fecha o condición de entrega definida</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ══════════ RECURSOS BIBLIOGRÁFICOS ══════════ -->
+  <section id="recursos">
+    <h2>Recursos Bibliográficos</h2>
+
+    <!-- Libro -->
+    <div class="resource-block">
+      <div class="resource-header">
+        <span class="resource-type-badge libro">Libro</span>
+        <strong>Pressman, R. S. y Maxim, B. (2020). <em>Software engineering: A practitioner's approach</em> (9a ed.). McGraw Hill.</strong>
+      </div>
+      <p>Capítulos relevantes: Cap. 8 (comprensión de los requerimientos), Cap. 9 (modelado de requerimientos). Referencia central para la clasificación y atributos de calidad.</p>
+    </div>
+
+    <!-- Artículo / recurso web -->
+    <div class="resource-block">
+      <div class="resource-header">
+        <span class="resource-type-badge web">Recurso web</span>
+        <strong>Wong, S. (2017). <em>Análisis y requerimientos de software.</em> Repositorio Universidad Continental.</strong>
+      </div>
+      <div class="resource-summary">
+        <h4>Resumen del recurso</h4>
+        <p>El documento aborda los fundamentos del análisis de requerimientos en dos capítulos principales. El <strong>Cap. 1</strong> presenta la taxonomía completa: requerimientos funcionales (servicios que provee el sistema), no funcionales (restricciones sobre el servicio o el proceso de desarrollo) y de dominio (restricciones del entorno donde operará el sistema). Distingue también entre requerimientos del usuario (especificación de alto nivel) y del sistema (especificación detallada y precisa). El <strong>Cap. 2</strong> introduce técnicas básicas de elicitación: entrevistas, cuestionarios y observación, comparando sus ventajas según el tipo de stakeholder.</p>
+      </div>
+      <div class="resource-questions">
+        <h4>Preguntas derivadas del recurso</h4>
+
+        <div class="quiz-card" id="rq1-1">
+          <p class="question-text"><strong>RQ 1.1.</strong> Según la clasificación de Wong (2017), un requerimiento que establece "el sistema debe estar disponible el 99.9% del tiempo" corresponde a un requerimiento:</p>
+          <div class="options">
+            <button class="option-btn" onclick="answer(this,'rq1-1','incorrect','Este es un atributo de calidad (disponibilidad), no una función que ofrece el sistema.')">A) Funcional</button>
+            <button class="option-btn" onclick="answer(this,'rq1-1','correct','Correcto. La disponibilidad es un atributo de calidad, por lo tanto es un requerimiento no funcional.')">B) No funcional</button>
+            <button class="option-btn" onclick="answer(this,'rq1-1','incorrect','Los requerimientos de dominio provienen de normas del sector, no de métricas operacionales genéricas.')">C) De dominio</button>
+            <button class="option-btn" onclick="answer(this,'rq1-1','incorrect','Los requerimientos de usuario son declaraciones de alto nivel del cliente, no métricas técnicas.')">D) De usuario</button>
+          </div>
+          <div class="feedback-box" id="fb-rq1-1"></div>
+          <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('rq1-1')">Reintentar</button>
+        </div>
+
+        <div class="quiz-card" id="rq1-2">
+          <p class="question-text"><strong>RQ 1.2.</strong> "La aplicación debe cumplir con la Ley Federal de Protección de Datos Personales en Posesión de los Particulares (LFPDPPP)." ¿Cuál es el tipo de requerimiento?</p>
+          <div class="options">
+            <button class="option-btn" onclick="answer(this,'rq1-2','incorrect','Los requerimientos funcionales describen funciones que el sistema realiza, no normas externas que debe obedecer.')">A) Funcional</button>
+            <button class="option-btn" onclick="answer(this,'rq1-2','incorrect','Aunque podría verse como restricción de calidad (seguridad), la fuente del requerimiento es una ley del dominio, no una métrica operacional.')">B) No funcional</button>
+            <button class="option-btn" onclick="answer(this,'rq1-2','correct','Correcto. Proviene del marco legal del dominio de aplicación (privacidad de datos en México), lo que lo clasifica como requerimiento de dominio.')">C) De dominio</button>
+            <button class="option-btn" onclick="answer(this,'rq1-2','incorrect','Un requerimiento de sistema es una especificación técnica interna, no una restricción legal externa.')">D) De sistema</button>
+          </div>
+          <div class="feedback-box" id="fb-rq1-2"></div>
+          <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('rq1-2')">Reintentar</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ PRÁCTICA ══════════ -->
+  <section id="practica">
+    <h2>Práctica <span id="quiz-score"></span></h2>
+
+    <div class="quiz-card" id="q1-1">
+      <p class="question-text"><strong>1.</strong> Un cliente solicita: "El usuario podrá registrar una orden de compra indicando productos, cantidades y dirección de entrega." ¿Qué tipo de requerimiento es?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q1-1','correct','Correcto. Describe una función específica que el sistema debe proveer al usuario.')">A) Funcional</button>
+        <button class="option-btn" onclick="answer(this,'q1-1','incorrect','Los requerimientos no funcionales describen cómo se comporta el sistema (calidad, restricciones), no qué hace.')">B) No funcional</button>
+        <button class="option-btn" onclick="answer(this,'q1-1','incorrect','Un requerimiento de dominio proviene de normas externas del sector, no de funciones internas.')">C) De dominio</button>
+        <button class="option-btn" onclick="answer(this,'q1-1','incorrect','Una restricción limita el diseño o la implementación (tecnología, presupuesto, tiempo), no describe una función.')">D) Restricción</button>
+      </div>
+      <div class="feedback-box" id="fb-q1-1"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q1-1')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q1-2">
+      <p class="question-text"><strong>2.</strong> El área de seguridad informática indica: "El sistema debe cifrar todos los datos de tarjetas de crédito en reposo usando AES-256." ¿Cuál es la clasificación correcta?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q1-2','incorrect','Cifrar datos no es una función observable por el usuario; es una restricción de calidad.')">A) Funcional</button>
+        <button class="option-btn" onclick="answer(this,'q1-2','correct','Correcto. El cifrado de datos es un atributo de calidad (seguridad), que corresponde a un requerimiento no funcional.')">B) No funcional — seguridad</button>
+        <button class="option-btn" onclick="answer(this,'q1-2','incorrect','No proviene de una norma del sector específico; es un requerimiento de calidad interno.')">C) De dominio</button>
+        <button class="option-btn" onclick="answer(this,'q1-2','incorrect','Las restricciones limitan opciones de diseño (lenguaje, presupuesto), no especifican atributos de calidad como el cifrado.')">D) Restricción</button>
+      </div>
+      <div class="feedback-box" id="fb-q1-2"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q1-2')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q1-3">
+      <p class="question-text"><strong>3.</strong> Según ISO/IEC 25010, ¿qué característica de calidad describe la capacidad del software para ejecutarse en diferentes sistemas operativos con mínimas modificaciones?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q1-3','incorrect','La mantenibilidad se refiere a la facilidad de modificar el software, no de ejecutarlo en diferentes entornos.')">A) Mantenibilidad</button>
+        <button class="option-btn" onclick="answer(this,'q1-3','incorrect','La confiabilidad es la capacidad de funcionar correctamente bajo condiciones específicas, no de trasladarse entre entornos.')">B) Confiabilidad</button>
+        <button class="option-btn" onclick="answer(this,'q1-3','correct','Correcto. La portabilidad es la capacidad de transferir el software a diferentes entornos de hardware o software.')">C) Portabilidad</button>
+        <button class="option-btn" onclick="answer(this,'q1-3','incorrect','La usabilidad mide la facilidad de aprendizaje y uso por parte de los usuarios, no la compatibilidad entre plataformas.')">D) Usabilidad</button>
+      </div>
+      <div class="feedback-box" id="fb-q1-3"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q1-3')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q1-4">
+      <p class="question-text"><strong>4.</strong> Se necesita completar el siguiente enunciado: "Un requerimiento SMART debe ser ______, lo que significa que su cumplimiento puede verificarse con una métrica o criterio de aceptación cuantificable."</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q1-4','incorrect','Específico (Specific) significa sin ambigüedad y con un solo significado, no que sea cuantificable.')">A) Específico</button>
+        <button class="option-btn" onclick="answer(this,'q1-4','correct','Correcto. Medible (Measurable) implica que se puede verificar con una métrica o criterio de aceptación.')">B) Medible</button>
+        <button class="option-btn" onclick="answer(this,'q1-4','incorrect','Alcanzable (Achievable) significa técnica y económicamente factible, no cuantificable.')">C) Alcanzable</button>
+        <button class="option-btn" onclick="answer(this,'q1-4','incorrect','Relevante (Relevant) significa que aporta valor al proyecto, no que sea cuantificable.')">D) Relevante</button>
+      </div>
+      <div class="feedback-box" id="fb-q1-4"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q1-4')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q1-5">
+      <p class="question-text"><strong>5.</strong> Un analista recibe la siguiente especificación: "El sistema debe ser rápido." ¿Cuál es el principal problema con este requerimiento?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q1-5','incorrect','El tipo de requerimiento (no funcional — desempeño) es correcto; el problema está en cómo está escrito.')">A) No es un requerimiento no funcional</button>
+        <button class="option-btn" onclick="answer(this,'q1-5','incorrect','Técnicamente puede ser alcanzable; el problema es que no especifica qué significa "rápido".')">B) No es técnicamente alcanzable</button>
+        <button class="option-btn" onclick="answer(this,'q1-5','correct','Correcto. "Rápido" es ambiguo y no medible. Viola los criterios Específico y Medible de SMART. Debe reescribirse con una métrica concreta, ej: "tiempo de respuesta ≤ 2 s".')">C) Es ambiguo y no medible</button>
+        <button class="option-btn" onclick="answer(this,'q1-5','incorrect','La fuente del requerimiento (usuario o sistema) no es el problema aquí; la ambigüedad sí lo es.')">D) No proviene del usuario correcto</button>
+      </div>
+      <div class="feedback-box" id="fb-q1-5"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q1-5')">Reintentar</button>
+    </div>
+
+  </section>
+
+  <!-- Navegación -->
+  <div class="page-nav">
+    <a href="index.html" class="btn btn-secondary">← Área 1 · Análisis</a>
+    <a href="2-tecnicas-obtencion.html" class="btn btn-primary">1.2 Técnicas de Obtención →</a>
+  </div>
+
+</div>
+
+<script src="../../js/quiz.js"></script>
+</body>
+</html>
