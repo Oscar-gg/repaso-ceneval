@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz — Diseño Arquitectónico (Semana Tec)</title>
+  <link rel="stylesheet" href="../../css/styles.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a class="nav-brand" href="../../index.html">EGEL Plus ISOFT</a>
+    <button class="hamburger" onclick="toggleMenu()" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-links" id="navLinks">
+      <a href="../../index.html">Inicio</a>
+      <a href="../../areas/diseno/index.html">Diseño</a>
+      <a href="quiz-2-modulos-uml.html">Quiz UML</a>
+      <a href="quiz-3-interfaces.html">Quiz Interfaces</a>
+    </div>
+  </div>
+</nav>
+
+<div class="hero" style="background:linear-gradient(135deg,#1a3a5c 0%,#2e86c1 100%);">
+  <nav class="breadcrumb">
+    <a href="../../index.html">Inicio</a> ›
+    <a href="../../areas/diseno/index.html">Área 2 · Diseño</a> ›
+    <span>Quiz Diseño Arquitectónico</span>
+  </nav>
+  <h1>Quiz · Diseño Arquitectónico</h1>
+  <p>Patrones avanzados de arquitectura · Patrones GoF · Escalabilidad</p>
+  <div class="badge-row">
+    <span class="badge">10 preguntas</span>
+    <span class="badge">Semana Tec — Presentación 1</span>
+  </div>
+</div>
+
+<div class="container">
+
+  <section id="practica">
+    <h2>Práctica <span id="quiz-score"></span></h2>
+
+    <div class="quiz-card" id="q1">
+      <p class="question-text"><strong>1.</strong> ¿Cuál arquitectura descompone un sistema en servicios pequeños e independientes, cada uno con su propia base de datos y desplegable de forma autónoma?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q1','incorrect','SOA también usa servicios, pero son más grandes y comparten capas de integración (ESB).')">A) SOA</button>
+        <button class="option-btn" onclick="answer(this,'q1','correct','Correcto. Los microservicios son unidades autónomas con BD propia, comunicación por APIs y despliegue independiente.')">B) Microservicios</button>
+        <button class="option-btn" onclick="answer(this,'q1','incorrect','EDA se centra en eventos para comunicar componentes, no en la descomposición del sistema en servicios autónomos.')">C) EDA</button>
+        <button class="option-btn" onclick="answer(this,'q1','incorrect','La arquitectura por capas organiza el sistema en niveles (presentación, lógica, datos), pero no implica autonomía de despliegue por servicio.')">D) Capas</button>
+      </div>
+      <div class="feedback-box" id="fb-q1"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q1')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q2">
+      <p class="question-text"><strong>2.</strong> En la arquitectura dirigida por eventos (EDA), ¿cuál es el flujo correcto de comunicación?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q2','incorrect','En EDA el consumidor no llama directamente al productor; el broker desacopla ambos.')">A) El consumidor llama directamente al productor.</button>
+        <button class="option-btn" onclick="answer(this,'q2','correct','Correcto. El productor publica un evento en el bus; los consumidores suscritos reaccionan sin acoplamiento directo.')">B) El productor publica un evento; el bus lo distribuye a los consumidores suscritos.</button>
+        <button class="option-btn" onclick="answer(this,'q2','incorrect','EDA no requiere espera síncrona; su ventaja es el procesamiento asíncrono y desacoplado.')">C) Los componentes se llaman síncronamente en un pipeline de eventos.</button>
+        <button class="option-btn" onclick="answer(this,'q2','incorrect','Un repositorio central compartido es el patrón Repositorio, no EDA.')">D) Todos los componentes leen de un repositorio central compartido.</button>
+      </div>
+      <div class="feedback-box" id="fb-q2"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q2')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q3">
+      <p class="question-text"><strong>3.</strong> El patrón GoF <em>Singleton</em> pertenece a la categoría:</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q3','correct','Correcto. Singleton es un patrón Creacional que garantiza una única instancia de una clase y provee un punto de acceso global.')">A) Creacional</button>
+        <button class="option-btn" onclick="answer(this,'q3','incorrect','Los patrones Estructurales (Adapter, Bridge, Composite, Decorator, Facade, Flyweight, Proxy) definen cómo componer clases y objetos.')">B) Estructural</button>
+        <button class="option-btn" onclick="answer(this,'q3','incorrect','Los patrones de Comportamiento (Observer, Strategy, Command, etc.) definen cómo interactúan los objetos y distribuyen responsabilidades.')">C) Comportamiento</button>
+        <button class="option-btn" onclick="answer(this,'q3','incorrect','No existe categoría Distribución en el catálogo GoF original.')">D) Distribución</button>
+      </div>
+      <div class="feedback-box" id="fb-q3"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q3')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q4">
+      <p class="question-text"><strong>4.</strong> Un sistema de notificaciones donde múltiples módulos (email, SMS, push) deben enterarse automáticamente cuando cambia el estado de un pedido. ¿Qué patrón GoF aplica mejor?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q4','incorrect','Strategy define una familia de algoritmos intercambiables; no maneja la notificación automática a múltiples receptores.')">A) Strategy</button>
+        <button class="option-btn" onclick="answer(this,'q4','incorrect','Command encapsula solicitudes como objetos; útil para deshacer operaciones, no para notificación uno-a-muchos.')">B) Command</button>
+        <button class="option-btn" onclick="answer(this,'q4','correct','Correcto. Observer (publicar-suscribir) define dependencia uno-a-muchos: cuando el sujeto cambia, todos los observadores son notificados automáticamente.')">C) Observer</button>
+        <button class="option-btn" onclick="answer(this,'q4','incorrect','Mediator centraliza comunicación entre objetos, pero el acoplamiento va hacia el mediador, no al sujeto observado.')">D) Mediator</button>
+      </div>
+      <div class="feedback-box" id="fb-q4"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q4')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q5">
+      <p class="question-text"><strong>5.</strong> ¿Qué diferencia fundamental existe entre <em>escalabilidad vertical</em> y <em>escalabilidad horizontal</em>?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q5','incorrect','Es al revés: la vertical agrega recursos al mismo servidor; la horizontal agrega más servidores.')">A) Vertical agrega más servidores; horizontal agrega más recursos al mismo servidor.</button>
+        <button class="option-btn" onclick="answer(this,'q5','correct','Correcto. Escalabilidad vertical (scale up): más CPU/RAM al mismo servidor. Horizontal (scale out): más nodos/servidores en clúster.')">B) Vertical agrega recursos al mismo servidor (CPU/RAM); horizontal agrega más nodos al clúster.</button>
+        <button class="option-btn" onclick="answer(this,'q5','incorrect','La escalabilidad vertical tiene límites físicos del hardware; la horizontal no tiene esa restricción directa.')">C) Ambas agregan nodos, pero vertical lo hace en la misma red y horizontal en redes distintas.</button>
+        <button class="option-btn" onclick="answer(this,'q5','incorrect','La escalabilidad horizontal está diseñada precisamente para alta disponibilidad y tolerancia a fallos.')">D) Solo la vertical soporta alta disponibilidad; la horizontal es para rendimiento puro.</button>
+      </div>
+      <div class="feedback-box" id="fb-q5"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q5')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q6">
+      <p class="question-text"><strong>6.</strong> El patrón <em>Facade</em> (Fachada) se clasifica como estructural. ¿Cuál es su propósito principal?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q6','incorrect','Eso describe el patrón Proxy, que controla el acceso a un objeto mediante un intermediario.')">A) Controlar el acceso a un objeto mediante un intermediario.</button>
+        <button class="option-btn" onclick="answer(this,'q6','incorrect','Eso describe el patrón Adapter, que convierte una interfaz incompatible en otra esperada por el cliente.')">B) Adaptar la interfaz de una clase a otra interfaz esperada por el cliente.</button>
+        <button class="option-btn" onclick="answer(this,'q6','correct','Correcto. Facade proporciona una interfaz simplificada y unificada a un conjunto de interfaces complejas de un subsistema.')">C) Proporcionar una interfaz simplificada a un conjunto de interfaces de un subsistema complejo.</button>
+        <button class="option-btn" onclick="answer(this,'q6','incorrect','Eso describe el patrón Decorator, que añade responsabilidades a un objeto de forma dinámica.')">D) Agregar responsabilidades adicionales a un objeto de forma dinámica.</button>
+      </div>
+      <div class="feedback-box" id="fb-q6"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q6')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q7">
+      <p class="question-text"><strong>7.</strong> En el patrón <em>Factory Method</em>, ¿quién decide qué clase concreta se instancia?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q7','incorrect','El cliente usa el creador pero no decide directamente qué clase concreta se fabrica; esa decisión se delega al método de fábrica.')">A) El cliente que llama al factory.</button>
+        <button class="option-btn" onclick="answer(this,'q7','correct','Correcto. Las subclases del Creador sobrescriben el Factory Method para decidir qué clase Product concreta se instancia.')">B) Las subclases del Creador, al sobrescribir el Factory Method.</button>
+        <button class="option-btn" onclick="answer(this,'q7','incorrect','Un Singleton no es responsable de crear instancias de otros tipos; su rol es garantizar una única instancia de sí mismo.')">C) El Singleton que centraliza la creación.</button>
+        <button class="option-btn" onclick="answer(this,'q7','incorrect','El Builder construye objetos complejos paso a paso; no es parte del patrón Factory Method.')">D) El Builder que ensambla los componentes.</button>
+      </div>
+      <div class="feedback-box" id="fb-q7"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q7')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q8">
+      <p class="question-text"><strong>8.</strong> ¿Cuántos patrones GoF existen en total y cómo se distribuyen por categoría?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q8','incorrect','La distribución correcta es 5 creacionales, 7 estructurales y 11 de comportamiento.')">A) 23 patrones: 7 creacionales, 7 estructurales, 9 de comportamiento.</button>
+        <button class="option-btn" onclick="answer(this,'q8','correct','Correcto. El catálogo GoF original contiene 23 patrones: 5 creacionales, 7 estructurales y 11 de comportamiento.')">B) 23 patrones: 5 creacionales, 7 estructurales, 11 de comportamiento.</button>
+        <button class="option-btn" onclick="answer(this,'q8','incorrect','Son 23, no 24, y la distribución es 5-7-11.')">C) 24 patrones: 6 creacionales, 8 estructurales, 10 de comportamiento.</button>
+        <button class="option-btn" onclick="answer(this,'q8','incorrect','Son 23 y la distribución real es 5-7-11, no 3-6-9.')">D) 18 patrones: 3 creacionales, 6 estructurales, 9 de comportamiento.</button>
+      </div>
+      <div class="feedback-box" id="fb-q8"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q8')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q9">
+      <p class="question-text"><strong>9.</strong> ¿Cuál patrón GoF de comportamiento permite recorrer elementos de una colección sin exponer su representación interna?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q9','incorrect','Composite permite tratar objetos individuales y compuestos uniformemente, pero no gestiona el recorrido de colecciones.')">A) Composite</button>
+        <button class="option-btn" onclick="answer(this,'q9','incorrect','Memento captura y restaura el estado interno de un objeto; no gestiona el recorrido de colecciones.')">B) Memento</button>
+        <button class="option-btn" onclick="answer(this,'q9','correct','Correcto. Iterator provee un mecanismo para acceder secuencialmente a los elementos de una colección sin conocer su estructura interna.')">C) Iterator</button>
+        <button class="option-btn" onclick="answer(this,'q9','incorrect','Visitor permite añadir operaciones sobre elementos sin modificar sus clases; no es el patrón de recorrido.')">D) Visitor</button>
+      </div>
+      <div class="feedback-box" id="fb-q9"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q9')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q10">
+      <p class="question-text"><strong>10.</strong> La arquitectura orientada a servicios (SOA) se diferencia de los microservicios principalmente en que:</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q10','incorrect','Los microservicios tienen BD por servicio; SOA tiende a compartir bases de datos entre servicios.')">A) Los microservicios comparten una BD central; SOA tiene BD por servicio.</button>
+        <button class="option-btn" onclick="answer(this,'q10','incorrect','SOA típicamente usa ESB (Enterprise Service Bus) como intermediario central.')">B) SOA no usa ningún intermediario; los microservicios usan un bus de mensajes.</button>
+        <button class="option-btn" onclick="answer(this,'q10','correct','Correcto. SOA usa servicios de granularidad mayor integrados por un ESB empresarial; los microservicios son pequeños, autónomos y se comunican por APIs ligeras (REST/gRPC).')">C) SOA usa servicios más grandes integrados por un ESB; los microservicios son más pequeños y autónomos con APIs ligeras.</button>
+        <button class="option-btn" onclick="answer(this,'q10','incorrect','Los microservicios promueven equipos políglotas; pueden usar distintos lenguajes por servicio.')">D) Los microservicios requieren un único lenguaje de programación; SOA permite múltiples lenguajes.</button>
+      </div>
+      <div class="feedback-box" id="fb-q10"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q10')">Reintentar</button>
+    </div>
+
+  </section>
+
+  <div class="page-nav">
+    <a href="../../areas/diseno/index.html" class="btn btn-secondary">← Área 2 · Diseño</a>
+    <a href="quiz-2-modulos-uml.html" class="btn btn-primary">Quiz UML →</a>
+  </div>
+
+</div>
+
+<script src="../../js/quiz.js"></script>
+</body>
+</html>

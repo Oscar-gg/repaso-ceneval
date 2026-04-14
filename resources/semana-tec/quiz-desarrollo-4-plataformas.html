@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz — Plataformas de Desarrollo (Semana Tec)</title>
+  <link rel="stylesheet" href="../../css/styles.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a class="nav-brand" href="../../index.html">EGEL Plus ISOFT</a>
+    <button class="hamburger" onclick="toggleMenu()" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-links" id="navLinks">
+      <a href="../../index.html">Inicio</a>
+      <a href="../../areas/desarrollo/index.html">Desarrollo</a>
+      <a href="quiz-desarrollo-1-lenguajes.html">Quiz Lenguajes</a>
+      <a href="quiz-desarrollo-2-paradigmas.html">Quiz Paradigmas</a>
+      <a href="quiz-desarrollo-3-entornos.html">Quiz Entornos</a>
+    </div>
+  </div>
+</nav>
+
+<div class="hero" style="background:linear-gradient(135deg,#7b1a1a 0%,#c0392b 100%);">
+  <nav class="breadcrumb">
+    <a href="../../index.html">Inicio</a> ›
+    <a href="../../areas/desarrollo/index.html">Área 3 · Desarrollo</a> ›
+    <span>Quiz Plataformas de Desarrollo</span>
+  </nav>
+  <h1>Quiz · Plataformas de Desarrollo</h1>
+  <p>Definición · Tipos · Componentes · Nube</p>
+  <div class="badge-row">
+    <span class="badge">10 preguntas</span>
+    <span class="badge">Semana Tec — Presentación 3.4</span>
+  </div>
+</div>
+
+<div class="container">
+
+  <section id="practica">
+    <h2>Práctica <span id="quiz-score"></span></h2>
+
+    <div class="quiz-card" id="q1">
+      <p class="question-text"><strong>1.</strong> Una <em>plataforma de desarrollo de software</em> se define como:</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q1','incorrect','Un lenguaje de programacion es una convencion para expresar algoritmos; una plataforma es el entorno comun sobre el que esos programas se implementan y ejecutan.')">A) Un lenguaje de programacion con sus librerias estandar</button>
+        <button class="option-btn" onclick="answer(this,'q1','incorrect','Un IDE integra herramientas de desarrollo; una plataforma es el entorno de ejecucion subyacente sobre el que se despliegan las aplicaciones.')">B) Un entorno de desarrollo integrado con depurador y compilador</button>
+        <button class="option-btn" onclick="answer(this,'q1','correct','Correcto. Una plataforma es un entorno comun de software sobre el cual se implementan aplicaciones; provee servicios, APIs y abstracciones que los desarrolladores usan sin reimplementar.')">C) Un entorno comun de software sobre el cual se implementan aplicaciones</button>
+        <button class="option-btn" onclick="answer(this,'q1','incorrect','Un sistema de control de versiones administra el historial del codigo; no es el concepto de plataforma de desarrollo.')">D) Un sistema de control de versiones para gestionar el codigo fuente</button>
+      </div>
+      <div class="feedback-box" id="fb-q1"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q1')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q2">
+      <p class="question-text"><strong>2.</strong> Windows, Linux, iOS y Solaris son ejemplos de plataforma entendida como:</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q2','incorrect','Son sistemas operativos, no lenguajes de programacion. Los lenguajes se ejecutan sobre estas plataformas.')">A) Lenguajes de programacion de alto nivel</button>
+        <button class="option-btn" onclick="answer(this,'q2','correct','Correcto. Cuando se habla de plataforma como sistema operativo, se refiere al entorno de hardware y software subyacente que gestiona los recursos y sobre el que corren las aplicaciones.')">B) Sistemas operativos que forman la base de la plataforma</button>
+        <button class="option-btn" onclick="answer(this,'q2','incorrect','Son sistemas operativos de proposito general, no IDEs especializados para el desarrollo.')">C) Entornos de desarrollo integrado (IDEs)</button>
+        <button class="option-btn" onclick="answer(this,'q2','incorrect','Son sistemas operativos, no frameworks de aplicacion como Spring o Django.')">D) Frameworks de aplicacion web</button>
+      </div>
+      <div class="feedback-box" id="fb-q2"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q2')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q3">
+      <p class="question-text"><strong>3.</strong> Java JDK, .NET, Adobe Air y Android son ejemplos de plataforma entendida como:</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q3','incorrect','Son entornos de ejecucion y kits de desarrollo, no sistemas operativos como Windows o Linux.')">A) Sistemas operativos de escritorio y movil</button>
+        <button class="option-btn" onclick="answer(this,'q3','incorrect','Son plataformas que incluyen lenguajes, pero el concepto que mejor los describe es el de entorno de ejecucion con APIs, no lenguaje de programacion en si.')">B) Lenguajes de programacion orientados a objetos</button>
+        <button class="option-btn" onclick="answer(this,'q3','correct','Correcto. Java JDK, .NET, Adobe Air y Android son plataformas entendidas como entornos de ejecucion y APIs: proveen un runtime, bibliotecas estandar y herramientas para desarrollar aplicaciones independientemente del sistema operativo subyacente.')">C) Entornos de ejecucion y conjuntos de APIs para desarrollar aplicaciones</button>
+        <button class="option-btn" onclick="answer(this,'q3','incorrect','Son entornos de ejecucion robustos, no simples bibliotecas de funciones que se importan a un proyecto.')">D) Bibliotecas de funciones matematicas y estadisticas</button>
+      </div>
+      <div class="feedback-box" id="fb-q3"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q3')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q4">
+      <p class="question-text"><strong>4.</strong> AWS, Microsoft Azure y Heroku son ejemplos de plataforma entendida como:</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q4','incorrect','Son plataformas en la nube, no sistemas operativos de escritorio ni moviles.')">A) Sistemas operativos para dispositivos moviles</button>
+        <button class="option-btn" onclick="answer(this,'q4','incorrect','Son plataformas que ofrecen servicios en la nube, incluyendo capacidades de bases de datos, pero no son exclusivamente gestores de bases de datos.')">B) Gestores de bases de datos relacionales</button>
+        <button class="option-btn" onclick="answer(this,'q4','correct','Correcto. AWS, Azure y Heroku son plataformas en la nube (cloud platforms) que proveen infraestructura, servicios y herramientas para desplegar, escalar y gestionar aplicaciones sin administrar servidores fisicos.')">C) Plataformas en la nube para desplegar y escalar aplicaciones</button>
+        <button class="option-btn" onclick="answer(this,'q4','incorrect','Son plataformas de servicios en la nube, no IDEs; aunque integran herramientas de desarrollo, su funcion principal es la infraestructura y los servicios gestionados.')">D) IDEs basados en navegador para escribir codigo</button>
+      </div>
+      <div class="feedback-box" id="fb-q4"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q4')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q5">
+      <p class="question-text"><strong>5.</strong> ¿Cuántos componentes tiene una plataforma de desarrollo según la presentación, y cómo se llaman?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q5','incorrect','Dos componentes es una lista incompleta; la presentacion define tres modulos bien diferenciados en una plataforma.')">A) Dos: modulo de desarrollo y modulo de produccion</button>
+        <button class="option-btn" onclick="answer(this,'q5','correct','Correcto. Una plataforma se compone de tres modulos: captura/comunicacion (recoleccion de datos), almacenamiento/procesamiento (gestion y analisis) y presentacion/control (dashboards y actuadores).')">B) Tres: captura/comunicacion, almacenamiento/procesamiento y presentacion/control</button>
+        <button class="option-btn" onclick="answer(this,'q5','incorrect','Cuatro componentes es una lista excesiva; la presentacion agrupa las funciones en exactamente tres modulos principales.')">C) Cuatro: sensores, red, servidor y cliente</button>
+        <button class="option-btn" onclick="answer(this,'q5','incorrect','Cinco componentes es demasiado granular; la presentacion define tres modulos que agrupan esas funciones.')">D) Cinco: entrada, procesamiento, almacenamiento, salida y retroalimentacion</button>
+      </div>
+      <div class="feedback-box" id="fb-q5"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q5')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q6">
+      <p class="question-text"><strong>6.</strong> El módulo de <em>captura y comunicación</em> de una plataforma es responsable de:</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q6','incorrect','Presentar resultados en dashboards y reportes es la funcion del modulo de presentacion/control, no de captura/comunicacion.')">A) Presentar resultados en dashboards y reportes para el usuario final</button>
+        <button class="option-btn" onclick="answer(this,'q6','incorrect','Almacenar y analizar grandes volumenes de datos es la funcion del modulo de almacenamiento/procesamiento.')">B) Almacenar y analizar grandes volumenes de datos historicos</button>
+        <button class="option-btn" onclick="answer(this,'q6','correct','Correcto. El modulo de captura y comunicacion recolecta datos del entorno (mediante sensores, APIs u otros mecanismos) y los transmite hacia los otros componentes de la plataforma.')">C) Recolectar datos del entorno y transmitirlos al resto de la plataforma</button>
+        <button class="option-btn" onclick="answer(this,'q6','incorrect','Gestionar usuarios y permisos es una funcion de seguridad transversal, no especifica del modulo de captura/comunicacion.')">D) Gestionar usuarios, roles y permisos de acceso</button>
+      </div>
+      <div class="feedback-box" id="fb-q6"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q6')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q7">
+      <p class="question-text"><strong>7.</strong> El módulo de <em>presentación y control</em> de una plataforma incluye típicamente:</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q7','incorrect','Los protocolos de red y sensores son parte del modulo de captura/comunicacion, no del de presentacion/control.')">A) Protocolos de red y sensores de captura de datos</button>
+        <button class="option-btn" onclick="answer(this,'q7','incorrect','Las bases de datos y los motores de procesamiento pertenecen al modulo de almacenamiento/procesamiento.')">B) Bases de datos relacionales y motores de procesamiento en tiempo real</button>
+        <button class="option-btn" onclick="answer(this,'q7','correct','Correcto. El modulo de presentacion/control incluye dashboards para visualizar el estado del sistema, reportes, alertas y actuadores o controles que permiten al usuario interactuar y tomar decisiones basadas en la informacion procesada.')">C) Dashboards, reportes, alertas y actuadores para que el usuario interactue con el sistema</button>
+        <button class="option-btn" onclick="answer(this,'q7','incorrect','El control de versiones y el pipeline CI/CD son herramientas del entorno de desarrollo, no parte del modulo de presentacion/control de una plataforma.')">D) Control de versiones y pipelines de integracion continua</button>
+      </div>
+      <div class="feedback-box" id="fb-q7"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q7')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q8">
+      <p class="question-text"><strong>8.</strong> La relación entre una plataforma y un sistema operativo es que:</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q8','incorrect','El sistema operativo no reemplaza a la plataforma; ambos pueden coexistir, con la plataforma sobre el sistema operativo.')">A) El sistema operativo reemplaza a la plataforma en entornos de produccion</button>
+        <button class="option-btn" onclick="answer(this,'q8','incorrect','Son conceptos distintos aunque relacionados; no son sinonimos intercambiables en todos los contextos.')">B) Son sinonimos: plataforma y sistema operativo significan lo mismo</button>
+        <button class="option-btn" onclick="answer(this,'q8','correct','Correcto. Una plataforma puede ser un sistema operativo (Windows, Linux), pero tambien puede ser una capa por encima del sistema operativo (Java JDK sobre Windows o Linux, .NET sobre Windows). El sistema operativo es el caso mas basico de plataforma.')">C) El sistema operativo es un tipo de plataforma; tambien pueden existir plataformas sobre el sistema operativo</button>
+        <button class="option-btn" onclick="answer(this,'q8','incorrect','Las plataformas de nube como AWS si interactuan con sistemas operativos, aunque abstraen gran parte de esa gestion al desarrollador.')">D) Las plataformas en la nube no interactuan con ningun sistema operativo</button>
+      </div>
+      <div class="feedback-box" id="fb-q8"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q8')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q9">
+      <p class="question-text"><strong>9.</strong> Un desarrollador elige una plataforma en la nube para su aplicación en lugar de configurar servidores físicos. La principal ventaja de la plataforma en este contexto es:</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q9','incorrect','Las plataformas en la nube generalmente tienen costos variables y potencialmente mas altos a largo plazo que servidores propios; el costo fijo bajo no es su principal ventaja.')">A) El costo fijo es siempre menor que el de servidores fisicos propios</button>
+        <button class="option-btn" onclick="answer(this,'q9','incorrect','El lenguaje de programacion no esta determinado por la plataforma en la nube; AWS, Azure y Heroku soportan multiples lenguajes.')">B) El lenguaje de programacion queda determinado automaticamente por la plataforma</button>
+        <button class="option-btn" onclick="answer(this,'q9','correct','Correcto. La plataforma en la nube provee un entorno comun de servicios gestionados (computo, almacenamiento, red, seguridad) que el desarrollador puede usar sin administrar infraestructura fisica, permitiendo enfocarse en el codigo de la aplicacion.')">C) Provee servicios gestionados de infraestructura que el desarrollador usa sin administrar hardware</button>
+        <button class="option-btn" onclick="answer(this,'q9','incorrect','Las plataformas en la nube no eliminan la necesidad de paradigmas de programacion; el paradigma lo elige el desarrollador independientemente de la plataforma.')">D) Elimina la necesidad de elegir un paradigma de programacion</button>
+      </div>
+      <div class="feedback-box" id="fb-q9"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q9')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q10">
+      <p class="question-text"><strong>10.</strong> ¿Cuál de los siguientes escenarios describe correctamente el uso del módulo de <em>almacenamiento y procesamiento</em> de una plataforma?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q10','incorrect','Mostrar una grafica al usuario final es la funcion del modulo de presentacion/control, no de almacenamiento/procesamiento.')">A) Mostrar una grafica interactiva al usuario en el dashboard de la aplicacion</button>
+        <button class="option-btn" onclick="answer(this,'q10','incorrect','Leer datos de sensores ambientales es la funcion del modulo de captura/comunicacion, no de almacenamiento/procesamiento.')">B) Leer datos de temperatura de sensores ambientales y enviarlos a la nube</button>
+        <button class="option-btn" onclick="answer(this,'q10','correct','Correcto. El modulo de almacenamiento y procesamiento se encarga de guardar los datos recibidos del modulo de captura y de aplicar transformaciones, calculos o analisis sobre ellos para generar informacion util.')">C) Guardar los datos de sensores en una base de datos y calcular promedios diarios</button>
+        <button class="option-btn" onclick="answer(this,'q10','incorrect','Enviar una notificacion push al telefono del usuario es una funcion de presentacion/control o de un servicio de mensajeria, no del modulo de almacenamiento/procesamiento en si.')">D) Enviar una notificacion push al telefono del usuario cuando hay una alerta</button>
+      </div>
+      <div class="feedback-box" id="fb-q10"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q10')">Reintentar</button>
+    </div>
+
+  </section>
+
+  <div class="page-nav">
+    <a class="btn btn-secondary" href="quiz-desarrollo-3-entornos.html">← Anterior: Entornos</a>
+    <span></span>
+  </div>
+
+</div>
+
+<script src="../../js/quiz.js"></script>
+</body>
+</html>

@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz — Paradigmas de Programación (Semana Tec)</title>
+  <link rel="stylesheet" href="../../css/styles.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a class="nav-brand" href="../../index.html">EGEL Plus ISOFT</a>
+    <button class="hamburger" onclick="toggleMenu()" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-links" id="navLinks">
+      <a href="../../index.html">Inicio</a>
+      <a href="../../areas/desarrollo/index.html">Desarrollo</a>
+      <a href="quiz-desarrollo-1-lenguajes.html">Quiz Lenguajes</a>
+      <a href="quiz-desarrollo-3-entornos.html">Quiz Entornos</a>
+      <a href="quiz-desarrollo-4-plataformas.html">Quiz Plataformas</a>
+    </div>
+  </div>
+</nav>
+
+<div class="hero" style="background:linear-gradient(135deg,#7b1a1a 0%,#c0392b 100%);">
+  <nav class="breadcrumb">
+    <a href="../../index.html">Inicio</a> ›
+    <a href="../../areas/desarrollo/index.html">Área 3 · Desarrollo</a> ›
+    <span>Quiz Paradigmas de Programación</span>
+  </nav>
+  <h1>Quiz · Paradigmas de Programación</h1>
+  <p>Imperativo · Funcional · Lógico · Equivalencia de Turing</p>
+  <div class="badge-row">
+    <span class="badge">10 preguntas</span>
+    <span class="badge">Semana Tec — Presentación 3.2</span>
+  </div>
+</div>
+
+<div class="container">
+
+  <section id="practica">
+    <h2>Práctica <span id="quiz-score"></span></h2>
+
+    <div class="quiz-card" id="q1">
+      <p class="question-text"><strong>1.</strong> ¿Cuántos paradigmas principales de programación existen según la clasificación de la presentación, y cuáles son?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q1','incorrect','Orientado a objetos es una subclasificacion dentro del paradigma imperativo, no un paradigma separado en esta clasificacion.')">A) Cuatro: imperativo, orientado a objetos, funcional y logico</button>
+        <button class="option-btn" onclick="answer(this,'q1','correct','Correcto. La clasificacion presenta tres paradigmas principales: imperativo (incluye OO), funcional/aplicativo y logico/declarativo.')">B) Tres: imperativo, funcional/aplicativo y logico/declarativo</button>
+        <button class="option-btn" onclick="answer(this,'q1','incorrect','Reactivo y concurrente son extensiones del paradigma imperativo, no paradigmas independientes en esta clasificacion.')">C) Cinco: imperativo, OO, funcional, logico y reactivo</button>
+        <button class="option-btn" onclick="answer(this,'q1','incorrect','Solo dos paradigmas es una simplificacion excesiva; la clasificacion distingue al menos tres categorias principales.')">D) Dos: estructurado y no estructurado</button>
+      </div>
+      <div class="feedback-box" id="fb-q1"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q1')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q2">
+      <p class="question-text"><strong>2.</strong> En el paradigma imperativo, un programa se estructura como:</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q2','incorrect','Describir relaciones logicas entre hechos y reglas es el enfoque del paradigma logico/declarativo, no del imperativo.')">A) Una serie de relaciones logicas entre hechos y reglas</button>
+        <button class="option-btn" onclick="answer(this,'q2','incorrect','Composicion de funciones sin estado mutable es la caracteristica del paradigma funcional, no del imperativo.')">B) Una composicion de funciones matematicas sin estado mutable</button>
+        <button class="option-btn" onclick="answer(this,'q2','correct','Correcto. En el paradigma imperativo el programa es una secuencia de instrucciones que modifican el estado del sistema paso a paso, indicando COMO resolver el problema.')">C) Una secuencia de instrucciones que modifican el estado del sistema</button>
+        <button class="option-btn" onclick="answer(this,'q2','incorrect','Patrones de mensajes entre objetos concurrentes describe el modelo de actores, una extension del paradigma concurrente.')">D) Un conjunto de patrones de mensajes entre objetos concurrentes</button>
+      </div>
+      <div class="feedback-box" id="fb-q2"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q2')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q3">
+      <p class="question-text"><strong>3.</strong> ¿Cuál de los siguientes conjuntos corresponde correctamente a ejemplos de lenguajes del paradigma imperativo?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q3','incorrect','Haskell y Lisp son lenguajes funcionales; Prolog es logico. Ninguno de los tres es imperativo.')">A) Haskell, Lisp y Prolog</button>
+        <button class="option-btn" onclick="answer(this,'q3','incorrect','SQL es un lenguaje declarativo, no imperativo. Haskell es funcional. Solo C es imperativo en esta lista.')">B) SQL, Haskell y C</button>
+        <button class="option-btn" onclick="answer(this,'q3','correct','Correcto. Fortran, C, Java y C# son lenguajes del paradigma imperativo; los tres primeros son clasicos estructurados y los dos ultimos incluyen orientacion a objetos.')">C) Fortran, C, Java y C#</button>
+        <button class="option-btn" onclick="answer(this,'q3','incorrect','Erlang tiene fuertes raices funcionales y usa el modelo de actores para concurrencia; no es un ejemplo tipico del paradigma imperativo.')">D) Erlang, Scala y Haskell</button>
+      </div>
+      <div class="feedback-box" id="fb-q3"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q3')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q4">
+      <p class="question-text"><strong>4.</strong> El paradigma funcional/aplicativo se basa en:</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q4','incorrect','Modificar variables globales es caracteristica del paradigma imperativo; el paradigma funcional evita el estado mutable y los efectos secundarios.')">A) Modificar variables globales para compartir estado entre funciones</button>
+        <button class="option-btn" onclick="answer(this,'q4','incorrect','Ciclos while y for son estructuras del paradigma imperativo; el paradigma funcional usa recursion en su lugar.')">B) Usar ciclos while y for para iterar sobre colecciones</button>
+        <button class="option-btn" onclick="answer(this,'q4','correct','Correcto. El paradigma funcional se basa en la aplicacion y composicion de funciones matematicas puras (sin efectos secundarios) y datos inmutables; usa recursion en lugar de ciclos.')">C) Aplicar y componer funciones matematicas puras con datos inmutables</button>
+        <button class="option-btn" onclick="answer(this,'q4','incorrect','Definir clases con atributos y metodos es la base del paradigma orientado a objetos, una variante del imperativo.')">D) Definir clases con atributos y metodos que encapsulan estado</button>
+      </div>
+      <div class="feedback-box" id="fb-q4"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q4')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q5">
+      <p class="question-text"><strong>5.</strong> Haskell es el ejemplo canónico del paradigma funcional. ¿Cuál de las siguientes afirmaciones lo describe correctamente?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q5','incorrect','Haskell no admite efectos secundarios en su nucleo puro; los maneja mediante monadas (IO monad) de forma controlada, no como parte normal del flujo.')">A) Admite efectos secundarios en cualquier parte del codigo</button>
+        <button class="option-btn" onclick="answer(this,'q5','incorrect','Haskell usa evaluacion perezosa (lazy evaluation), no ansiosa. Calcula valores solo cuando son necesarios.')">B) Usa evaluacion ansiosa que calcula todos los valores al inicio</button>
+        <button class="option-btn" onclick="answer(this,'q5','correct','Correcto. Haskell es un lenguaje funcional puro con tipado estatico fuerte, evaluacion perezosa y sin efectos secundarios en las funciones puras.')">C) Es funcionalmente puro, con tipado estatico fuerte y evaluacion perezosa</button>
+        <button class="option-btn" onclick="answer(this,'q5','incorrect','Haskell no permite modificar variables; todos los valores son inmutables por diseno del lenguaje.')">D) Permite modificar variables pero recomienda no hacerlo</button>
+      </div>
+      <div class="feedback-box" id="fb-q5"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q5')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q6">
+      <p class="question-text"><strong>6.</strong> En el paradigma lógico/declarativo, un programa se describe como:</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q6','incorrect','Una secuencia de pasos es el enfoque imperativo; el paradigma logico no especifica como resolver el problema, sino que lo declara.')">A) Una secuencia de pasos que el motor ejecuta en orden</button>
+        <button class="option-btn" onclick="answer(this,'q6','incorrect','Composicion de funciones puras es el enfoque funcional, no el logico/declarativo.')">B) Una composicion de funciones puras sin variables mutables</button>
+        <button class="option-btn" onclick="answer(this,'q6','correct','Correcto. En el paradigma logico el programador declara hechos y reglas que describen el problema; el motor de inferencia se encarga de encontrar la solucion mediante backtracking.')">C) Un conjunto de hechos y reglas; el motor de inferencia encuentra la solucion</button>
+        <button class="option-btn" onclick="answer(this,'q6','incorrect','Objetos con mensajes es la base del paradigma orientado a objetos, no del logico/declarativo.')">D) Un conjunto de objetos que se comunican mediante mensajes</button>
+      </div>
+      <div class="feedback-box" id="fb-q6"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q6')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q7">
+      <p class="question-text"><strong>7.</strong> Prolog es el lenguaje representativo del paradigma lógico. ¿Para cuál de las siguientes aplicaciones es especialmente adecuado?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q7','incorrect','Desarrollo de videojuegos de alto rendimiento requiere control preciso sobre el estado y la memoria, lo cual es mas adecuado con lenguajes imperativos como C++.')">A) Desarrollo de videojuegos de alto rendimiento</button>
+        <button class="option-btn" onclick="answer(this,'q7','incorrect','Aplicaciones moviles Android se desarrollan tipicamente con Kotlin o Java, lenguajes del paradigma imperativo orientado a objetos.')">B) Aplicaciones moviles en Android</button>
+        <button class="option-btn" onclick="answer(this,'q7','correct','Correcto. Prolog es excelente para sistemas expertos, demostracion automatica de teoremas, consultas a bases de datos relacionales y procesamiento de lenguaje natural, donde el razonamiento logico es clave.')">C) Sistemas expertos, demostracion de teoremas y procesamiento de lenguaje natural</button>
+        <button class="option-btn" onclick="answer(this,'q7','incorrect','Analisis numerico y simulaciones fisicas requieren aritmetica de punto flotante eficiente, mas adecuada con Fortran, C++ o Python con NumPy.')">D) Analisis numerico y simulaciones fisicas</button>
+      </div>
+      <div class="feedback-box" id="fb-q7"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q7')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q8">
+      <p class="question-text"><strong>8.</strong> La equivalencia de Turing entre los paradigmas de programación implica que:</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q8','incorrect','Tener la misma sintaxis no es lo que establece la equivalencia de Turing; los paradigmas tienen sintaxis muy distintas.')">A) Todos los paradigmas comparten la misma sintaxis basica</button>
+        <button class="option-btn" onclick="answer(this,'q8','incorrect','Los paradigmas funcional y logico no son mas rapidos por definicion; el desempeno depende de la implementacion y el problema.')">B) Los paradigmas funcional y logico ejecutan programas mas rapidamente</button>
+        <button class="option-btn" onclick="answer(this,'q8','correct','Correcto. La equivalencia de Turing establece que cualquier problema computable puede resolverse en cualquiera de los tres paradigmas; ninguno es fundamentalmente mas poderoso que los otros.')">C) Cualquier problema computable puede resolverse en cualquier paradigma; ninguno es mas poderoso</button>
+        <button class="option-btn" onclick="answer(this,'q8','incorrect','La equivalencia de Turing no significa que un programa en un paradigma siempre sea equivalente en tamano o legibilidad a uno en otro paradigma.')">D) Un programa escrito en un paradigma siempre tiene el mismo tamano en otro paradigma</button>
+      </div>
+      <div class="feedback-box" id="fb-q8"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q8')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q9">
+      <p class="question-text"><strong>9.</strong> ¿Cuál paradigma describe el QUÉ se desea obtener en lugar del CÓMO calcularlo?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q9','incorrect','El paradigma imperativo describe explicitamente COMO resolver el problema paso a paso, modificando el estado.')">A) Imperativo</button>
+        <button class="option-btn" onclick="answer(this,'q9','incorrect','El paradigma orientado a objetos (variante del imperativo) organiza el HOW en clases y metodos, no es declarativo en esencia.')">B) Orientado a objetos</button>
+        <button class="option-btn" onclick="answer(this,'q9','incorrect','El paradigma funcional describe el QUE en terminos de funciones matematicas, pero es el logico el que mas plenamente separa la declaracion del problema de su resolucion.')">C) Funcional</button>
+        <button class="option-btn" onclick="answer(this,'q9','correct','Correcto. El paradigma logico/declarativo permite al programador describir QUE es verdadero (hechos y reglas) y delegar al motor de inferencia el COMO encontrar la solucion.')">D) Logico/Declarativo</button>
+      </div>
+      <div class="feedback-box" id="fb-q9"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q9')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q10">
+      <p class="question-text"><strong>10.</strong> Un programador escribe código sin efectos secundarios, usa recursión en lugar de bucles y trata los valores como inmutables. ¿En qué paradigma está trabajando?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q10','incorrect','El paradigma imperativo usa asignacion de variables, bucles y efectos secundarios; es lo contrario a lo descrito.')">A) Imperativo</button>
+        <button class="option-btn" onclick="answer(this,'q10','correct','Correcto. Sin efectos secundarios, inmutabilidad y recursion en lugar de bucles son las caracteristicas definitorias del paradigma funcional.')">B) Funcional</button>
+        <button class="option-btn" onclick="answer(this,'q10','incorrect','El paradigma logico usa hechos, reglas y backtracking; no se describe tipicamente por inmutabilidad y recursion explicita.')">C) Logico</button>
+        <button class="option-btn" onclick="answer(this,'q10','incorrect','El paradigma orientado a objetos tipicamente usa estado mutable encapsulado en objetos y metodos, no es lo descrito.')">D) Orientado a objetos</button>
+      </div>
+      <div class="feedback-box" id="fb-q10"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q10')">Reintentar</button>
+    </div>
+
+  </section>
+
+  <div class="page-nav">
+    <a class="btn btn-secondary" href="quiz-desarrollo-1-lenguajes.html">← Anterior: Lenguajes</a>
+    <a class="btn btn-primary" href="quiz-desarrollo-3-entornos.html">Siguiente: Entornos →</a>
+  </div>
+
+</div>
+
+<script src="../../js/quiz.js"></script>
+</body>
+</html>

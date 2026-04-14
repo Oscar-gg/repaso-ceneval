@@ -91,8 +91,25 @@ function toggleMenu() {
   if (menu) menu.classList.toggle('open');
 }
 
+// ── Shuffle answer options on each quiz card ──
+function shuffleOptions() {
+  const labels = ['A', 'B', 'C', 'D'];
+  document.querySelectorAll('.quiz-card .options').forEach(function(optionsDiv) {
+    const btns = Array.from(optionsDiv.querySelectorAll('.option-btn'));
+    for (let i = btns.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      const tmp = btns[i]; btns[i] = btns[j]; btns[j] = tmp;
+    }
+    btns.forEach(function(b, i) {
+      optionsDiv.appendChild(b);
+      b.textContent = b.textContent.replace(/^[A-D]\)\s*/, labels[i] + ') ');
+    });
+  });
+}
+
 // ── Init on load ──
 document.addEventListener('DOMContentLoaded', function() {
   initNavScroll();
+  shuffleOptions();
   initScoreTracker();
 });

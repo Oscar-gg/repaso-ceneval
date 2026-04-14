@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz — Tiempos, Costos y Riesgo (Semana Tec)</title>
+  <link rel="stylesheet" href="../../css/styles.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a class="nav-brand" href="../../index.html">EGEL Plus ISOFT</a>
+    <button class="hamburger" onclick="toggleMenu()" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-links" id="navLinks">
+      <a href="../../index.html">Inicio</a>
+      <a href="../../areas/gestion/index.html">Gestión</a>
+      <a href="quiz-gestion-2-calidad.html">Quiz Calidad</a>
+      <a href="quiz-gestion-3-metodologias.html">Quiz Metodologías</a>
+    </div>
+  </div>
+</nav>
+
+<div class="hero" style="background:linear-gradient(135deg,#2c1a5c 0%,#6a2fa0 100%);">
+  <nav class="breadcrumb">
+    <a href="../../index.html">Inicio</a> ›
+    <a href="../../areas/gestion/index.html">Área 4 · Gestión</a> ›
+    <span>Quiz Tiempos, Costos y Riesgo</span>
+  </nav>
+  <h1>Quiz · Gestión de Tiempos, Costos y Riesgo</h1>
+  <p>Administración · Procesos · COCOMO · Análisis de Riesgo</p>
+  <div class="badge-row">
+    <span class="badge">10 preguntas</span>
+    <span class="badge">Semana Tec — Presentación 4.1</span>
+  </div>
+</div>
+
+<div class="container">
+
+  <section id="practica">
+    <h2>Práctica <span id="quiz-score"></span></h2>
+
+    <div class="quiz-card" id="q1">
+      <p class="question-text"><strong>1.</strong> La administración de proyectos de software se define como el proceso de lograr que las cosas se realicen por medio de:</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q1','incorrect','El diseño y la codificacion son actividades tecnicas del desarrollo, no los elementos que definen la administracion de proyectos.')">A) Diseño, codificacion y pruebas del sistema</button>
+        <button class="option-btn" onclick="answer(this,'q1','correct','Correcto. La administracion se define como el proceso de lograr que las cosas se realicen mediante planeacion, organizacion, delegacion de funciones, integracion de personal, direccion y control.')">B) Planeacion, organizacion, delegacion, integracion de personal, direccion y control</button>
+        <button class="option-btn" onclick="answer(this,'q1','incorrect','Los cronogramas y presupuestos son herramientas de planeacion, pero no la definicion completa de la administracion.')">C) Elaboracion de cronogramas y presupuestos detallados</button>
+        <button class="option-btn" onclick="answer(this,'q1','incorrect','La supervision de equipos es solo una parte de la administracion; la definicion es mas amplia e incluye planeacion, organizacion, delegacion, entre otros.')">D) Supervision directa de equipos de desarrollo</button>
+      </div>
+      <div class="feedback-box" id="fb-q1"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q1')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q2">
+      <p class="question-text"><strong>2.</strong> El triángulo de restricciones de todo proyecto de software establece que Costo, Calidad y Tiempo son interdependientes. ¿Qué implica esta relación?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q2','incorrect','Maximizar las tres variables simultaneamente es imposible; precisamente el triangulo ilustra el conflicto entre ellas.')">A) Los tres factores pueden maximizarse al mismo tiempo con buena planeacion</button>
+        <button class="option-btn" onclick="answer(this,'q2','incorrect','Solo el costo es la variable controlable, ya que el tiempo y la calidad los impone el cliente. Esto no es correcto; las tres variables son controlables pero interdependientes.')">B) Solo el costo es la variable que el equipo puede controlar</button>
+        <button class="option-btn" onclick="answer(this,'q2','correct','Correcto. Modificar cualquiera de las tres variables (costo, calidad o tiempo) afecta necesariamente a las otras dos; por eso el gestor debe negociar compromisos entre ellas.')">C) Modificar una variable afecta inevitablemente a las otras dos</button>
+        <button class="option-btn" onclick="answer(this,'q2','incorrect','La calidad es independiente del tiempo y el costo. Esto contradice el modelo del triangulo, donde las tres variables se afectan mutuamente.')">D) La calidad es independiente del costo y el tiempo del proyecto</button>
+      </div>
+      <div class="feedback-box" id="fb-q2"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q2')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q3">
+      <p class="question-text"><strong>3.</strong> ¿Cuál es el resultado principal del proceso de <em>inicio</em> en la administración de proyectos?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q3','incorrect','El plan de proyecto es el resultado del proceso de planeacion, no del inicio.')">A) Plan de proyecto detallado con cronograma y presupuesto</button>
+        <button class="option-btn" onclick="answer(this,'q3','incorrect','El informe de desempeno es un resultado del proceso de monitoreo y control, no del inicio.')">B) Informe de desempeno y reporte de avance</button>
+        <button class="option-btn" onclick="answer(this,'q3','incorrect','El cierre del contrato es el resultado del proceso de cierre, no del inicio.')">C) Cierre del contrato y entrega formal del producto</button>
+        <button class="option-btn" onclick="answer(this,'q3','correct','Correcto. El proceso de inicio produce el acta de constitucion del proyecto (Project Charter) y la identificacion formal de los interesados (stakeholders).')">D) Acta de constitucion del proyecto e identificacion de interesados</button>
+      </div>
+      <div class="feedback-box" id="fb-q3"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q3')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q4">
+      <p class="question-text"><strong>4.</strong> En la gestión de proyectos, la Estructura de Desglose del Trabajo (EDT o WBS) se utiliza principalmente para:</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q4','correct','Correcto. La WBS descompone jerarquicamente el alcance total del proyecto en componentes mas pequenos y manejables (paquetes de trabajo), facilitando la estimacion, asignacion y control.')">A) Descomponer jerarquicamente el alcance del proyecto en paquetes de trabajo manejables</button>
+        <button class="option-btn" onclick="answer(this,'q4','incorrect','Registrar el tiempo real invertido por cada desarrollador es funcion de herramientas de control de tiempo, no de la WBS.')">B) Registrar el tiempo real invertido por cada desarrollador</button>
+        <button class="option-btn" onclick="answer(this,'q4','incorrect','La WBS no tiene como proposito principal identificar riesgos; para eso se usa el registro de riesgos y otras tecnicas especificas.')">C) Identificar y priorizar los riesgos tecnicos del proyecto</button>
+        <button class="option-btn" onclick="answer(this,'q4','incorrect','La comunicacion con los interesados se gestiona mediante el plan de comunicaciones, no con la WBS.')">D) Definir el plan de comunicaciones con los interesados</button>
+      </div>
+      <div class="feedback-box" id="fb-q4"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q4')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q5">
+      <p class="question-text"><strong>5.</strong> En el análisis de riesgos, la prioridad de un riesgo se calcula como:</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q5','incorrect','Sumar probabilidad e impacto no refleja correctamente la exposicion al riesgo; la formula correcta es el producto de ambos.')">A) Probabilidad + Impacto</button>
+        <button class="option-btn" onclick="answer(this,'q5','correct','Correcto. La prioridad del riesgo se calcula multiplicando su probabilidad (valor de 0 a 1) por su impacto (valor de 1 a 10), obteniendo un valor de exposicion que permite ordenar los riesgos.')">B) Probabilidad × Impacto</button>
+        <button class="option-btn" onclick="answer(this,'q5','incorrect','Dividir el impacto entre la probabilidad no tiene sustento en los modelos estandar de gestion de riesgos.')">C) Impacto ÷ Probabilidad</button>
+        <button class="option-btn" onclick="answer(this,'q5','incorrect','Restar la probabilidad del impacto no corresponde a ningun modelo estandar de calculo de exposicion al riesgo.')">D) Impacto − Probabilidad</button>
+      </div>
+      <div class="feedback-box" id="fb-q5"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q5')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q6">
+      <p class="question-text"><strong>6.</strong> El diagrama de Gantt se utiliza en la gestión de proyectos para:</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q6','incorrect','Calcular el costo total del proyecto es funcion de herramientas de estimacion de costos como COCOMO, no del diagrama de Gantt.')">A) Calcular el costo total estimado del proyecto</button>
+        <button class="option-btn" onclick="answer(this,'q6','incorrect','Identificar riesgos corresponde al proceso de gestion de riesgos; el Gantt no esta disenado para ese fin.')">B) Identificar y clasificar los riesgos del proyecto</button>
+        <button class="option-btn" onclick="answer(this,'q6','correct','Correcto. El diagrama de Gantt representa visualmente las actividades del proyecto en un calendario, mostrando su duracion, fechas de inicio y fin, y la secuencia temporal de las tareas.')">C) Representar visualmente las actividades del proyecto en el tiempo con sus duraciones y secuencia</button>
+        <button class="option-btn" onclick="answer(this,'q6','incorrect','Modelar la arquitectura del software es tarea de diagramas UML de componentes o despliegue, no del Gantt.')">D) Modelar la arquitectura del sistema de software</button>
+      </div>
+      <div class="feedback-box" id="fb-q6"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q6')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q7">
+      <p class="question-text"><strong>7.</strong> En el método de la ruta crítica (CPM), la ruta crítica se define como:</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q7','incorrect','La secuencia de tareas con menor costo no necesariamente coincide con la ruta critica, que se define en terminos de duracion, no costo.')">A) La secuencia de actividades con el menor costo total</button>
+        <button class="option-btn" onclick="answer(this,'q7','incorrect','Las actividades con mayor riesgo tecnico no definen la ruta critica; el CPM se basa en duraciones y dependencias, no en riesgo.')">B) El conjunto de actividades con mayor riesgo tecnico</button>
+        <button class="option-btn" onclick="answer(this,'q7','correct','Correcto. La ruta critica es la secuencia de actividades mas larga (en tiempo) desde el inicio hasta el fin del proyecto, cuyo retraso en cualquier tarea afecta directamente la fecha de entrega total.')">C) La secuencia de actividades mas larga en duracion, cuyo retraso afecta la entrega total del proyecto</button>
+        <button class="option-btn" onclick="answer(this,'q7','incorrect','Las actividades que se pueden realizar en paralelo tienen holgura y no necesariamente forman la ruta critica.')">D) Las actividades que pueden ejecutarse en paralelo sin afectar el proyecto</button>
+      </div>
+      <div class="feedback-box" id="fb-q7"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q7')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q8">
+      <p class="question-text"><strong>8.</strong> En el modelo COCOMO básico, la fórmula para estimar el esfuerzo en personas-mes es:</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q8','incorrect','Sumar en lugar de elevar a una potencia no corresponde a la formula COCOMO. El modelo usa una relacion no lineal entre lineas de codigo y esfuerzo.')">A) E = a + (KLDC × b)</button>
+        <button class="option-btn" onclick="answer(this,'q8','correct','Correcto. En COCOMO basico el esfuerzo se calcula como E = a × KLDC^b, donde KLDC son miles de lineas de codigo, y los parametros a y b dependen del modo del proyecto (organico, semi-acoplado o empotrado).')">B) E = a × KLDC^b</button>
+        <button class="option-btn" onclick="answer(this,'q8','incorrect','Esta formula invierte los terminos; en COCOMO el esfuerzo depende de las lineas de codigo, no al reves.')">C) E = KLDC / (a × b)</button>
+        <button class="option-btn" onclick="answer(this,'q8','incorrect','Usar el logaritmo no corresponde al modelo COCOMO; la relacion es una funcion de potencia, no logaritmica.')">D) E = a × log(KLDC) + b</button>
+      </div>
+      <div class="feedback-box" id="fb-q8"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q8')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q9">
+      <p class="question-text"><strong>9.</strong> El modo <em>empotrado</em> (embedded) en COCOMO se caracteriza por:</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q9','incorrect','Los proyectos pequenos con equipos reducidos y requisitos bien conocidos corresponden al modo organico, no al empotrado.')">A) Proyectos pequenos con equipos reducidos y requisitos bien conocidos</button>
+        <button class="option-btn" onclick="answer(this,'q9','incorrect','Los proyectos de tamano intermedio con algo de novedad corresponden al modo semi-acoplado, no al empotrado.')">B) Proyectos de tamano intermedio con restricciones moderadas</button>
+        <button class="option-btn" onclick="answer(this,'q9','correct','Correcto. El modo empotrado aplica a proyectos con restricciones muy severas de hardware, software o de operacion (como sistemas de tiempo real o avionicos), donde los valores de a y b de COCOMO son los mas altos.')">C) Proyectos con restricciones muy severas de hardware o de operacion en tiempo real</button>
+        <button class="option-btn" onclick="answer(this,'q9','incorrect','Las aplicaciones empresariales de gestion generalmente caen en modo organico o semi-acoplado, no en el modo empotrado.')">D) Aplicaciones empresariales de gestion con interfaces web estandar</button>
+      </div>
+      <div class="feedback-box" id="fb-q9"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q9')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q10">
+      <p class="question-text"><strong>10.</strong> ¿Cuál es el propósito principal del proceso de <em>cierre</em> en la administración de proyectos de software?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q10','incorrect','Detectar y corregir defectos en produccion es una actividad de mantenimiento posterior al cierre, o del proceso de monitoreo y control.')">A) Detectar y corregir defectos encontrados en produccion</button>
+        <button class="option-btn" onclick="answer(this,'q10','incorrect','Elaborar el plan de pruebas corresponde a la fase de planeacion, no al cierre del proyecto.')">B) Elaborar el plan de pruebas del sistema</button>
+        <button class="option-btn" onclick="answer(this,'q10','incorrect','Asignar recursos humanos al equipo es una actividad del proceso de planeacion e integracion de personal, no del cierre.')">C) Asignar los recursos humanos necesarios al equipo de desarrollo</button>
+        <button class="option-btn" onclick="answer(this,'q10','correct','Correcto. El proceso de cierre formaliza la aceptacion del producto por el cliente, realiza el cierre administrativo y contractual, y documenta las lecciones aprendidas para proyectos futuros.')">D) Formalizar la aceptacion del producto, cerrar contratos y documentar lecciones aprendidas</button>
+      </div>
+      <div class="feedback-box" id="fb-q10"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q10')">Reintentar</button>
+    </div>
+
+  </section>
+
+  <div class="page-nav">
+    <span></span>
+    <a class="btn btn-primary" href="quiz-gestion-2-calidad.html">Siguiente: Calidad →</a>
+  </div>
+
+</div>
+
+<script src="../../js/quiz.js"></script>
+</body>
+</html>

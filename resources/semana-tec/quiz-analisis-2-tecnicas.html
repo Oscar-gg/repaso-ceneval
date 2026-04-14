@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz — Técnicas de Obtención, Análisis y Priorización (Semana Tec)</title>
+  <link rel="stylesheet" href="../../css/styles.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a class="nav-brand" href="../../index.html">EGEL Plus ISOFT</a>
+    <button class="hamburger" onclick="toggleMenu()" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-links" id="navLinks">
+      <a href="../../index.html">Inicio</a>
+      <a href="../../areas/analisis/index.html">Análisis</a>
+      <a href="quiz-analisis-1-requerimientos.html">Quiz Requerimientos</a>
+      <a href="quiz-analisis-3-documentacion.html">Quiz Documentación</a>
+    </div>
+  </div>
+</nav>
+
+<div class="hero" style="background:linear-gradient(135deg,#1a5c3a 0%,#2e8653 100%);">
+  <nav class="breadcrumb">
+    <a href="../../index.html">Inicio</a> ›
+    <a href="../../areas/analisis/index.html">Área 1 · Análisis</a> ›
+    <span>Quiz Técnicas de Obtención y Priorización</span>
+  </nav>
+  <h1>Quiz · Técnicas de Obtención, Análisis y Priorización</h1>
+  <p>Elicitación · Priorización · Validación de requerimientos</p>
+  <div class="badge-row">
+    <span class="badge">10 preguntas</span>
+    <span class="badge">Semana Tec — Presentación 2</span>
+  </div>
+</div>
+
+<div class="container">
+
+  <section id="practica">
+    <h2>Práctica <span id="quiz-score"></span></h2>
+
+    <div class="quiz-card" id="q1">
+      <p class="question-text"><strong>1.</strong> Un equipo quiere entender el flujo real de trabajo de los operadores de una planta de manufactura, incluyendo los pasos tacitos que los propios operadores no saben articular. ¿Que tecnica de elicitacion es la mas adecuada?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q1','incorrect','El cuestionario es util para recopilar informacion de muchos usuarios, pero no captura los pasos tacitos ni el contexto real del trabajo.')">A) Cuestionario</button>
+        <button class="option-btn" onclick="answer(this,'q1','incorrect','La entrevista permite profundizar en temas especificos, pero los usuarios suelen omitir los pasos que realizan automaticamente sin poder describirlos.')">B) Entrevista</button>
+        <button class="option-btn" onclick="answer(this,'q1','correct','Correcto. La observacion directa permite al analista ver el trabajo tal como ocurre en la realidad, capturando pasos implicitos que los usuarios no pueden describir verbalmente.')">C) Observacion directa</button>
+        <button class="option-btn" onclick="answer(this,'q1','incorrect','Las historias de usuario describen funcionalidades desde la perspectiva del usuario, pero no revelan los pasos tacitos del trabajo real.')">D) Historias de usuario</button>
+      </div>
+      <div class="feedback-box" id="fb-q1"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q1')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q2">
+      <p class="question-text"><strong>2.</strong> En la tecnica de priorizacion MoSCoW, un requerimiento clasificado como Should Have significa que:</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q2','incorrect','Esa es la definicion de Must Have: el requerimiento es obligatorio para que el producto sea viable.')">A) Es obligatorio; el producto no puede lanzarse sin el.</button>
+        <button class="option-btn" onclick="answer(this,'q2','correct','Correcto. Should Have indica que el requerimiento es importante y se espera incluirlo, pero el producto podria lanzarse sin el si el tiempo o los recursos son insuficientes.')">B) Es importante pero no critico; se incluira si el tiempo lo permite.</button>
+        <button class="option-btn" onclick="answer(this,'q2','incorrect','Esa es la definicion de Could Have: el requerimiento es deseable pero tiene bajo impacto si se omite.')">C) Es deseable pero de bajo impacto; puede omitirse sin afectar significativamente el valor del producto.</button>
+        <button class="option-btn" onclick="answer(this,'q2','incorrect','Esa es la definicion de Wont Have: el requerimiento se descarta deliberadamente para esta version del producto.')">D) No se implementara en esta version pero podria considerarse en el futuro.</button>
+      </div>
+      <div class="feedback-box" id="fb-q2"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q2')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q3">
+      <p class="question-text"><strong>3.</strong> La tecnica de priorizacion QFD (Quality Function Deployment) se distingue de otras tecnicas en que:</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q3','incorrect','Distribuir un presupuesto ficticio entre requerimientos es la tecnica Buy a Feature, no QFD.')">A) Permite a los stakeholders distribuir un presupuesto ficticio entre los requerimientos.</button>
+        <button class="option-btn" onclick="answer(this,'q3','incorrect','Clasificar los requerimientos en Must/Should/Could/Wont es la tecnica MoSCoW, no QFD.')">B) Clasifica los requerimientos en las categorias Must, Should, Could y Wont.</button>
+        <button class="option-btn" onclick="answer(this,'q3','correct','Correcto. QFD utiliza una matriz que relaciona las necesidades del cliente con las caracteristicas tecnicas del producto, identificando que funciones tienen mayor impacto en la satisfaccion del cliente.')">C) Relaciona las necesidades del cliente con las caracteristicas tecnicas del producto mediante una matriz.</button>
+        <button class="option-btn" onclick="answer(this,'q3','incorrect','Ordenar requerimientos por costo e impacto corresponde a la Matriz de Prioridades o al analisis Costo-Valor, no a QFD.')">D) Ordena los requerimientos segun su costo de implementacion e impacto en el negocio.</button>
+      </div>
+      <div class="feedback-box" id="fb-q3"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q3')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q4">
+      <p class="question-text"><strong>4.</strong> ¿Cuál es la diferencia principal entre elicitacion y validacion de requerimientos?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q4','incorrect','La elicitacion no consiste en escribir el SRS; eso corresponde a la documentacion. La elicitacion es el proceso de descubrir requerimientos.')">A) La elicitacion produce el documento SRS; la validacion produce los casos de prueba.</button>
+        <button class="option-btn" onclick="answer(this,'q4','incorrect','No es una distincion de tecnica sino de proposito. Ambas actividades pueden usar entrevistas u otras tecnicas.')">B) La elicitacion siempre usa entrevistas; la validacion siempre usa cuestionarios.</button>
+        <button class="option-btn" onclick="answer(this,'q4','correct','Correcto. La elicitacion tiene como objetivo descubrir y obtener los requerimientos desde los stakeholders; la validacion busca confirmar que los requerimientos documentados son correctos, completos y coherentes con las necesidades reales.')">C) La elicitacion descubre y obtiene requerimientos; la validacion confirma que los documentados son correctos y completos.</button>
+        <button class="option-btn" onclick="answer(this,'q4','incorrect','La priorizacion es una actividad del analisis, no de la elicitacion; y la validacion no se limita a clasificar los requerimientos.')">D) La elicitacion prioriza requerimientos; la validacion los clasifica en funcionales y no funcionales.</button>
+      </div>
+      <div class="feedback-box" id="fb-q4"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q4')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q5">
+      <p class="question-text"><strong>5.</strong> La tecnica PERSONAS en la elicitacion de requerimientos consiste en:</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q5','incorrect','Entrevistar a usuarios reales es la tecnica de entrevista, no PERSONAS. PERSONAS crea representaciones ficticias basadas en investigacion previa.')">A) Entrevistar a usuarios reales del sistema en su ambiente de trabajo.</button>
+        <button class="option-btn" onclick="answer(this,'q5','incorrect','Documentar pasos de un proceso en un diagrama corresponde a tecnicas de modelado de procesos como BPMN o diagramas de flujo, no a PERSONAS.')">B) Documentar los pasos de un proceso de negocio en un diagrama de flujo.</button>
+        <button class="option-btn" onclick="answer(this,'q5','correct','Correcto. PERSONAS son representaciones ficticias pero realistas de tipos de usuarios tipicos, construidas a partir de investigacion, que ayudan al equipo a empatizar con las necesidades y comportamientos de cada tipo de usuario.')">C) Crear representaciones ficticias de tipos de usuarios tipicos para empatizar con sus necesidades y comportamientos.</button>
+        <button class="option-btn" onclick="answer(this,'q5','incorrect','Reunir a stakeholders en un taller para definir el alcance es un taller JAD, no la tecnica PERSONAS.')">D) Reunir a todos los stakeholders en un taller para definir el alcance del sistema.</button>
+      </div>
+      <div class="feedback-box" id="fb-q5"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q5')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q6">
+      <p class="question-text"><strong>6.</strong> En el analisis de requerimientos, la resolucion de conflictos entre requerimientos ocurre cuando:</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q6','incorrect','Eliminar requerimientos sin acuerdo de los stakeholders no es resolucion de conflictos; es una decision unilateral que puede generar problemas mayores.')">A) El analista elimina los requerimientos que considera menos importantes sin consultar a los stakeholders.</button>
+        <button class="option-btn" onclick="answer(this,'q6','incorrect','Documentar todos los requerimientos contradictorios sin resolverlos traslada el problema al diseno o al desarrollo, donde es mas costoso atenderlo.')">B) Se documentan todos los requerimientos contradictorios y se dejan para que el equipo de diseno los resuelva.</button>
+        <button class="option-btn" onclick="answer(this,'q6','correct','Correcto. La resolucion de conflictos implica identificar requerimientos que se contradicen, y negociar con los stakeholders involucrados para llegar a un acuerdo que satisfaga las necesidades reales.')">C) Se identifican requerimientos contradictorios y se negocia con los stakeholders para alcanzar un acuerdo.</button>
+        <button class="option-btn" onclick="answer(this,'q6','incorrect','La priorizacion ordena requerimientos por importancia, pero no resuelve los conflictos entre ellos; un requerimiento de alta prioridad puede aun contradecir a otro.')">D) Se asigna mayor prioridad al requerimiento con mayor impacto economico y se ignora el otro.</button>
+      </div>
+      <div class="feedback-box" id="fb-q6"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q6')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q7">
+      <p class="question-text"><strong>7.</strong> La tecnica de priorizacion Buy a Feature se diferencia de MoSCoW en que:</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q7','incorrect','MoSCoW es la que clasifica los requerimientos en Must/Should/Could/Wont, no Buy a Feature.')">A) Buy a Feature clasifica los requerimientos en Must, Should, Could y Wont.</button>
+        <button class="option-btn" onclick="answer(this,'q7','correct','Correcto. En Buy a Feature, los stakeholders reciben un presupuesto ficticio y deben gastarlo comprando las funcionalidades que consideran mas valiosas, forzando decisiones reales de prioridad.')">B) Buy a Feature da a los stakeholders un presupuesto ficticio para comprar funcionalidades, forzando decisiones reales de prioridad.</button>
+        <button class="option-btn" onclick="answer(this,'q7','incorrect','Relacionar necesidades del cliente con caracteristicas tecnicas es el proposito de QFD, no de Buy a Feature.')">C) Buy a Feature relaciona las necesidades del cliente con las caracteristicas tecnicas del producto.</button>
+        <button class="option-btn" onclick="answer(this,'q7','incorrect','User Story Mapping organiza las historias de usuario en un mapa visual del flujo del usuario; no es lo mismo que Buy a Feature.')">D) Buy a Feature organiza las historias de usuario en un mapa visual del flujo del usuario.</button>
+      </div>
+      <div class="feedback-box" id="fb-q7"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q7')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q8">
+      <p class="question-text"><strong>8.</strong> ¿Cuál de las siguientes actividades pertenece a la validacion de requerimientos y no al analisis?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q8','incorrect','Clasificar los requerimientos en funcionales y no funcionales es una actividad de analisis, no de validacion.')">A) Clasificar los requerimientos en funcionales y no funcionales.</button>
+        <button class="option-btn" onclick="answer(this,'q8','incorrect','Resolver conflictos entre requerimientos contradictorios es una actividad de analisis, no de validacion.')">B) Resolver conflictos entre requerimientos contradictorios.</button>
+        <button class="option-btn" onclick="answer(this,'q8','incorrect','Priorizar requerimientos con MoSCoW es una actividad de analisis, no de validacion.')">C) Priorizar los requerimientos usando la tecnica MoSCoW.</button>
+        <button class="option-btn" onclick="answer(this,'q8','correct','Correcto. La revision entre pares es una actividad de validacion: expertos revisan el documento de requerimientos para confirmar que es correcto, completo y coherente antes de pasar al diseno.')">D) Realizar una revision entre pares del documento de requerimientos para confirmar su correctitud y completitud.</button>
+      </div>
+      <div class="feedback-box" id="fb-q8"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q8')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q9">
+      <p class="question-text"><strong>9.</strong> El User Story Mapping organiza las historias de usuario en un mapa visual. ¿Cuál es su principal ventaja frente a un backlog plano?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q9','incorrect','El User Story Mapping no reemplaza a MoSCoW; son tecnicas complementarias que pueden usarse juntas.')">A) Reemplaza completamente a MoSCoW eliminando la necesidad de clasificar los requerimientos.</button>
+        <button class="option-btn" onclick="answer(this,'q9','incorrect','El User Story Mapping no garantiza que todas las historias sean implementadas en el primer sprint; ayuda a definir el alcance de cada release.')">B) Garantiza que todas las historias de usuario sean implementadas en el primer sprint.</button>
+        <button class="option-btn" onclick="answer(this,'q9','correct','Correcto. El User Story Mapping organiza las historias en un flujo de actividades del usuario con niveles de prioridad, permitiendo visualizar el producto completo y planificar releases coherentes que entreguen valor en cada iteracion.')">C) Permite visualizar el flujo completo del usuario y planificar releases coherentes que entreguen valor en cada iteracion.</button>
+        <button class="option-btn" onclick="answer(this,'q9','incorrect','La estimacion con puntos de historia es una tecnica distinta como Planning Poker; no es el proposito del User Story Mapping.')">D) Proporciona estimaciones precisas del esfuerzo de cada historia de usuario en puntos de historia.</button>
+      </div>
+      <div class="feedback-box" id="fb-q9"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q9')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q10">
+      <p class="question-text"><strong>10.</strong> Un documento de requerimientos incluye el enunciado: "El sistema debe ser rapido y facil de usar." ¿Que problema presenta este requerimiento desde la perspectiva del analisis?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q10','incorrect','El requerimiento puede ser funcional o no funcional; el problema no es su tipo sino que no puede comprobarse ni medirse.')">A) No es un requerimiento valido porque todo requerimiento debe ser exclusivamente funcional.</button>
+        <button class="option-btn" onclick="answer(this,'q10','incorrect','La longitud no invalida un requerimiento. Pueden existir requerimientos cortos y bien redactados. El problema aqui es la vaguedad.')">B) Es demasiado corto; un requerimiento valido debe tener al menos cinco oraciones.</button>
+        <button class="option-btn" onclick="answer(this,'q10','correct','Correcto. El requerimiento es ambiguo y no verificable: terminos como rapido y facil de usar no tienen criterios medibles ni pruebas de aceptacion definibles. Debe reescribirse con metricas concretas.')">C) Es ambiguo y no verificable: los terminos rapido y facil de usar no tienen criterios medibles ni pruebas de aceptacion definibles.</button>
+        <button class="option-btn" onclick="answer(this,'q10','incorrect','Un requerimiento compuesto no es automaticamente invalido; puede documentarse como tal si sus partes son coherentes. El problema real es la ambiguedad.')">D) Combina dos requerimientos en uno, lo cual siempre invalida el requerimiento completo.</button>
+      </div>
+      <div class="feedback-box" id="fb-q10"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q10')">Reintentar</button>
+    </div>
+
+  </section>
+
+  <div class="page-nav">
+    <a href="quiz-analisis-1-requerimientos.html" class="btn btn-secondary">← Quiz Requerimientos</a>
+    <a href="quiz-analisis-3-documentacion.html" class="btn btn-primary">Quiz Documentación →</a>
+  </div>
+
+</div>
+
+<script src="../../js/quiz.js"></script>
+</body>
+</html>

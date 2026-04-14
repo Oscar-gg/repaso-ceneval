@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz — Diseño de Módulos y UML (Semana Tec)</title>
+  <link rel="stylesheet" href="../../css/styles.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a class="nav-brand" href="../../index.html">EGEL Plus ISOFT</a>
+    <button class="hamburger" onclick="toggleMenu()" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-links" id="navLinks">
+      <a href="../../index.html">Inicio</a>
+      <a href="../../areas/diseno/index.html">Diseño</a>
+      <a href="quiz-1-arquitectonico.html">Quiz Arquitectónico</a>
+      <a href="quiz-3-interfaces.html">Quiz Interfaces</a>
+    </div>
+  </div>
+</nav>
+
+<div class="hero" style="background:linear-gradient(135deg,#1a3a5c 0%,#2e86c1 100%);">
+  <nav class="breadcrumb">
+    <a href="../../index.html">Inicio</a> ›
+    <a href="../../areas/diseno/index.html">Área 2 · Diseño</a> ›
+    <span>Quiz Módulos y UML</span>
+  </nav>
+  <h1>Quiz · Diseño de Módulos, Componentes y Datos</h1>
+  <p>Diagramas UML · Relaciones entre clases · Visibilidad y multiplicidad</p>
+  <div class="badge-row">
+    <span class="badge">10 preguntas</span>
+    <span class="badge">Semana Tec — Presentación 2</span>
+  </div>
+</div>
+
+<div class="container">
+
+  <section id="practica">
+    <h2>Práctica <span id="quiz-score"></span></h2>
+
+    <div class="quiz-card" id="q1">
+      <p class="question-text"><strong>1.</strong> ¿Cuál de los siguientes diagramas UML pertenece a la categoría de <em>diagramas de comportamiento</em>?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q1','incorrect','El diagrama de clases es estructural: muestra la estructura estática del sistema.')">A) Diagrama de clases</button>
+        <button class="option-btn" onclick="answer(this,'q1','incorrect','El diagrama de componentes es estructural: describe la organización de componentes y sus dependencias.')">B) Diagrama de componentes</button>
+        <button class="option-btn" onclick="answer(this,'q1','incorrect','El diagrama de objetos es estructural: muestra instancias concretas en un momento dado.')">C) Diagrama de objetos</button>
+        <button class="option-btn" onclick="answer(this,'q1','correct','Correcto. El diagrama de actividades es de comportamiento: modela flujos de trabajo, decisiones y actividades paralelas.')">D) Diagrama de actividades</button>
+      </div>
+      <div class="feedback-box" id="fb-q1"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q1')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q2">
+      <p class="question-text"><strong>2.</strong> En UML, la relación de <em>composición</em> se representa con un diamante relleno. ¿Qué implica esta relación?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q2','incorrect','Esa es la definición de agregación (diamante hueco): la parte puede existir independientemente del todo.')">A) La parte puede existir independientemente del todo.</button>
+        <button class="option-btn" onclick="answer(this,'q2','correct','Correcto. En composición, el ciclo de vida de la parte está subordinado al del todo: si el padre se destruye, las partes también.')">B) La parte depende del ciclo de vida del todo; si el todo se destruye, las partes también.</button>
+        <button class="option-btn" onclick="answer(this,'q2','incorrect','La asociación simple es una línea sin diamante; no implica propiedad ni dependencia de ciclo de vida.')">C) Es equivalente a una asociación simple sin dependencia de ciclo de vida.</button>
+        <button class="option-btn" onclick="answer(this,'q2','incorrect','La herencia (generalización) usa una flecha con punta triangular hueca, no un diamante.')">D) Indica herencia entre dos clases del mismo nivel jerárquico.</button>
+      </div>
+      <div class="feedback-box" id="fb-q2"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q2')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q3">
+      <p class="question-text"><strong>3.</strong> En un diagrama de clases UML, el símbolo de visibilidad <code>#</code> indica:</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q3','incorrect','La visibilidad pública se indica con el símbolo +.')">A) Público (+): accesible desde cualquier clase.</button>
+        <button class="option-btn" onclick="answer(this,'q3','incorrect','La visibilidad privada se indica con el símbolo −.')">B) Privado (−): accesible solo desde la propia clase.</button>
+        <button class="option-btn" onclick="answer(this,'q3','correct','Correcto. El símbolo # indica visibilidad protegida: el atributo o método es accesible desde la propia clase y sus subclases.')">C) Protegido (#): accesible desde la clase y sus subclases.</button>
+        <button class="option-btn" onclick="answer(this,'q3','incorrect','La visibilidad de paquete se indica con el símbolo ~.')">D) Paquete (~): accesible solo dentro del mismo paquete.</button>
+      </div>
+      <div class="feedback-box" id="fb-q3"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q3')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q4">
+      <p class="question-text"><strong>4.</strong> La multiplicidad <code>0..1</code> en un extremo de una asociación UML significa:</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q4','incorrect','Cero o más se expresa con el asterisco * (o 0..*).')">A) Cero o más instancias.</button>
+        <button class="option-btn" onclick="answer(this,'q4','incorrect','Exactamente uno se expresa con 1 (o 1..1).')">B) Exactamente una instancia.</button>
+        <button class="option-btn" onclick="answer(this,'q4','correct','Correcto. 0..1 indica que la asociación es opcional: puede haber cero o exactamente una instancia en ese extremo.')">C) Cero o exactamente una instancia (opcional).</button>
+        <button class="option-btn" onclick="answer(this,'q4','incorrect','Uno o más se expresa con 1..*, no con 0..1.')">D) Uno o más instancias.</button>
+      </div>
+      <div class="feedback-box" id="fb-q4"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q4')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q5">
+      <p class="question-text"><strong>5.</strong> ¿Cuál es la diferencia principal entre <em>agregación</em> y <em>composición</em> en UML?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q5','incorrect','Es al revés: la composición usa diamante relleno y representa dependencia de ciclo de vida; la agregación usa diamante hueco.')">A) La agregación usa diamante relleno y representa dependencia de ciclo de vida; la composición usa diamante hueco.</button>
+        <button class="option-btn" onclick="answer(this,'q5','correct','Correcto. Agregación (diamante hueco): la parte sobrevive si el todo desaparece. Composición (diamante relleno): la parte no existe sin el todo.')">B) Agregación (diamante hueco): la parte sobrevive si el todo desaparece. Composición (diamante relleno): la parte no existe sin el todo.</button>
+        <button class="option-btn" onclick="answer(this,'q5','incorrect','Ambas pueden tener multiplicidad variable; la diferencia está en el ciclo de vida de las partes.')">C) La agregación solo puede tener multiplicidad 1; la composición permite multiplicidad variable.</button>
+        <button class="option-btn" onclick="answer(this,'q5','incorrect','No es una cuestión de unidireccionalidad; eso corresponde a la dirección de navegación en una asociación.')">D) La agregación es siempre bidireccional; la composición siempre unidireccional.</button>
+      </div>
+      <div class="feedback-box" id="fb-q5"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q5')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q6">
+      <p class="question-text"><strong>6.</strong> En un diagrama de estados UML, ¿qué elemento representa un cambio de estado provocado por un evento?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q6','incorrect','Un estado es una condición en que se encuentra el objeto; no es el elemento que provoca el cambio.')">A) Un estado</button>
+        <button class="option-btn" onclick="answer(this,'q6','correct','Correcto. Una transición es la flecha que conecta dos estados y se dispara cuando ocurre un evento (trigger).')">B) Una transición</button>
+        <button class="option-btn" onclick="answer(this,'q6','incorrect','Una actividad es una acción que ocurre dentro de un estado (entry/do/exit), no el cambio entre estados.')">C) Una actividad</button>
+        <button class="option-btn" onclick="answer(this,'q6','incorrect','Un actor es un elemento externo de casos de uso; no forma parte del diagrama de estados.')">D) Un actor</button>
+      </div>
+      <div class="feedback-box" id="fb-q6"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q6')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q7">
+      <p class="question-text"><strong>7.</strong> ¿Qué diagrama UML es más adecuado para modelar el intercambio de mensajes entre objetos en un orden temporal específico?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q7','incorrect','El diagrama de actividades modela flujos de control y trabajo, no la interacción temporal entre objetos específicos.')">A) Diagrama de actividades</button>
+        <button class="option-btn" onclick="answer(this,'q7','incorrect','El diagrama de componentes muestra la estructura de componentes y sus dependencias, no la interacción en el tiempo.')">B) Diagrama de componentes</button>
+        <button class="option-btn" onclick="answer(this,'q7','correct','Correcto. El diagrama de secuencia muestra la interacción entre objetos en orden temporal, con líneas de vida y mensajes.')">C) Diagrama de secuencia</button>
+        <button class="option-btn" onclick="answer(this,'q7','incorrect','El diagrama de clases muestra la estructura estática del sistema, no la dinámica temporal de mensajes.')">D) Diagrama de clases</button>
+      </div>
+      <div class="feedback-box" id="fb-q7"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q7')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q8">
+      <p class="question-text"><strong>8.</strong> En el diagrama de actividades, la barra gruesa que divide el flujo en ramas que se ejecutan simultáneamente se denomina:</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q8','incorrect','Un nodo de decisión (rombo) divide el flujo en ramas alternativas, no simultáneas, basadas en una condición.')">A) Nodo de decisión</button>
+        <button class="option-btn" onclick="answer(this,'q8','correct','Correcto. El fork (bifurcación) es la barra gruesa que divide el flujo en ramas concurrentes; el join (unión) las reúne cuando terminan.')">B) Fork / Join (bifurcación / unión)</button>
+        <button class="option-btn" onclick="answer(this,'q8','incorrect','Un swimlane es la partición que agrupa actividades por responsable, no el elemento de concurrencia.')">C) Swimlane (carril)</button>
+        <button class="option-btn" onclick="answer(this,'q8','incorrect','El estado inicial (círculo sólido) marca el comienzo del flujo, no la bifurcación paralela.')">D) Estado inicial</button>
+      </div>
+      <div class="feedback-box" id="fb-q8"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q8')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q9">
+      <p class="question-text"><strong>9.</strong> La herencia (generalización) en UML se representa con:</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q9','incorrect','La línea punteada con flecha abierta representa realización de interfaz, no herencia de clase.')">A) Una línea punteada con flecha abierta (hueca), de la subclase a la superclase.</button>
+        <button class="option-btn" onclick="answer(this,'q9','correct','Correcto. La herencia se indica con una línea sólida y una flecha triangular hueca que apunta hacia la superclase.')">B) Una línea sólida con flecha triangular hueca, de la subclase a la superclase.</button>
+        <button class="option-btn" onclick="answer(this,'q9','incorrect','El diamante relleno indica composición, no herencia.')">C) Un diamante relleno en el extremo de la clase base.</button>
+        <button class="option-btn" onclick="answer(this,'q9','incorrect','Una línea con flecha simple en ángulo indica dependencia, no herencia.')">D) Una línea con flecha simple (en ángulo) entre las dos clases.</button>
+      </div>
+      <div class="feedback-box" id="fb-q9"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q9')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q10">
+      <p class="question-text"><strong>10.</strong> ¿Cuál es el propósito principal del diagrama de clases en UML?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q10','incorrect','Mostrar el intercambio de mensajes en el tiempo es el propósito del diagrama de secuencia.')">A) Mostrar el intercambio de mensajes entre objetos en orden temporal.</button>
+        <button class="option-btn" onclick="answer(this,'q10','incorrect','Modelar el flujo de control y trabajo es el propósito del diagrama de actividades.')">B) Modelar el flujo de control y las actividades del sistema.</button>
+        <button class="option-btn" onclick="answer(this,'q10','incorrect','Representar los estados de un objeto es el propósito del diagrama de estados.')">C) Representar los posibles estados de un objeto y sus transiciones.</button>
+        <button class="option-btn" onclick="answer(this,'q10','correct','Correcto. El diagrama de clases describe la estructura estática del sistema: clases, atributos, operaciones y las relaciones entre ellas.')">D) Describir la estructura estática del sistema: clases, atributos, operaciones y sus relaciones.</button>
+      </div>
+      <div class="feedback-box" id="fb-q10"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q10')">Reintentar</button>
+    </div>
+
+  </section>
+
+  <div class="page-nav">
+    <a href="quiz-1-arquitectonico.html" class="btn btn-secondary">← Quiz Arquitectónico</a>
+    <a href="quiz-3-interfaces.html" class="btn btn-primary">Quiz Interfaces →</a>
+  </div>
+
+</div>
+
+<script src="../../js/quiz.js"></script>
+</body>
+</html>

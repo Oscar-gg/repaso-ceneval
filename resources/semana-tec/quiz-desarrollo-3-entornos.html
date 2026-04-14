@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz — Entornos de Desarrollo (Semana Tec)</title>
+  <link rel="stylesheet" href="../../css/styles.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a class="nav-brand" href="../../index.html">EGEL Plus ISOFT</a>
+    <button class="hamburger" onclick="toggleMenu()" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-links" id="navLinks">
+      <a href="../../index.html">Inicio</a>
+      <a href="../../areas/desarrollo/index.html">Desarrollo</a>
+      <a href="quiz-desarrollo-1-lenguajes.html">Quiz Lenguajes</a>
+      <a href="quiz-desarrollo-2-paradigmas.html">Quiz Paradigmas</a>
+      <a href="quiz-desarrollo-4-plataformas.html">Quiz Plataformas</a>
+    </div>
+  </div>
+</nav>
+
+<div class="hero" style="background:linear-gradient(135deg,#7b1a1a 0%,#c0392b 100%);">
+  <nav class="breadcrumb">
+    <a href="../../index.html">Inicio</a> ›
+    <a href="../../areas/desarrollo/index.html">Área 3 · Desarrollo</a> ›
+    <span>Quiz Entornos de Desarrollo</span>
+  </nav>
+  <h1>Quiz · Entornos de Desarrollo</h1>
+  <p>IDE · Componentes · Ambientes DSP</p>
+  <div class="badge-row">
+    <span class="badge">10 preguntas</span>
+    <span class="badge">Semana Tec — Presentación 3.3</span>
+  </div>
+</div>
+
+<div class="container">
+
+  <section id="practica">
+    <h2>Práctica <span id="quiz-score"></span></h2>
+
+    <div class="quiz-card" id="q1">
+      <p class="question-text"><strong>1.</strong> ¿Qué es un Entorno de Desarrollo Integrado (IDE)?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q1','incorrect','Un sistema operativo provee servicios al hardware y aplicaciones; no es lo mismo que un IDE, que es una herramienta de desarrollo sobre el sistema operativo.')">A) Un sistema operativo especializado para programadores</button>
+        <button class="option-btn" onclick="answer(this,'q1','correct','Correcto. Un IDE es una aplicacion que reune en un mismo entorno grafico todas las herramientas necesarias para desarrollar software: editor, compilador, depurador, entre otras.')">B) Una aplicacion que reune en un entorno grafico las herramientas para desarrollar software</button>
+        <button class="option-btn" onclick="answer(this,'q1','incorrect','Un gestor de paquetes administra dependencias y bibliotecas, pero no es lo mismo que un IDE que integra todo el ciclo de desarrollo.')">C) Un gestor de paquetes y dependencias del proyecto</button>
+        <button class="option-btn" onclick="answer(this,'q1','incorrect','Un repositorio de codigo fuente almacena versiones del codigo; es solo uno de los componentes que puede integrarse en un IDE.')">D) Un repositorio centralizado de codigo fuente</button>
+      </div>
+      <div class="feedback-box" id="fb-q1"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q1')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q2">
+      <p class="question-text"><strong>2.</strong> ¿Cuántos componentes principales integra un IDE según la presentación, y cuáles son?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q2','incorrect','Tres componentes es una lista incompleta; el IDE tipicamente integra seis herramientas distintas.')">A) Tres: editor de texto, compilador y depurador</button>
+        <button class="option-btn" onclick="answer(this,'q2','incorrect','Cuatro componentes es una lista parcial; falta incluir el interprete y el constructor de interfaz grafica.')">B) Cuatro: editor, compilador, depurador y control de versiones</button>
+        <button class="option-btn" onclick="answer(this,'q2','correct','Correcto. Un IDE integra seis componentes: editor de codigo fuente, compilador, interprete, depurador, constructor de interfaz grafica (GUI builder) y control de versiones.')">C) Seis: editor, compilador, interprete, depurador, GUI builder y control de versiones</button>
+        <button class="option-btn" onclick="answer(this,'q2','incorrect','Ocho componentes es una lista excesiva; los seis mencionados son los componentes estandar definidos en la presentacion.')">D) Ocho: editor, compilador, interprete, depurador, GUI builder, control de versiones, profiler y linter</button>
+      </div>
+      <div class="feedback-box" id="fb-q2"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q2')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q3">
+      <p class="question-text"><strong>3.</strong> ¿Cuál es la función específica del <em>depurador</em> dentro de un IDE?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q3','incorrect','Traducir codigo fuente a codigo maquina o bytecode es la funcion del compilador, no del depurador.')">A) Traducir el codigo fuente a codigo maquina</button>
+        <button class="option-btn" onclick="answer(this,'q3','incorrect','Construir elementos visuales como botones y ventanas es la funcion del GUI builder, no del depurador.')">B) Construir los elementos visuales de la interfaz de usuario</button>
+        <button class="option-btn" onclick="answer(this,'q3','correct','Correcto. El depurador permite ejecutar el programa paso a paso, inspeccionar el estado de las variables, establecer puntos de interrupcion (breakpoints) y localizar la causa de los errores en tiempo de ejecucion.')">C) Ejecutar el programa paso a paso e inspeccionar variables para localizar errores</button>
+        <button class="option-btn" onclick="answer(this,'q3','incorrect','Gestionar ramas y confirmar cambios es la funcion del sistema de control de versiones integrado en el IDE, no del depurador.')">D) Gestionar ramas y confirmar cambios en el repositorio</button>
+      </div>
+      <div class="feedback-box" id="fb-q3"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q3')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q4">
+      <p class="question-text"><strong>4.</strong> La diferencia entre el <em>compilador</em> y el <em>intérprete</em> dentro de un IDE es:</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q4','incorrect','Ambos, compilador e interprete, procesan codigo fuente; la diferencia no es el lenguaje de entrada sino el momento y forma en que generan o ejecutan el codigo.')">A) El compilador acepta codigo fuente y el interprete acepta solo binarios</button>
+        <button class="option-btn" onclick="answer(this,'q4','correct','Correcto. El compilador traduce todo el codigo fuente a codigo maquina o bytecode antes de la ejecucion. El interprete traduce y ejecuta el codigo linea a linea en tiempo real, sin generar un archivo ejecutable previo.')">B) El compilador traduce todo el codigo antes de ejecutar; el interprete traduce y ejecuta linea a linea</button>
+        <button class="option-btn" onclick="answer(this,'q4','incorrect','Tanto compilador como interprete pueden trabajar con distintos lenguajes; la distincion no es por lenguaje sino por el proceso de traduccion.')">C) El compilador trabaja con lenguajes de alto nivel y el interprete con ensamblador</button>
+        <button class="option-btn" onclick="answer(this,'q4','incorrect','El compilador genera codigo ejecutable (o bytecode) pero no siempre optimiza el codigo; la optimizacion depende de las opciones del compilador.')">D) El compilador optimiza el codigo y el interprete lo ejecuta sin optimizacion</button>
+      </div>
+      <div class="feedback-box" id="fb-q4"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q4')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q5">
+      <p class="question-text"><strong>5.</strong> Los tres niveles de ambiente de software se conocen por las siglas DSP. ¿Qué representa cada letra?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q5','incorrect','Design-Staging-Production es una descripcion parcialmente correcta del flujo, pero la D corresponde a Development (Desarrollo), no a Design (Diseño).')">A) Design, Staging y Production</button>
+        <button class="option-btn" onclick="answer(this,'q5','correct','Correcto. DSP son las siglas de Development (Desarrollo), Staging/Integration (Integracion) y Production (Produccion), los tres ambientes del ciclo de vida del software.')">B) Development, Staging/Integration y Production</button>
+        <button class="option-btn" onclick="answer(this,'q5','incorrect','Deployment, Security y Performance son conceptos relacionados pero no las siglas del modelo de ambientes DSP.')">C) Deployment, Security y Performance</button>
+        <button class="option-btn" onclick="answer(this,'q5','incorrect','Debug, Simulation y Pipeline no corresponden a los tres ambientes estandar del ciclo de vida del software.')">D) Debug, Simulation y Pipeline</button>
+      </div>
+      <div class="feedback-box" id="fb-q5"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q5')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q6">
+      <p class="question-text"><strong>6.</strong> ¿Cuál es el propósito del ambiente de <em>Staging/Integración</em> en el modelo DSP?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q6','incorrect','Escribir y ejecutar codigo de forma local es el proposito del ambiente de Development, no de Staging.')">A) Que los programadores escriban y ejecuten codigo localmente</button>
+        <button class="option-btn" onclick="answer(this,'q6','incorrect','Servir el software a los usuarios finales es el proposito del ambiente de Production, no de Staging.')">B) Servir el software directamente a los usuarios finales</button>
+        <button class="option-btn" onclick="answer(this,'q6','correct','Correcto. El ambiente de Staging replica las condiciones de produccion y sirve para integrar los cambios de distintos equipos, ejecutar pruebas de integracion y validar que el sistema funciona correctamente antes de pasar a Production.')">C) Replicar condiciones de produccion para integrar cambios y ejecutar pruebas antes del despliegue final</button>
+        <button class="option-btn" onclick="answer(this,'q6','incorrect','Almacenar copias de seguridad de los datos de produccion es una responsabilidad de operaciones/infraestructura, no la funcion principal del ambiente Staging.')">D) Almacenar copias de seguridad de los datos de produccion</button>
+      </div>
+      <div class="feedback-box" id="fb-q6"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q6')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q7">
+      <p class="question-text"><strong>7.</strong> Un equipo de desarrollo quiere probar una nueva funcionalidad sin afectar a los usuarios finales ni al equipo de QA. ¿En qué ambiente del modelo DSP deben trabajar?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q7','correct','Correcto. El ambiente Development es donde los programadores escriben, modifican y prueban el codigo de forma aislada, sin impacto en los otros ambientes.')">A) Development</button>
+        <button class="option-btn" onclick="answer(this,'q7','incorrect','El ambiente Staging es para integracion y pruebas antes del lanzamiento, con participacion del equipo de QA; no es el lugar para desarrollo inicial de una funcionalidad.')">B) Staging</button>
+        <button class="option-btn" onclick="answer(this,'q7','incorrect','Production es el ambiente de los usuarios finales; desplegar ahi una funcionalidad sin probar es riesgoso y contrario a las buenas practicas DSP.')">C) Production</button>
+        <button class="option-btn" onclick="answer(this,'q7','incorrect','Los tres ambientes del modelo DSP son Development, Staging y Production; no existe un ambiente separado llamado Testing en este modelo.')">D) Testing (un cuarto ambiente separado)</button>
+      </div>
+      <div class="feedback-box" id="fb-q7"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q7')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q8">
+      <p class="question-text"><strong>8.</strong> Eclipse CDT, Dev-C++, Visual C++ y Code::Blocks son ejemplos de:</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q8','incorrect','Estos son IDEs de proposito general para C/C++, no sistemas operativos.')">A) Sistemas operativos especializados para programacion en C</button>
+        <button class="option-btn" onclick="answer(this,'q8','incorrect','Son IDEs completos, no solo compiladores. Un compilador es uno de los componentes que integra cada uno de estos IDEs.')">B) Compiladores de C/C++ sin entorno grafico integrado</button>
+        <button class="option-btn" onclick="answer(this,'q8','correct','Correcto. Eclipse CDT, Dev-C++, Visual C++ y Code::Blocks son IDEs para desarrollo en C/C++ que integran editor, compilador, depurador y otras herramientas en un entorno grafico.')">C) IDEs para desarrollo en C/C++</button>
+        <button class="option-btn" onclick="answer(this,'q8','incorrect','Son IDEs de escritorio, no frameworks web para desarrollo de aplicaciones en el navegador.')">D) Frameworks para desarrollo web con C++</button>
+      </div>
+      <div class="feedback-box" id="fb-q8"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q8')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q9">
+      <p class="question-text"><strong>9.</strong> ¿Cuál componente del IDE permite diseñar visualmente formularios, ventanas y controles de una aplicación sin escribir código de interfaz manualmente?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q9','incorrect','El editor de codigo fuente permite escribir el codigo del programa, pero no provee un diseñador visual de arrastrar y soltar para la interfaz.')">A) Editor de codigo fuente</button>
+        <button class="option-btn" onclick="answer(this,'q9','incorrect','El depurador permite inspeccionar el estado del programa en ejecucion; no es una herramienta de diseño visual.')">B) Depurador (debugger)</button>
+        <button class="option-btn" onclick="answer(this,'q9','incorrect','El sistema de control de versiones gestiona el historial de cambios del proyecto; no tiene relacion con el diseño visual de interfaces.')">C) Sistema de control de versiones</button>
+        <button class="option-btn" onclick="answer(this,'q9','correct','Correcto. El GUI builder (constructor de interfaz grafica) permite diseñar visualmente los elementos de la interfaz de usuario mediante arrastrar y soltar, generando automaticamente el codigo correspondiente.')">D) GUI builder (constructor de interfaz grafica)</button>
+      </div>
+      <div class="feedback-box" id="fb-q9"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q9')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q10">
+      <p class="question-text"><strong>10.</strong> En el modelo DSP, ¿por qué es importante no hacer cambios directamente en el ambiente de Production?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q10','incorrect','El costo de licencias no es la razon principal; el riesgo operacional y la estabilidad del servicio son las razones fundamentales.')">A) Porque las licencias de los IDEs son mas costosas en Production</button>
+        <button class="option-btn" onclick="answer(this,'q10','incorrect','Las actualizaciones automaticas no son la razon; de hecho, Production suele tener actualizaciones controladas y no automaticas.')">B) Porque Production se actualiza automaticamente y sobreescribiria los cambios</button>
+        <button class="option-btn" onclick="answer(this,'q10','correct','Correcto. Production sirve directamente a los usuarios finales; un cambio sin probar puede introducir errores, interrumpir el servicio y afectar a todos los usuarios en tiempo real, por eso los cambios deben validarse en Development y Staging primero.')">C) Porque los cambios sin probar pueden introducir errores que afectan a los usuarios en tiempo real</button>
+        <button class="option-btn" onclick="answer(this,'q10','incorrect','El modelo DSP no impide tecnicamente hacer cambios en Production; es una restriccion de proceso y buenas practicas para proteger la estabilidad del servicio.')">D) Porque el sistema operativo de Production bloquea tecnicamente cualquier modificacion</button>
+      </div>
+      <div class="feedback-box" id="fb-q10"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q10')">Reintentar</button>
+    </div>
+
+  </section>
+
+  <div class="page-nav">
+    <a class="btn btn-secondary" href="quiz-desarrollo-2-paradigmas.html">← Anterior: Paradigmas</a>
+    <a class="btn btn-primary" href="quiz-desarrollo-4-plataformas.html">Siguiente: Plataformas →</a>
+  </div>
+
+</div>
+
+<script src="../../js/quiz.js"></script>
+</body>
+</html>

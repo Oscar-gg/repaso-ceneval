@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz — Lenguajes de Programación (Semana Tec)</title>
+  <link rel="stylesheet" href="../../css/styles.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a class="nav-brand" href="../../index.html">EGEL Plus ISOFT</a>
+    <button class="hamburger" onclick="toggleMenu()" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-links" id="navLinks">
+      <a href="../../index.html">Inicio</a>
+      <a href="../../areas/desarrollo/index.html">Desarrollo</a>
+      <a href="quiz-desarrollo-2-paradigmas.html">Quiz Paradigmas</a>
+      <a href="quiz-desarrollo-3-entornos.html">Quiz Entornos</a>
+      <a href="quiz-desarrollo-4-plataformas.html">Quiz Plataformas</a>
+    </div>
+  </div>
+</nav>
+
+<div class="hero" style="background:linear-gradient(135deg,#7b1a1a 0%,#c0392b 100%);">
+  <nav class="breadcrumb">
+    <a href="../../index.html">Inicio</a> ›
+    <a href="../../areas/desarrollo/index.html">Área 3 · Desarrollo</a> ›
+    <span>Quiz Lenguajes de Programación</span>
+  </nav>
+  <h1>Quiz · Lenguajes de Programación</h1>
+  <p>Definición · Programas · Criterios de diseño</p>
+  <div class="badge-row">
+    <span class="badge">10 preguntas</span>
+    <span class="badge">Semana Tec — Presentación 3.1</span>
+  </div>
+</div>
+
+<div class="container">
+
+  <section id="practica">
+    <h2>Práctica <span id="quiz-score"></span></h2>
+
+    <div class="quiz-card" id="q1">
+      <p class="question-text"><strong>1.</strong> Un lenguaje de programación se define formalmente como un conjunto de:</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q1','incorrect','Los algoritmos son procedimientos para resolver problemas, pero no son la definicion formal de un lenguaje de programacion.')">A) Algoritmos para resolver problemas computacionales</button>
+        <button class="option-btn" onclick="answer(this,'q1','correct','Correcto. Un lenguaje de programacion es una convencion o acuerdo que establece reglas para comunicar procesamiento a una computadora y algoritmos entre personas.')">B) Convenciones o acuerdos para comunicar procesamiento a una computadora</button>
+        <button class="option-btn" onclick="answer(this,'q1','incorrect','Las bibliotecas son colecciones de codigo reutilizable, no la definicion del lenguaje en si.')">C) Bibliotecas de funciones predefinidas para cada dominio</button>
+        <button class="option-btn" onclick="answer(this,'q1','incorrect','Los compiladores son herramientas que traducen el lenguaje, no el lenguaje mismo.')">D) Compiladores que traducen codigo fuente a codigo maquina</button>
+      </div>
+      <div class="feedback-box" id="fb-q1"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q1')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q2">
+      <p class="question-text"><strong>2.</strong> Formalmente, un programa se define como una secuencia finita de caracteres tomados de un conjunto de caracteres del lenguaje. ¿Cuáles son los dos conjuntos de caracteres más usados en lenguajes de programación modernos?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q2','incorrect','UTF-8 es una codificacion de caracteres, no un conjunto de caracteres en si; ademas EBCDIC es antiguo y rara vez se usa en lenguajes modernos.')">A) UTF-8 y EBCDIC</button>
+        <button class="option-btn" onclick="answer(this,'q2','incorrect','Base64 es un esquema de codificacion para datos binarios, no un conjunto de caracteres para lenguajes de programacion.')">B) Base64 y ISO-8859</button>
+        <button class="option-btn" onclick="answer(this,'q2','correct','Correcto. Los lenguajes de programacion modernos usan caracteres del conjunto ASCII (127 simbolos) o UNICODE (mas de 100 000 caracteres), siendo UNICODE la extension de ASCII.')">C) ASCII y UNICODE</button>
+        <button class="option-btn" onclick="answer(this,'q2','incorrect','Morse y Baudot son codigos de telecomunicacion, no conjuntos de caracteres utilizados en lenguajes de programacion.')">D) Morse y Baudot</button>
+      </div>
+      <div class="feedback-box" id="fb-q2"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q2')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q3">
+      <p class="question-text"><strong>3.</strong> Además de comunicar instrucciones a una computadora, ¿cuál es el otro propósito fundamental de un lenguaje de programación?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q3','incorrect','Gestionar bases de datos es una aplicacion de los lenguajes, no uno de sus propositos fundamentales de comunicacion.')">A) Gestionar bases de datos relacionales</button>
+        <button class="option-btn" onclick="answer(this,'q3','incorrect','Generar interfaces graficas es una capacidad de ciertas bibliotecas, no el proposito basico del lenguaje.')">B) Generar interfaces graficas de usuario</button>
+        <button class="option-btn" onclick="answer(this,'q3','correct','Correcto. Un lenguaje de programacion sirve para comunicar algoritmos entre personas, facilitando que otros programadores lean, entiendan y mantengan el codigo.')">C) Comunicar algoritmos entre personas</button>
+        <button class="option-btn" onclick="answer(this,'q3','incorrect','Optimizar el uso de memoria es un objetivo de diseno de algunos lenguajes, pero no el proposito comunicacional fundamental.')">D) Optimizar el uso de memoria del hardware</button>
+      </div>
+      <div class="feedback-box" id="fb-q3"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q3')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q4">
+      <p class="question-text"><strong>4.</strong> El criterio de <em>escribibilidad</em> (writability) de un lenguaje evalúa qué tan fácil es:</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q4','incorrect','Leer y comprender codigo existente corresponde al criterio de legibilidad (readability), no a escribibilidad.')">A) Leer y comprender codigo ya escrito</button>
+        <button class="option-btn" onclick="answer(this,'q4','incorrect','Depurar errores en tiempo de ejecucion es parte de la confiabilidad y las herramientas del entorno, no de la escribibilidad.')">B) Depurar errores en tiempo de ejecucion</button>
+        <button class="option-btn" onclick="answer(this,'q4','correct','Correcto. La escribibilidad mide la facilidad con que un programador puede escribir programas en ese lenguaje para un dominio determinado.')">C) Escribir programas en ese lenguaje para un dominio dado</button>
+        <button class="option-btn" onclick="answer(this,'q4','incorrect','Portarlo a distintos sistemas operativos corresponde al criterio de independencia de maquina, no a escribibilidad.')">D) Portar el codigo a distintos sistemas operativos</button>
+      </div>
+      <div class="feedback-box" id="fb-q4"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q4')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q5">
+      <p class="question-text"><strong>5.</strong> La <em>ortogonalidad</em> como criterio de diseño de un lenguaje significa que:</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q5','incorrect','Tener una sintaxis similar al lenguaje natural corresponde mas a la expresividad o simpleza, no especificamente a la ortogonalidad.')">A) La sintaxis del lenguaje se parece al lenguaje natural</button>
+        <button class="option-btn" onclick="answer(this,'q5','correct','Correcto. La ortogonalidad significa que un conjunto pequeno de construcciones primitivas puede combinarse de todas las formas posibles, sin excepciones ni restricciones especiales.')">B) Un conjunto pequeno de primitivas puede combinarse libremente sin excepciones</button>
+        <button class="option-btn" onclick="answer(this,'q5','incorrect','Detectar errores antes de la ejecucion es el criterio de confiabilidad (especificamente verificacion estatica de tipos), no ortogonalidad.')">C) El lenguaje detecta errores en tiempo de compilacion</button>
+        <button class="option-btn" onclick="answer(this,'q5','incorrect','Ejecutarse en cualquier plataforma es el criterio de independencia de maquina, no ortogonalidad.')">D) El lenguaje puede ejecutarse en cualquier plataforma de hardware</button>
+      </div>
+      <div class="feedback-box" id="fb-q5"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q5')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q6">
+      <p class="question-text"><strong>6.</strong> ¿Cuál criterio de diseño requiere que construcciones similares signifiquen cosas similares y que no haya significados especiales dependientes del contexto?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q6','incorrect','La generalidad busca que el lenguaje no tenga restricciones arbitrarias y que sus construcciones se apliquen ampliamente, pero no se enfoca en la consistencia de significados.')">A) Generalidad</button>
+        <button class="option-btn" onclick="answer(this,'q6','correct','Correcto. La uniformidad exige que construcciones similares tengan semantica similar y que no existan excepciones o significados especiales dependientes del contexto.')">B) Uniformidad</button>
+        <button class="option-btn" onclick="answer(this,'q6','incorrect','La expresividad se refiere a la capacidad de expresar operaciones complejas de forma concisa, no a la consistencia semantica entre construcciones similares.')">C) Expresividad</button>
+        <button class="option-btn" onclick="answer(this,'q6','incorrect','La simpleza busca minimizar el numero de conceptos distintos, lo cual es diferente a garantizar que conceptos similares tengan el mismo significado.')">D) Simpleza</button>
+      </div>
+      <div class="feedback-box" id="fb-q6"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q6')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q7">
+      <p class="question-text"><strong>7.</strong> Un lenguaje tiene alta <em>confiabilidad</em> (reliability) cuando:</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q7','incorrect','La velocidad de ejecucion es una caracteristica de desempeno del lenguaje/compilador, no directamente de confiabilidad.')">A) Ejecuta programas a la mayor velocidad posible</button>
+        <button class="option-btn" onclick="answer(this,'q7','incorrect','Tener sintaxis minimalista esta relacionado con la simpleza, no necesariamente con la confiabilidad del lenguaje.')">B) Tiene una sintaxis minimalista y facil de escribir</button>
+        <button class="option-btn" onclick="answer(this,'q7','correct','Correcto. La confiabilidad implica que el lenguaje ayuda a evitar errores (verificacion de tipos, manejo de excepciones, gestion de memoria segura) y que los errores se detectan lo antes posible.')">C) Ayuda a evitar errores y facilita su deteccion temprana</button>
+        <button class="option-btn" onclick="answer(this,'q7','incorrect','Ejecutarse en multiples plataformas es el criterio de independencia de maquina, no confiabilidad.')">D) Puede compilarse en cualquier sistema operativo</button>
+      </div>
+      <div class="feedback-box" id="fb-q7"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q7')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q8">
+      <p class="question-text"><strong>8.</strong> El criterio de <em>definición precisa</em> exige que el lenguaje tenga:</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q8','incorrect','Muchas palabras reservadas facilita ciertos dominios pero no es lo que exige el criterio de definicion precisa.')">A) Muchas palabras reservadas para cada dominio de aplicacion</button>
+        <button class="option-btn" onclick="answer(this,'q8','incorrect','Generacion automatica de documentacion es una herramienta del ecosistema, no parte de la definicion formal del lenguaje.')">B) Herramientas para generar documentacion automaticamente</button>
+        <button class="option-btn" onclick="answer(this,'q8','correct','Correcto. La definicion precisa requiere que la semantica y la sintaxis del lenguaje esten formalmente documentadas sin ambiguedades, de modo que no dependan de una implementacion particular.')">C) Semantica y sintaxis formalmente documentadas sin ambiguedades</button>
+        <button class="option-btn" onclick="answer(this,'q8','incorrect','Un gran numero de bibliotecas estandar es parte del ecosistema, no de la definicion formal del lenguaje.')">D) Un gran numero de bibliotecas estandar disponibles</button>
+      </div>
+      <div class="feedback-box" id="fb-q8"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q8')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q9">
+      <p class="question-text"><strong>9.</strong> La <em>independencia de máquina</em> como criterio de diseño implica que:</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q9','incorrect','Compilar mas rapidamente es un atributo de desempeno del compilador, no el significado de independencia de maquina.')">A) El compilador puede generar codigo mas rapidamente</button>
+        <button class="option-btn" onclick="answer(this,'q9','incorrect','No requerir sistema operativo es una caracteristica de lenguajes embebidos de muy bajo nivel, no el concepto general de independencia de maquina.')">B) El lenguaje no requiere sistema operativo para ejecutarse</button>
+        <button class="option-btn" onclick="answer(this,'q9','correct','Correcto. La independencia de maquina significa que los programas escritos en el lenguaje pueden ejecutarse en distintas plataformas de hardware sin modificaciones al codigo fuente.')">C) Los programas pueden ejecutarse en distintas plataformas sin modificar el codigo fuente</button>
+        <button class="option-btn" onclick="answer(this,'q9','incorrect','Acceder directamente al hardware es caracteristica de lenguajes de bajo nivel como ensamblador o C, lo cual es lo opuesto a independencia de maquina.')">D) El lenguaje puede acceder directamente al hardware sin intermediarios</button>
+      </div>
+      <div class="feedback-box" id="fb-q9"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q9')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q10">
+      <p class="question-text"><strong>10.</strong> Un lenguaje con alta <em>expresividad</em> permite:</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q10','incorrect','Detectar todos los errores en compilacion corresponde a la confiabilidad y verificacion de tipos, no a la expresividad.')">A) Detectar todos los errores antes de ejecutar el programa</button>
+        <button class="option-btn" onclick="answer(this,'q10','incorrect','Ejecutarse sin compilador es una caracteristica de lenguajes interpretados, no el significado de expresividad.')">B) Ejecutarse directamente sin necesidad de compilador</button>
+        <button class="option-btn" onclick="answer(this,'q10','incorrect','Escribir programas sin conocer matematicas es mas cercano a la legibilidad y simpleza que a la expresividad.')">C) Escribir programas sin necesidad de conocer matematicas</button>
+        <button class="option-btn" onclick="answer(this,'q10','correct','Correcto. La expresividad permite representar operaciones complejas de forma concisa y natural, reduciendo la cantidad de codigo necesario para expresar una idea.')">D) Representar operaciones complejas de forma concisa y natural</button>
+      </div>
+      <div class="feedback-box" id="fb-q10"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q10')">Reintentar</button>
+    </div>
+
+  </section>
+
+  <div class="page-nav">
+    <span></span>
+    <a class="btn btn-primary" href="quiz-desarrollo-2-paradigmas.html">Siguiente: Paradigmas →</a>
+  </div>
+
+</div>
+
+<script src="../../js/quiz.js"></script>
+</body>
+</html>

@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz — Tipos de Requerimientos (Semana Tec)</title>
+  <link rel="stylesheet" href="../../css/styles.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a class="nav-brand" href="../../index.html">EGEL Plus ISOFT</a>
+    <button class="hamburger" onclick="toggleMenu()" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-links" id="navLinks">
+      <a href="../../index.html">Inicio</a>
+      <a href="../../areas/analisis/index.html">Análisis</a>
+      <a href="quiz-analisis-2-tecnicas.html">Quiz Técnicas</a>
+      <a href="quiz-analisis-3-documentacion.html">Quiz Documentación</a>
+    </div>
+  </div>
+</nav>
+
+<div class="hero" style="background:linear-gradient(135deg,#1a5c3a 0%,#2e8653 100%);">
+  <nav class="breadcrumb">
+    <a href="../../index.html">Inicio</a> ›
+    <a href="../../areas/analisis/index.html">Área 1 · Análisis</a> ›
+    <span>Quiz Tipos de Requerimientos</span>
+  </nav>
+  <h1>Quiz · Tipos de Requerimientos</h1>
+  <p>Requerimientos funcionales y no funcionales · Calidad · Seguridad</p>
+  <div class="badge-row">
+    <span class="badge">10 preguntas</span>
+    <span class="badge">Semana Tec — Presentación 1</span>
+  </div>
+</div>
+
+<div class="container">
+
+  <section id="practica">
+    <h2>Práctica <span id="quiz-score"></span></h2>
+
+    <div class="quiz-card" id="q1">
+      <p class="question-text"><strong>1.</strong> Segun Wiegers (2013), un requerimiento es una condicion o capacidad que necesita un usuario para resolver un problema o alcanzar un objetivo. ¿Cuál de los siguientes enunciados es un requerimiento de software valido?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q1','incorrect','Eso es una decision de diseno o restriccion tecnologica, no un requerimiento que exprese una necesidad del usuario o del sistema.')">A) El sistema sera desarrollado con Java 17.</button>
+        <button class="option-btn" onclick="answer(this,'q1','correct','Correcto. Este enunciado expresa una capacidad que el sistema debe proveer para que el usuario resuelva una necesidad concreta y verificable.')">B) El sistema debe permitir al usuario registrar una nueva orden de compra.</button>
+        <button class="option-btn" onclick="answer(this,'q1','incorrect','Ese es un objetivo de negocio, no un requerimiento especifico del sistema que pueda verificarse directamente.')">C) El proyecto debe incrementar las ventas un 20%.</button>
+        <button class="option-btn" onclick="answer(this,'q1','incorrect','El nombre del producto es una decision comercial, no una condicion o capacidad verificable del software.')">D) El producto se llamara SalesApp v2.</button>
+      </div>
+      <div class="feedback-box" id="fb-q1"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q1')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q2">
+      <p class="question-text"><strong>2.</strong> ¿Cuál de las siguientes caracteristicas de calidad garantiza que un requerimiento puede confirmarse mediante pruebas, inspeccion, demostracion o analisis?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q2','incorrect','La trazabilidad significa que el requerimiento puede vincularse a su origen y a los artefactos que lo implementan; no equivale a poder probarlo.')">A) Trazable</button>
+        <button class="option-btn" onclick="answer(this,'q2','incorrect','La factibilidad indica que el requerimiento puede implementarse dentro de las restricciones del proyecto, no que sea comprobable con pruebas.')">B) Factible</button>
+        <button class="option-btn" onclick="answer(this,'q2','incorrect','La necesidad indica que el requerimiento es realmente necesario y no debe eliminarse; no se refiere a la posibilidad de probarlo.')">C) Necesario</button>
+        <button class="option-btn" onclick="answer(this,'q2','correct','Correcto. Verificable exige que exista un metodo concreto (prueba, inspeccion, demo o analisis) para confirmar que el requerimiento fue satisfecho.')">D) Verificable</button>
+      </div>
+      <div class="feedback-box" id="fb-q2"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q2')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q3">
+      <p class="question-text"><strong>3.</strong> El requerimiento: "El sistema debe permitir al usuario buscar un producto por nombre o categoria" es un ejemplo de requerimiento funcional de tipo:</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q3','correct','Correcto. Los requerimientos funcionales de proceso describen acciones que el sistema debe ejecutar en respuesta a entradas o eventos del usuario.')">A) De proceso</button>
+        <button class="option-btn" onclick="answer(this,'q3','incorrect','Los requerimientos de datos describen la estructura, formato y almacenamiento de la informacion, no las acciones que realiza el sistema.')">B) De datos</button>
+        <button class="option-btn" onclick="answer(this,'q3','incorrect','Los requerimientos de interfaz de usuario describen la presentacion visual y los controles de la pantalla, no las operaciones de busqueda.')">C) De interfaz de usuario</button>
+        <button class="option-btn" onclick="answer(this,'q3','incorrect','Los requerimientos de interfaz externa describen como el sistema interactua con otros sistemas externos, no con el usuario.')">D) De interfaz externa</button>
+      </div>
+      <div class="feedback-box" id="fb-q3"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q3')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q4">
+      <p class="question-text"><strong>4.</strong> Segun la clasificacion de Sommerville (2016), el requerimiento: "El sistema debe seguir los lineamientos de la politica de privacidad interna de la empresa" pertenece a los requerimientos no funcionales de tipo:</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q4','incorrect','Los requerimientos de producto son atributos que el propio software debe tener en tiempo de ejecucion, como velocidad o confiabilidad.')">A) De producto</button>
+        <button class="option-btn" onclick="answer(this,'q4','correct','Correcto. Los requerimientos organizacionales se derivan de politicas, procedimientos y estandares internos de la organizacion que desarrolla o usa el sistema.')">B) Organizacionales</button>
+        <button class="option-btn" onclick="answer(this,'q4','incorrect','Los requerimientos externos provienen de fuentes fuera de la organizacion, como regulaciones gubernamentales o normas de la industria.')">C) Externos</button>
+        <button class="option-btn" onclick="answer(this,'q4','incorrect','Los requerimientos de interfaz de usuario pertenecen a los requerimientos funcionales, no a la clasificacion de NFR de Sommerville.')">D) De interfaz</button>
+      </div>
+      <div class="feedback-box" id="fb-q4"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q4')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q5">
+      <p class="question-text"><strong>5.</strong> La triada CIA de seguridad garantiza tres propiedades fundamentales. ¿Cuál opcion las describe correctamente?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q5','incorrect','La descripcion mezcla conceptos: la integridad no se refiere al acceso, sino a que los datos no sean alterados sin autorizacion.')">A) Confidencialidad: acceso solo a usuarios autorizados; Integridad: acceso a los datos siempre disponible; Disponibilidad: datos no alterados.</button>
+        <button class="option-btn" onclick="answer(this,'q5','incorrect','Los conceptos estan intercambiados: disponibilidad no significa que los datos son secretos; eso es Confidencialidad.')">B) Confidencialidad: datos no alterados; Integridad: acceso continuo al sistema; Disponibilidad: datos secretos.</button>
+        <button class="option-btn" onclick="answer(this,'q5','correct','Correcto. Confidencialidad protege la privacidad de los datos; Integridad garantiza que no sean alterados sin autorizacion; Disponibilidad asegura que el sistema este accesible cuando se necesita.')">C) Confidencialidad: privacidad de los datos; Integridad: datos no alterados sin autorizacion; Disponibilidad: sistema accesible cuando se necesita.</button>
+        <button class="option-btn" onclick="answer(this,'q5','incorrect','El no repudio es una propiedad adicional de seguridad, no forma parte de las tres propiedades CIA.')">D) Confidencialidad: privacidad; Integridad: no repudio; Disponibilidad: acceso continuo.</button>
+      </div>
+      <div class="feedback-box" id="fb-q5"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q5')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q6">
+      <p class="question-text"><strong>6.</strong> El requerimiento: "El sistema debe cifrar todos los datos en reposo utilizando AES-256" es un requerimiento:</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q6','incorrect','Un requerimiento funcional describe lo que el sistema debe hacer (una accion observable), no como debe comportarse en terminos de seguridad.')">A) Funcional, porque describe una accion del sistema.</button>
+        <button class="option-btn" onclick="answer(this,'q6','incorrect','Un requerimiento de dominio proviene de las reglas del dominio de negocio, no de la necesidad de proteger la informacion mediante cifrado.')">B) De dominio, porque pertenece al campo de negocios del cliente.</button>
+        <button class="option-btn" onclick="answer(this,'q6','correct','Correcto. Es un requerimiento no funcional de seguridad (Confidencialidad), ya que especifica una restriccion sobre como el sistema debe proteger los datos, no una funcionalidad per se.')">C) No funcional de seguridad, porque especifica una restriccion de proteccion de datos.</button>
+        <button class="option-btn" onclick="answer(this,'q6','incorrect','Un requerimiento de usuario expresa las necesidades en lenguaje del usuario, no una especificacion tecnica de cifrado.')">D) De usuario, porque lo pide directamente el cliente.</button>
+      </div>
+      <div class="feedback-box" id="fb-q6"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q6')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q7">
+      <p class="question-text"><strong>7.</strong> ¿Que propiedad de seguridad garantiza que una parte no pueda negar haber enviado o recibido un mensaje o haber realizado una transaccion?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q7','incorrect','La confidencialidad protege que los datos sean accedidos solo por personas autorizadas; no garantiza que las partes no puedan negar sus acciones.')">A) Confidencialidad</button>
+        <button class="option-btn" onclick="answer(this,'q7','incorrect','La disponibilidad garantiza que el sistema este accesible; no tiene relacion con la capacidad de negar una transaccion.')">B) Disponibilidad</button>
+        <button class="option-btn" onclick="answer(this,'q7','incorrect','La integridad asegura que los datos no sean alterados; no impide que una parte niegue su participacion en una transaccion.')">C) Integridad</button>
+        <button class="option-btn" onclick="answer(this,'q7','correct','Correcto. El No repudio garantiza que una parte no puede negar haber enviado, recibido o realizado una accion; se logra mediante firmas digitales y registros de auditoria.')">D) No repudio</button>
+      </div>
+      <div class="feedback-box" id="fb-q7"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q7')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q8">
+      <p class="question-text"><strong>8.</strong> Un NFR establece: "El sistema debe procesar el 95% de las transacciones en menos de 2 segundos bajo una carga de 500 usuarios concurrentes." ¿Que caracteristica de calidad cumple este requerimiento que los NFR mal redactados suelen incumplir?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q8','incorrect','La trazabilidad se refiere a poder vincular el requerimiento con su origen; el ejemplo muestra valores concretos, no la fuente del requerimiento.')">A) Trazable, porque se puede vincular a un caso de uso.</button>
+        <button class="option-btn" onclick="answer(this,'q8','incorrect','La consistencia indica que el requerimiento no contradice a otros; el ejemplo muestra valores numericos concretos, no la ausencia de contradicciones.')">B) Consistente, porque no contradice otros requerimientos.</button>
+        <button class="option-btn" onclick="answer(this,'q8','correct','Correcto. Al especificar 95%, 2 segundos y 500 usuarios concurrentes, el requerimiento es verificable y medible; dos caracteristicas que los NFR suelen incumplir cuando se redactan de forma vaga.')">C) Verificable y medible, porque define criterios concretos que pueden comprobarse con pruebas.</button>
+        <button class="option-btn" onclick="answer(this,'q8','incorrect','La completitud se refiere al conjunto total de los requerimientos del sistema, no a la calidad de un requerimiento individual con criterios numericos.')">D) Completo, porque incluye todos los escenarios posibles del sistema.</button>
+      </div>
+      <div class="feedback-box" id="fb-q8"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q8')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q9">
+      <p class="question-text"><strong>9.</strong> La calidad interna de un producto de software se diferencia de la calidad externa en que:</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q9','incorrect','Es al reves: la calidad externa se mide durante la ejecucion del sistema; la interna se evalua sobre artefactos estaticos sin ejecutarlos.')">A) La calidad interna se mide durante la ejecucion del sistema; la externa se evalua sobre el codigo sin ejecutarlo.</button>
+        <button class="option-btn" onclick="answer(this,'q9','correct','Correcto. La calidad interna se evalua sobre artefactos estaticos del software (codigo, diseno, documentacion) sin ejecutarlo; la calidad externa mide el comportamiento del sistema en ejecucion desde la perspectiva del usuario.')">B) La calidad interna se evalua sobre artefactos sin ejecutarlos; la externa mide el comportamiento en ejecucion percibido por el usuario.</button>
+        <button class="option-btn" onclick="answer(this,'q9','incorrect','La calidad en uso es una tercera categoria relacionada con la experiencia del usuario en contextos reales; no es sinonimo de calidad externa.')">C) La calidad externa es lo mismo que calidad en uso; ambas se miden exclusivamente con usuarios en produccion.</button>
+        <button class="option-btn" onclick="answer(this,'q9','incorrect','La calidad interna no mide el rendimiento del sistema; se refiere a atributos del codigo como mantenibilidad y complejidad ciclomatica.')">D) La calidad interna mide el rendimiento del sistema; la externa mide la satisfaccion del cliente.</button>
+      </div>
+      <div class="feedback-box" id="fb-q9"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q9')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q10">
+      <p class="question-text"><strong>10.</strong> La caracteristica de calidad de requerimientos que establece que el requerimiento puede implementarse dentro de los limites de tiempo, presupuesto y tecnologia disponibles se denomina:</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q10','incorrect','La necesidad indica que el requerimiento es realmente necesario; no se relaciona con los limites del proyecto.')">A) Necesario</button>
+        <button class="option-btn" onclick="answer(this,'q10','incorrect','La verificabilidad se refiere a la posibilidad de comprobar el cumplimiento del requerimiento, no a las restricciones del proyecto.')">B) Verificable</button>
+        <button class="option-btn" onclick="answer(this,'q10','incorrect','La prioridad indica la importancia relativa del requerimiento frente a otros, no si puede realizarse dentro de las restricciones del proyecto.')">C) Priorizado</button>
+        <button class="option-btn" onclick="answer(this,'q10','correct','Correcto. La factibilidad (viabilidad) exige que el requerimiento sea realizable dentro de las restricciones conocidas de tiempo, costo y tecnologia del proyecto.')">D) Factible</button>
+      </div>
+      <div class="feedback-box" id="fb-q10"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q10')">Reintentar</button>
+    </div>
+
+  </section>
+
+  <div class="page-nav">
+    <a href="../../areas/analisis/index.html" class="btn btn-secondary">← Área 1 · Análisis</a>
+    <a href="quiz-analisis-2-tecnicas.html" class="btn btn-primary">Quiz Técnicas →</a>
+  </div>
+
+</div>
+
+<script src="../../js/quiz.js"></script>
+</body>
+</html>

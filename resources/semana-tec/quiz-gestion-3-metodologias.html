@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz — Metodologías de Desarrollo (Semana Tec)</title>
+  <link rel="stylesheet" href="../../css/styles.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a class="nav-brand" href="../../index.html">EGEL Plus ISOFT</a>
+    <button class="hamburger" onclick="toggleMenu()" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-links" id="navLinks">
+      <a href="../../index.html">Inicio</a>
+      <a href="../../areas/gestion/index.html">Gestión</a>
+      <a href="quiz-gestion-1-tiempos-costos-riesgo.html">Quiz Tiempos y Costos</a>
+      <a href="quiz-gestion-2-calidad.html">Quiz Calidad</a>
+    </div>
+  </div>
+</nav>
+
+<div class="hero" style="background:linear-gradient(135deg,#2c1a5c 0%,#6a2fa0 100%);">
+  <nav class="breadcrumb">
+    <a href="../../index.html">Inicio</a> ›
+    <a href="../../areas/gestion/index.html">Área 4 · Gestión</a> ›
+    <span>Quiz Metodologías de Desarrollo</span>
+  </nav>
+  <h1>Quiz · Metodologías de Desarrollo</h1>
+  <p>Clásicas · Ágiles · Scrum · XP · RUP · OpenUP</p>
+  <div class="badge-row">
+    <span class="badge">10 preguntas</span>
+    <span class="badge">Semana Tec — Presentación 4.3</span>
+  </div>
+</div>
+
+<div class="container">
+
+  <section id="practica">
+    <h2>Práctica <span id="quiz-score"></span></h2>
+
+    <div class="quiz-card" id="q1">
+      <p class="question-text"><strong>1.</strong> El modelo en Cascada fue propuesto por Winston Royce en 1970. ¿Cuál es su característica principal que lo distingue de los modelos iterativos?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q1','incorrect','Las iteraciones cortas con entrega frecuente son la caracteristica de las metodologias agiles, no del modelo en Cascada.')">A) Se basa en iteraciones cortas con entrega continua de valor al cliente</button>
+        <button class="option-btn" onclick="answer(this,'q1','correct','Correcto. El modelo en Cascada organiza el desarrollo en fases secuenciales (requisitos → diseno → implementacion → pruebas → despliegue → mantenimiento) donde cada fase debe completarse antes de iniciar la siguiente, lo que lo hace rigido pero predecible para proyectos con requisitos estables.')">B) Las fases son secuenciales; cada una debe completarse antes de iniciar la siguiente</button>
+        <button class="option-btn" onclick="answer(this,'q1','incorrect','La colaboracion continua con el cliente es un valor del Manifiesto Agil, no una caracteristica definitoria del modelo en Cascada.')">C) Promueve la colaboracion continua del cliente a lo largo del desarrollo</button>
+        <button class="option-btn" onclick="answer(this,'q1','incorrect','La prototipacion rapida es una caracteristica del modelo de Prototipado, no del Cascada original de Royce.')">D) Usa prototipacion rapida para validar requisitos antes de disenar</button>
+      </div>
+      <div class="feedback-box" id="fb-q1"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q1')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q2">
+      <p class="question-text"><strong>2.</strong> El Manifiesto Ágil establece cuatro valores. ¿Cuál de los siguientes representa correctamente uno de esos valores?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q2','incorrect','Maximizar documentacion no corresponde al Manifiesto Agil; por el contrario, el manifiesto valora el software funcionando sobre documentacion exhaustiva.')">A) Maximizar la documentacion tecnica sobre el software funcionando</button>
+        <button class="option-btn" onclick="answer(this,'q2','incorrect','Seguir un plan rigido por encima de responder al cambio contradice uno de los cuatro valores del Manifiesto Agil.')">B) Seguir un plan rigido por encima de responder al cambio</button>
+        <button class="option-btn" onclick="answer(this,'q2','incorrect','La negociacion contractual exhaustiva es lo opuesto al valor agil que prefiere la colaboracion con el cliente sobre la negociacion de contratos.')">C) Priorizar la negociacion contractual exhaustiva sobre la colaboracion con el cliente</button>
+        <button class="option-btn" onclick="answer(this,'q2','correct','Correcto. Uno de los cuatro valores del Manifiesto Agil (2001) es valorar a los individuos e interacciones sobre procesos y herramientas. Los otros tres son: software funcionando sobre documentacion exhaustiva, colaboracion con el cliente sobre negociacion de contratos, y respuesta al cambio sobre seguir un plan.')">D) Valorar a los individuos e interacciones sobre procesos y herramientas</button>
+      </div>
+      <div class="feedback-box" id="fb-q2"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q2')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q3">
+      <p class="question-text"><strong>3.</strong> En Scrum, ¿cuáles son los tres roles oficiales del marco de trabajo?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q3','incorrect','Arquitecto y Tester son roles comunes en equipos de software, pero no son roles oficiales definidos por el marco de trabajo Scrum.')">A) Product Owner, Arquitecto y Tester</button>
+        <button class="option-btn" onclick="answer(this,'q3','incorrect','Gerente de Proyecto no es un rol en Scrum; la Guia de Scrum define tres roles especificos sin incluir al gerente de proyecto tradicional.')">B) Gerente de Proyecto, Scrum Master y Equipo de Desarrollo</button>
+        <button class="option-btn" onclick="answer(this,'q3','correct','Correcto. Los tres roles de Scrum son: Product Owner (responsable del Product Backlog y del valor del producto), Scrum Master (facilitador y guardian del proceso Scrum) y Developers (equipo que crea el Incremento cada Sprint).')">C) Product Owner, Scrum Master y Developers (equipo de desarrollo)</button>
+        <button class="option-btn" onclick="answer(this,'q3','incorrect','El Sponsor es un rol externo al equipo Scrum; los stakeholders existen pero no son roles internos del marco Scrum.')">D) Product Owner, Sponsor y Equipo Scrum</button>
+      </div>
+      <div class="feedback-box" id="fb-q3"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q3')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q4">
+      <p class="question-text"><strong>4.</strong> ¿Cuáles son los tres artefactos oficiales definidos por la Guía de Scrum?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q4','incorrect','El Diagrama de Gantt y los Casos de Uso son artefactos de otras metodologias; no son artefactos de Scrum.')">A) Diagrama de Gantt, Casos de Uso y Lista de Defectos</button>
+        <button class="option-btn" onclick="answer(this,'q4','incorrect','La Agenda del Daily y las Actas de Reunion no son artefactos de Scrum; son documentos de gestion generales.')">B) Agenda del Daily, Sprint Goal y Acta de Reunion</button>
+        <button class="option-btn" onclick="answer(this,'q4','correct','Correcto. Los tres artefactos de Scrum son: Product Backlog (lista ordenada de todo lo que se necesita en el producto), Sprint Backlog (elementos del Product Backlog seleccionados para el Sprint mas el plan para cumplirlos) e Incremento (suma de todos los elementos del Product Backlog completados durante el Sprint).')">C) Product Backlog, Sprint Backlog e Incremento</button>
+        <button class="option-btn" onclick="answer(this,'q4','incorrect','La Vision del Producto y el Roadmap son herramientas de planificacion de producto, pero no son los tres artefactos oficiales de Scrum.')">D) Vision del Producto, Roadmap y Definition of Done</button>
+      </div>
+      <div class="feedback-box" id="fb-q4"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q4')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q5">
+      <p class="question-text"><strong>5.</strong> ¿Qué característica distingue principalmente a Extreme Programming (XP) de otras metodologías ágiles como Scrum?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q5','incorrect','La gestion del Product Backlog es una practica de Scrum; XP se centra en aspectos tecnicos, no en la gestion del backlog.')">A) Proporciona un marco para gestionar el Product Backlog con sprints</button>
+        <button class="option-btn" onclick="answer(this,'q5','incorrect','El flujo visual con limites WIP es la caracteristica definitoria de Kanban, no de XP.')">B) Usa un tablero visual con limites de trabajo en progreso (WIP)</button>
+        <button class="option-btn" onclick="answer(this,'q5','correct','Correcto. XP se distingue por su enfasis en las practicas tecnicas de ingenieria de software: TDD (desarrollo guiado por pruebas), pair programming (programacion en parejas), integracion continua, diseno simple, refactoring y releases pequenos y frecuentes.')">C) Hace enfasis en las practicas tecnicas de ingenieria: TDD, pair programming e integracion continua</button>
+        <button class="option-btn" onclick="answer(this,'q5','incorrect','Organizar el desarrollo en cuatro fases (inicio, elaboracion, construccion, transicion) es la estructura de RUP, no de XP.')">D) Organiza el proyecto en cuatro fases: inicio, elaboracion, construccion y transicion</button>
+      </div>
+      <div class="feedback-box" id="fb-q5"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q5')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q6">
+      <p class="question-text"><strong>6.</strong> Feature Driven Development (FDD) fue creado por De Luca y Coad en 1997. ¿Para qué tipo de contexto fue diseñado principalmente?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q6','incorrect','FDD no fue disenado para equipos de 2 o 3 personas; fue concebido para equipos mas grandes donde otras metodologias agiles pueden ser insuficientes.')">A) Equipos muy pequenos de 2 a 3 desarrolladores con requisitos cambiantes</button>
+        <button class="option-btn" onclick="answer(this,'q6','correct','Correcto. FDD fue disenado para equipos mas grandes (decenas o cientos de desarrolladores) que necesitan estructura, pero conservando principios agiles. Organiza el trabajo en features (funcionalidades pequenas) con iteraciones de 2 semanas, permitiendo escalar la agilidad.')">B) Equipos grandes que necesitan estructura escalable, trabajando en iteraciones de 2 semanas por feature</button>
+        <button class="option-btn" onclick="answer(this,'q6','incorrect','Los proyectos gubernamentales con contratos fijos y requisitos inamovibles se adaptan mejor a metodologias en cascada; FDD es una metodologia agil iterativa.')">C) Proyectos gubernamentales con contratos fijos y requisitos inamovibles</button>
+        <button class="option-btn" onclick="answer(this,'q6','incorrect','El hardware embebido con restricciones de tiempo real no es el contexto para el que fue disenado FDD.')">D) Sistemas embebidos de tiempo real con restricciones de hardware severas</button>
+      </div>
+      <div class="feedback-box" id="fb-q6"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q6')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q7">
+      <p class="question-text"><strong>7.</strong> Kanban se diferencia de Scrum principalmente porque:</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q7','incorrect','Sprints con objetivos fijos son una caracteristica de Scrum, no de Kanban que tiene flujo continuo sin iteraciones fijas.')">A) Usa sprints con objetivos fijos y ceremonias de planificacion y retrospectiva obligatorias</button>
+        <button class="option-btn" onclick="answer(this,'q7','incorrect','Los tres roles formales (PO, SM, Developers) son de Scrum; Kanban no prescribe roles especificos.')">B) Define tres roles formales: Product Owner, Scrum Master y Desarrolladores</button>
+        <button class="option-btn" onclick="answer(this,'q7','correct','Correcto. Kanban gestiona el trabajo mediante flujo continuo (sin iteraciones o sprints fijos), con un tablero visual que limita el Work in Progress (WIP) por columna para identificar cuellos de botella y mejorar el flujo.')">C) Gestiona el trabajo como flujo continuo sin iteraciones fijas, limitando el Work in Progress por columna</button>
+        <button class="option-btn" onclick="answer(this,'q7','incorrect','La planificacion de releases con estimaciones en Story Points es una practica mas asociada a Scrum y XP que a Kanban.')">D) Usa estimaciones en Story Points para planificar releases trimestrales</button>
+      </div>
+      <div class="feedback-box" id="fb-q7"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q7')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q8">
+      <p class="question-text"><strong>8.</strong> La metodología Crystal de Alistair Cockburn organiza sus variantes (Crystal Clear, Crystal Yellow, Crystal Orange…) según:</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q8','incorrect','El tipo de arquitectura (microservicios vs. monolito) no es el criterio de clasificacion de Crystal; el criterio es el tamano del equipo y la criticidad del sistema.')">A) El tipo de arquitectura del sistema (microservicios, monolito, etc.)</button>
+        <button class="option-btn" onclick="answer(this,'q8','incorrect','La metodologia agil base elegida no es el criterio de Crystal; Crystal es una familia propia, no una extension de Scrum o XP.')">B) La metodologia agil base elegida por el equipo (Scrum, XP, etc.)</button>
+        <button class="option-btn" onclick="answer(this,'q8','incorrect','El presupuesto del proyecto no es el criterio de clasificacion de Crystal.')">C) El presupuesto disponible para el proyecto de software</button>
+        <button class="option-btn" onclick="answer(this,'q8','correct','Correcto. Crystal clasifica sus variantes segun dos dimensiones: el tamano del equipo (mas integrantes requieren mas comunicacion formal) y la criticidad del sistema (nivel de dano que un fallo causaria: perdida de confort, dinero, vida, etc.). A mayor criticidad y tamano, mas rigurosa es la variante Crystal.')">D) El tamano del equipo y la criticidad del sistema (nivel de dano potencial de un fallo)</button>
+      </div>
+      <div class="feedback-box" id="fb-q8"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q8')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q9">
+      <p class="question-text"><strong>9.</strong> El Proceso Unificado de Rational (RUP) organiza el desarrollo en cuatro fases. ¿Cuál es el orden correcto?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q9','incorrect','Empezar por Construccion no es el orden de RUP; RUP siempre comienza con la fase de Inicio para establecer la viabilidad del proyecto.')">A) Construccion → Elaboracion → Inicio → Transicion</button>
+        <button class="option-btn" onclick="answer(this,'q9','incorrect','Este orden invierte la secuencia de RUP; la Transicion es la ultima fase, no la segunda.')">B) Inicio → Transicion → Elaboracion → Construccion</button>
+        <button class="option-btn" onclick="answer(this,'q9','correct','Correcto. Las cuatro fases de RUP en orden son: Inicio (Inception) — se establece el caso de negocio y la viabilidad; Elaboracion — se define la arquitectura base y se mitigan los riesgos principales; Construccion — se desarrolla el producto de forma iterativa; Transicion — se despliega el producto a los usuarios finales.')">C) Inicio → Elaboracion → Construccion → Transicion</button>
+        <button class="option-btn" onclick="answer(this,'q9','incorrect','Elaboracion no precede a Inicio en RUP; el proyecto siempre arranca con la fase de Inicio.')">D) Elaboracion → Inicio → Construccion → Transicion</button>
+      </div>
+      <div class="feedback-box" id="fb-q9"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q9')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q10">
+      <p class="question-text"><strong>10.</strong> OpenUP (Open Unified Process) se distingue de RUP principalmente porque:</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q10','incorrect','OpenUP no se basa en fases en cascada; es un proceso iterativo e incremental, igual que RUP, pero mas ligero.')">A) Utiliza un modelo en cascada puro sin iteraciones</button>
+        <button class="option-btn" onclick="answer(this,'q10','incorrect','OpenUP no requiere herramientas IBM; fue desarrollado por la comunidad Eclipse como proceso de codigo abierto, independiente de proveedores.')">B) Requiere las herramientas propietarias de IBM para su implementacion</button>
+        <button class="option-btn" onclick="answer(this,'q10','incorrect','Kanban es una metodologia diferente; OpenUP no adopta el tablero Kanban ni los limites WIP como mecanismo central.')">C) Adopta el tablero Kanban y los limites WIP como mecanismo central de gestion</button>
+        <button class="option-btn" onclick="answer(this,'q10','correct','Correcto. OpenUP es una version ligera, minimalista y de codigo abierto del Proceso Unificado, desarrollada por la comunidad Eclipse. Es iterativo e incremental como RUP, pero mucho mas agil y accesible, con menos artefactos, roles y guias obligatorias. Es agnóstico a herramientas y aplicable a equipos pequenos.')">D) Es una version ligera y de codigo abierto del Proceso Unificado, sin dependencia de herramientas propietarias</button>
+      </div>
+      <div class="feedback-box" id="fb-q10"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q10')">Reintentar</button>
+    </div>
+
+  </section>
+
+  <div class="page-nav">
+    <a class="btn btn-secondary" href="quiz-gestion-2-calidad.html">← Anterior: Calidad</a>
+    <span></span>
+  </div>
+
+</div>
+
+<script src="../../js/quiz.js"></script>
+</body>
+</html>

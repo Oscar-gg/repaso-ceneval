@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz — Diseño de Interfaces (Semana Tec)</title>
+  <link rel="stylesheet" href="../../css/styles.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a class="nav-brand" href="../../index.html">EGEL Plus ISOFT</a>
+    <button class="hamburger" onclick="toggleMenu()" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-links" id="navLinks">
+      <a href="../../index.html">Inicio</a>
+      <a href="../../areas/diseno/index.html">Diseño</a>
+      <a href="quiz-1-arquitectonico.html">Quiz Arquitectónico</a>
+      <a href="quiz-2-modulos-uml.html">Quiz UML</a>
+    </div>
+  </div>
+</nav>
+
+<div class="hero" style="background:linear-gradient(135deg,#1a3a5c 0%,#2e86c1 100%);">
+  <nav class="breadcrumb">
+    <a href="../../index.html">Inicio</a> ›
+    <a href="../../areas/diseno/index.html">Área 2 · Diseño</a> ›
+    <span>Quiz Diseño de Interfaces</span>
+  </nav>
+  <h1>Quiz · Diseño de Interfaces</h1>
+  <p>Usabilidad · Heurísticas de Nielsen · Prototipos · Principios DRY / KISS / YAGNI</p>
+  <div class="badge-row">
+    <span class="badge">10 preguntas</span>
+    <span class="badge">Semana Tec — Presentación 3</span>
+  </div>
+</div>
+
+<div class="container">
+
+  <section id="practica">
+    <h2>Práctica <span id="quiz-score"></span></h2>
+
+    <div class="quiz-card" id="q1">
+      <p class="question-text"><strong>1.</strong> Según Jakob Nielsen, ¿cuáles son las cinco medidas de usabilidad?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q1','incorrect','Esas son características de accesibilidad (WCAG), no las cinco medidas de usabilidad de Nielsen.')">A) Perceptible, operable, comprensible, robusto, accesible.</button>
+        <button class="option-btn" onclick="answer(this,'q1','correct','Correcto. Nielsen define 5 medidas: Aprendizaje (facilidad de aprender), Eficiencia (velocidad de tareas), Memorabilidad (retención), Errores (tasa y severidad) y Satisfacción (subjetiva).')">B) Aprendizaje, eficiencia, memorabilidad, errores y satisfacción.</button>
+        <button class="option-btn" onclick="answer(this,'q1','incorrect','Esos son atributos de calidad de software ISO 25010, no las medidas de usabilidad de Nielsen.')">C) Funcionalidad, confiabilidad, usabilidad, eficiencia, mantenibilidad.</button>
+        <button class="option-btn" onclick="answer(this,'q1','incorrect','Consistencia y retroalimentación son heurísticas de diseño, no las cinco medidas de usabilidad.')">D) Consistencia, retroalimentación, flexibilidad, eficiencia, satisfacción.</button>
+      </div>
+      <div class="feedback-box" id="fb-q1"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q1')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q2">
+      <p class="question-text"><strong>2.</strong> La heurística de Nielsen <em>Visibilidad del estado del sistema</em> establece que:</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q2','incorrect','Esa es la heurística de Consistencia y estándares: seguir convenciones del mundo real y de la plataforma.')">A) El sistema debe seguir convenciones y estándares de la plataforma.</button>
+        <button class="option-btn" onclick="answer(this,'q2','correct','Correcto. El sistema siempre debe informar al usuario de lo que ocurre, con retroalimentación apropiada y oportuna.')">B) El sistema debe mantener informado al usuario de lo que ocurre, con retroalimentación oportuna.</button>
+        <button class="option-btn" onclick="answer(this,'q2','incorrect','Esa es la heurística de Control y libertad del usuario: proveer salidas de emergencia cuando el usuario se equivoca.')">C) El sistema debe proveer salidas de emergencia cuando el usuario comete errores.</button>
+        <button class="option-btn" onclick="answer(this,'q2','incorrect','Esa es la heurística de Ayuda a recuperarse de errores: mostrar mensajes de error claros con solución.')">D) El sistema debe mostrar mensajes de error en lenguaje sencillo con solución.</button>
+      </div>
+      <div class="feedback-box" id="fb-q2"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q2')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q3">
+      <p class="question-text"><strong>3.</strong> Un equipo usa wireframes dibujados en papel para validar el flujo de navegación antes de comenzar el desarrollo. ¿Qué tipo de prototipo están utilizando?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q3','incorrect','Los prototipos de alta fidelidad (Figma, Adobe XD) son interactivos y visualmente cercanos al producto final; son costosos y lentos de producir.')">A) Prototipo de alta fidelidad</button>
+        <button class="option-btn" onclick="answer(this,'q3','correct','Correcto. Los prototipos de baja fidelidad (wireframes, papel) son rápidos y económicos; permiten validar flujos y estructura sin invertir en desarrollo.')">B) Prototipo de baja fidelidad</button>
+        <button class="option-btn" onclick="answer(this,'q3','incorrect','Un prototipo funcional tiene lógica de negocio implementada; un wireframe en papel no tiene funcionalidad real.')">C) Prototipo funcional</button>
+        <button class="option-btn" onclick="answer(this,'q3','incorrect','Un mockup es una representación estática de alta fidelidad visual, no un dibujo en papel de bajo detalle.')">D) Mockup estático</button>
+      </div>
+      <div class="feedback-box" id="fb-q3"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q3')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q4">
+      <p class="question-text"><strong>4.</strong> El principio <em>DRY</em> (Don't Repeat Yourself) en diseño de software indica que:</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q4','incorrect','Eso describe el principio YAGNI: no implementes funcionalidad que no se necesita ahora.')">A) No se debe implementar funcionalidad que no se necesita en el momento.</button>
+        <button class="option-btn" onclick="answer(this,'q4','incorrect','Eso describe el principio KISS: mantener los diseños simples.')">B) Los sistemas deben diseñarse de la forma más simple posible.</button>
+        <button class="option-btn" onclick="answer(this,'q4','correct','Correcto. DRY establece que cada pieza de lógica o conocimiento debe tener una única representación en el sistema, evitando la duplicación de código.')">C) Cada pieza de lógica o conocimiento debe tener una única representación en el sistema, evitando duplicación.</button>
+        <button class="option-btn" onclick="answer(this,'q4','incorrect','Eso es una característica de diseño modular (acoplamiento bajo), no el principio DRY.')">D) Los módulos no deben tener dependencias entre sí para facilitar el reemplazo.</button>
+      </div>
+      <div class="feedback-box" id="fb-q4"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q4')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q5">
+      <p class="question-text"><strong>5.</strong> La evaluación heurística de una interfaz se realiza:</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q5','incorrect','Las pruebas de usabilidad con usuarios reales son un método distinto, más costoso, que requiere reclutamiento y sesiones controladas.')">A) Con usuarios reales que completan tareas mientras son observados.</button>
+        <button class="option-btn" onclick="answer(this,'q5','incorrect','Las encuestas post-uso recogen percepciones subjetivas del usuario, no una evaluación sistemática con heurísticas.')">B) A través de encuestas aplicadas a los usuarios después de usar el sistema.</button>
+        <button class="option-btn" onclick="answer(this,'q5','correct','Correcto. La evaluación heurística es realizada por expertos en usabilidad que recorren la interfaz identificando violaciones a las heurísticas establecidas (ej. las 10 de Nielsen).')">C) Por expertos en usabilidad que recorren la interfaz identificando violaciones a heurísticas establecidas.</button>
+        <button class="option-btn" onclick="answer(this,'q5','incorrect','El análisis de métricas de uso (analytics) requiere datos de uso real en producción; no es una evaluación heurística.')">D) Mediante el análisis automático de métricas de uso en producción.</button>
+      </div>
+      <div class="feedback-box" id="fb-q5"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q5')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q6">
+      <p class="question-text"><strong>6.</strong> ¿Cuál heurística de Nielsen aborda la necesidad de que los usuarios puedan deshacer y rehacer acciones fácilmente?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q6','incorrect','Prevención de errores trata de diseñar para evitar que ocurran errores, no de dar una salida cuando ya ocurrieron.')">A) Prevención de errores</button>
+        <button class="option-btn" onclick="answer(this,'q6','incorrect','Flexibilidad y eficiencia se refiere a aceleradores para usuarios expertos (atajos de teclado, macros), no a deshacer acciones.')">B) Flexibilidad y eficiencia</button>
+        <button class="option-btn" onclick="answer(this,'q6','correct','Correcto. Control y libertad del usuario establece que se deben proveer salidas de emergencia, como deshacer/rehacer, para que el usuario pueda rectificar errores.')">C) Control y libertad del usuario</button>
+        <button class="option-btn" onclick="answer(this,'q6','incorrect','Reconocimiento en lugar de recuerdo trata de minimizar la carga de memoria del usuario visibilizando opciones y acciones.')">D) Reconocimiento en lugar de recuerdo</button>
+      </div>
+      <div class="feedback-box" id="fb-q6"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q6')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q7">
+      <p class="question-text"><strong>7.</strong> ¿Cuál es la ventaja principal de los prototipos de <em>alta fidelidad</em> frente a los de baja fidelidad?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q7','incorrect','Es exactamente al revés: los de baja fidelidad son más rápidos y baratos de producir.')">A) Son más rápidos y baratos de producir.</button>
+        <button class="option-btn" onclick="answer(this,'q7','incorrect','Los de baja fidelidad permiten detectar problemas estructurales de navegación de forma más ágil y económica.')">B) Permiten detectar problemas de navegación más rápido y con menor inversión.</button>
+        <button class="option-btn" onclick="answer(this,'q7','correct','Correcto. Los prototipos de alta fidelidad son interactivos y visualmente cercanos al producto final, lo que permite pruebas de usabilidad más realistas y retroalimentación más precisa.')">C) Permiten pruebas de usabilidad más realistas al ser interactivos y visualmente cercanos al producto final.</button>
+        <button class="option-btn" onclick="answer(this,'q7','incorrect','Los prototipos de alta fidelidad son más difíciles de modificar; esa es una desventaja, no una ventaja.')">D) Son más fáciles de modificar durante las iteraciones de diseño.</button>
+      </div>
+      <div class="feedback-box" id="fb-q7"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q7')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q8">
+      <p class="question-text"><strong>8.</strong> El principio <em>YAGNI</em> (You Aren't Gonna Need It) recomienda:</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q8','incorrect','Eso es DRY: evitar la duplicación de lógica o conocimiento.')">A) Evitar duplicar código y centralizar la lógica en un único lugar.</button>
+        <button class="option-btn" onclick="answer(this,'q8','incorrect','Eso es KISS: mantener los diseños lo más simples posible.')">B) Mantener los diseños lo más simples posible, sin complejidad innecesaria.</button>
+        <button class="option-btn" onclick="answer(this,'q8','correct','Correcto. YAGNI establece que no se debe implementar funcionalidad hasta que sea realmente necesaria, evitando la sobre-ingeniería anticipatoria.')">C) No implementar funcionalidad hasta que sea realmente necesaria, evitando la sobre-ingeniería.</button>
+        <button class="option-btn" onclick="answer(this,'q8','incorrect','La reutilización mediante herencia o composición es una práctica de OOP, no la definición de YAGNI.')">D) Reutilizar siempre código existente mediante herencia o composición antes de crear código nuevo.</button>
+      </div>
+      <div class="feedback-box" id="fb-q8"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q8')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q9">
+      <p class="question-text"><strong>9.</strong> Los patrones UX de <em>feedback</em> en interfaces buscan principalmente:</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q9','incorrect','Organizar los elementos de navegación (menús, breadcrumbs, tabs) corresponde a los patrones de navegación, no de feedback.')">A) Organizar de forma clara los elementos de navegación de la interfaz.</button>
+        <button class="option-btn" onclick="answer(this,'q9','incorrect','Facilitar el ingreso de datos (formularios, autocompletado, validación) corresponde a los patrones de entrada de datos.')">B) Facilitar el ingreso de datos por parte del usuario a través de formularios.</button>
+        <button class="option-btn" onclick="answer(this,'q9','correct','Correcto. Los patrones de feedback informan al usuario sobre el resultado de sus acciones: confirmaciones, mensajes de error, indicadores de progreso y notificaciones.')">C) Informar al usuario sobre el resultado de sus acciones: confirmaciones, errores, indicadores de progreso.</button>
+        <button class="option-btn" onclick="answer(this,'q9','incorrect','Los elementos sociales (ratings, comentarios, compartir) corresponden a los patrones de elementos sociales, no de feedback.')">D) Incorporar funcionalidades sociales como valoraciones y comentarios de otros usuarios.</button>
+      </div>
+      <div class="feedback-box" id="fb-q9"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q9')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q10">
+      <p class="question-text"><strong>10.</strong> Un desarrollador mide el tiempo que tarda un usuario nuevo en completar una tarea específica por primera vez. ¿Qué medida de usabilidad está evaluando?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q10','incorrect','La memorabilidad mide qué tan bien un usuario recuerda cómo usar el sistema tras un período sin usarlo.')">A) Memorabilidad</button>
+        <button class="option-btn" onclick="answer(this,'q10','correct','Correcto. El aprendizaje (learnability) mide qué tan fácil es para un nuevo usuario realizar tareas básicas la primera vez que usa el sistema.')">B) Aprendizaje (learnability)</button>
+        <button class="option-btn" onclick="answer(this,'q10','incorrect','La eficiencia mide la velocidad con que usuarios ya expertos completan tareas, no usuarios nuevos.')">C) Eficiencia</button>
+        <button class="option-btn" onclick="answer(this,'q10','incorrect','La satisfacción es una medida subjetiva (percepción del usuario); no se mide cronometrando tareas.')">D) Satisfacción</button>
+      </div>
+      <div class="feedback-box" id="fb-q10"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q10')">Reintentar</button>
+    </div>
+
+  </section>
+
+  <div class="page-nav">
+    <a href="quiz-2-modulos-uml.html" class="btn btn-secondary">← Quiz UML</a>
+    <a href="../../areas/diseno/index.html" class="btn btn-primary">Área 2 · Diseño →</a>
+  </div>
+
+</div>
+
+<script src="../../js/quiz.js"></script>
+</body>
+</html>

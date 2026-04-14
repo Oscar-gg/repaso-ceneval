@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz — Calidad de Software (Semana Tec)</title>
+  <link rel="stylesheet" href="../../css/styles.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a class="nav-brand" href="../../index.html">EGEL Plus ISOFT</a>
+    <button class="hamburger" onclick="toggleMenu()" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-links" id="navLinks">
+      <a href="../../index.html">Inicio</a>
+      <a href="../../areas/gestion/index.html">Gestión</a>
+      <a href="quiz-gestion-1-tiempos-costos-riesgo.html">Quiz Tiempos y Costos</a>
+      <a href="quiz-gestion-3-metodologias.html">Quiz Metodologías</a>
+    </div>
+  </div>
+</nav>
+
+<div class="hero" style="background:linear-gradient(135deg,#2c1a5c 0%,#6a2fa0 100%);">
+  <nav class="breadcrumb">
+    <a href="../../index.html">Inicio</a> ›
+    <a href="../../areas/gestion/index.html">Área 4 · Gestión</a> ›
+    <span>Quiz Calidad de Software</span>
+  </nav>
+  <h1>Quiz · Calidad de Software</h1>
+  <p>Normas ISO · CMMI · SPICE · MoProSoft</p>
+  <div class="badge-row">
+    <span class="badge">10 preguntas</span>
+    <span class="badge">Semana Tec — Presentación 4.2</span>
+  </div>
+</div>
+
+<div class="container">
+
+  <section id="practica">
+    <h2>Práctica <span id="quiz-score"></span></h2>
+
+    <div class="quiz-card" id="q1">
+      <p class="question-text"><strong>1.</strong> ¿Cuál es el propósito de la norma ISO 9000 en el contexto del desarrollo de software?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q1','incorrect','ISO 9000 no define criterios especificos de codificacion; es una norma de gestion de calidad aplicable a cualquier sector, no solo software.')">A) Definir criterios de codificacion y estandares de programacion para software</button>
+        <button class="option-btn" onclick="answer(this,'q1','incorrect','El ciclo de vida del software se describe en ISO 12207, no en ISO 9000.')">B) Describir el ciclo de vida completo del software desde requisitos hasta mantenimiento</button>
+        <button class="option-btn" onclick="answer(this,'q1','correct','Correcto. ISO 9000 proporciona los fundamentos y el vocabulario de los sistemas de gestion de la calidad. Es una norma generica aplicable a cualquier sector (no exclusiva de software) y promueve la mejora continua y el enfoque al cliente.')">C) Proporcionar fundamentos y vocabulario para sistemas de gestion de la calidad en cualquier sector</button>
+        <button class="option-btn" onclick="answer(this,'q1','incorrect','La medicion de caracteristicas de calidad del producto software se cubre en ISO/IEC 9126 o en la familia ISO 25000, no directamente en ISO 9000.')">D) Medir caracteristicas especificas de calidad del producto software</button>
+      </div>
+      <div class="feedback-box" id="fb-q1"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q1')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q2">
+      <p class="question-text"><strong>2.</strong> La norma ISO/IEC 12207 clasifica los procesos del ciclo de vida del software en tres categorías. ¿Cuáles son?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q2','incorrect','Planificacion, ejecucion y control son fases generales de gestion de proyectos, no las categorias de procesos definidas por ISO 12207.')">A) Planificacion, ejecucion y control</button>
+        <button class="option-btn" onclick="answer(this,'q2','incorrect','Analisis, diseno e implementacion son etapas del desarrollo, no las categorias de procesos de ISO 12207.')">B) Analisis, diseno e implementacion</button>
+        <button class="option-btn" onclick="answer(this,'q2','correct','Correcto. ISO/IEC 12207 organiza los procesos del ciclo de vida en: primarios (adquisicion, suministro, desarrollo, operacion, mantenimiento), de soporte (documentacion, gestion de configuracion, aseguramiento de calidad, etc.) y organizacionales (gestion, infraestructura, mejora, recursos humanos).')">C) Primarios, de soporte y organizacionales</button>
+        <button class="option-btn" onclick="answer(this,'q2','incorrect','Funcionales, no funcionales y de restriccion son tipos de requerimientos, no categorias de procesos en ISO 12207.')">D) Funcionales, no funcionales y de restriccion</button>
+      </div>
+      <div class="feedback-box" id="fb-q2"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q2')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q3">
+      <p class="question-text"><strong>3.</strong> La norma ISO/IEC 9126 define seis características de calidad del producto software. ¿Cuáles son?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q3','incorrect','Aunque correctitud y eficiencia son importantes, la lista completa de 6 caracteristicas de ISO 9126 es diferente.')">A) Correctitud, eficiencia, integridad, usabilidad, mantenibilidad y testabilidad</button>
+        <button class="option-btn" onclick="answer(this,'q3','correct','Correcto. ISO/IEC 9126 define 6 caracteristicas: Funcionalidad (que hace el sistema), Confiabilidad (tolerancia a fallas), Usabilidad (facilidad de uso), Eficiencia (desempeno con recursos), Mantenibilidad (facilidad de modificacion) y Portabilidad (capacidad de trasladarse a otro entorno).')">B) Funcionalidad, confiabilidad, usabilidad, eficiencia, mantenibilidad y portabilidad</button>
+        <button class="option-btn" onclick="answer(this,'q3','incorrect','La seguridad es una caracteristica de ISO/IEC 25000 (como subcaracteristica de proteccion), pero no aparece como una de las 6 de ISO 9126.')">C) Funcionalidad, seguridad, usabilidad, desempeno, mantenibilidad y escalabilidad</button>
+        <button class="option-btn" onclick="answer(this,'q3','incorrect','Flexibilidad e interoperabilidad no forman parte de las 6 caracteristicas definidas por ISO 9126.')">D) Flexibilidad, confiabilidad, interoperabilidad, eficiencia, mantenibilidad y portabilidad</button>
+      </div>
+      <div class="feedback-box" id="fb-q3"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q3')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q4">
+      <p class="question-text"><strong>4.</strong> La familia ISO/IEC 25000 (SQuaRE) amplía y reemplaza a ISO 9126. ¿Con cuántas características de calidad trabaja?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q4','incorrect','ISO 9126 define 6 caracteristicas; SQuaRE las amplio a 8 para mayor cobertura.')">A) 6 caracteristicas, las mismas que ISO 9126</button>
+        <button class="option-btn" onclick="answer(this,'q4','incorrect','SQuaRE no llega a 10 caracteristicas; define 8 en su modelo de calidad del producto.')">B) 10 caracteristicas organizadas en 5 divisiones</button>
+        <button class="option-btn" onclick="answer(this,'q4','correct','Correcto. ISO/IEC 25010 (parte de la familia SQuaRE) define 8 caracteristicas de calidad del producto: adecuacion funcional, eficiencia de desempeno, compatibilidad, usabilidad, confiabilidad, seguridad, mantenibilidad y portabilidad.')">C) 8 caracteristicas de calidad del producto</button>
+        <button class="option-btn" onclick="answer(this,'q4','incorrect','5 caracteristicas no corresponde a ningun modelo de la familia SQuaRE.')">D) 5 caracteristicas alineadas con CMMI</button>
+      </div>
+      <div class="feedback-box" id="fb-q4"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q4')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q5">
+      <p class="question-text"><strong>5.</strong> En el modelo CMMI, ¿qué caracteriza al nivel de madurez 3 (Definido)?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q5','incorrect','Los procesos impredecibles y reactivos caracterizan al nivel 1 (Inicial), no al nivel 3.')">A) Los procesos son impredecibles y dependen de heroismo individual</button>
+        <button class="option-btn" onclick="answer(this,'q5','incorrect','Gestionados por proyecto sin estandarizacion organizacional corresponde al nivel 2 (Gestionado), no al nivel 3.')">B) Los procesos son gestionados por proyecto pero sin estandarizacion a nivel organizacional</button>
+        <button class="option-btn" onclick="answer(this,'q5','correct','Correcto. En el nivel 3 (Definido), los procesos estan documentados, estandarizados y adaptados a partir de un conjunto de procesos organizacionales. Todos los proyectos usan versiones adaptadas del proceso estandar de la organizacion.')">C) Los procesos estan documentados, estandarizados y adaptados desde un proceso organizacional definido</button>
+        <button class="option-btn" onclick="answer(this,'q5','incorrect','La medicion cuantitativa y el control estadistico de procesos corresponden al nivel 4 (Gestionado Cuantitativamente), no al nivel 3.')">D) Los procesos se miden cuantitativamente con control estadistico</button>
+      </div>
+      <div class="feedback-box" id="fb-q5"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q5')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q6">
+      <p class="question-text"><strong>6.</strong> ISO/IEC 15504 (SPICE) define niveles de capacidad de proceso numerados del 0 al 5. ¿Qué representa el nivel 0?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q6','incorrect','Un proceso en nivel 0 no esta definido ni gestionado; la definicion completa del proceso corresponde al nivel 3.')">A) El proceso esta completamente definido y documentado</button>
+        <button class="option-btn" onclick="answer(this,'q6','incorrect','Ejecutar el proceso de forma consistente y medible corresponde a niveles 2 o 3, no al nivel 0.')">B) El proceso se ejecuta de forma consistente y medible</button>
+        <button class="option-btn" onclick="answer(this,'q6','correct','Correcto. El nivel 0 (Incompleto) en ISO/IEC 15504 indica que el proceso no se realiza o no alcanza su proposito. No hay evidencia de logro sistematico del objetivo del proceso.')">C) El proceso no se realiza o no alcanza su proposito (nivel incompleto)</button>
+        <button class="option-btn" onclick="answer(this,'q6','incorrect','La optimizacion continua basada en medicion cuantitativa corresponde al nivel 5 (Optimizando), no al nivel 0.')">D) El proceso esta optimizado con base en medicion cuantitativa</button>
+      </div>
+      <div class="feedback-box" id="fb-q6"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q6')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q7">
+      <p class="question-text"><strong>7.</strong> MoProSoft es un modelo de procesos desarrollado especialmente para:</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q7','incorrect','MoProSoft no es una norma internacional de la ISO; es un modelo nacional mexicano publicado como norma NMX.')">A) Grandes corporaciones internacionales alineadas con ISO 9001</button>
+        <button class="option-btn" onclick="answer(this,'q7','incorrect','MoProSoft no esta orientado a proyectos gubernamentales de defensa; su enfoque es la industria de software comercial de pequenas y medianas empresas.')">B) Proyectos gubernamentales de defensa nacional en Mexico</button>
+        <button class="option-btn" onclick="answer(this,'q7','correct','Correcto. MoProSoft fue creado por la industria mexicana de software (con apoyo de la SEP y otros organismos) para atender las necesidades de pequenas y medianas empresas (PyMEs) desarrolladoras de software. Fue publicado como norma mexicana NMX-I-059-NYCE.')">C) Pequenas y medianas empresas (PyMEs) mexicanas desarrolladoras de software</button>
+        <button class="option-btn" onclick="answer(this,'q7','incorrect','Las universidades publicas no son el publico objetivo de MoProSoft, que fue disenado para la industria de software.')">D) Universidades publicas para evaluar proyectos academicos</button>
+      </div>
+      <div class="feedback-box" id="fb-q7"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q7')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q8">
+      <p class="question-text"><strong>8.</strong> ¿Cuál es la diferencia principal entre TSP (Team Software Process) y PSP (Personal Software Process)?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q8','incorrect','Tanto TSP como PSP se pueden aplicar en cualquier tipo de organizacion; la distincion no es por tamano de empresa.')">A) TSP es para grandes empresas y PSP es para startups</button>
+        <button class="option-btn" onclick="answer(this,'q8','incorrect','Ambos procesos (TSP y PSP) se pueden usar con metodologias agiles; esta no es la diferencia principal.')">B) TSP se usa con metodologias agiles y PSP con metodologias en cascada</button>
+        <button class="option-btn" onclick="answer(this,'q8','correct','Correcto. PSP (Personal Software Process) es un marco de trabajo para mejorar las habilidades y el desempeno individual del desarrollador, mientras que TSP (Team Software Process) extiende esos principios al nivel del equipo, guiando a grupos de desarrolladores para planear y gestionar su trabajo colectivamente.')">C) PSP mejora el desempeno individual del desarrollador; TSP extiende esos principios al equipo de trabajo</button>
+        <button class="option-btn" onclick="answer(this,'q8','incorrect','TSP no es una herramienta de documentacion automatica; es un marco de proceso para equipos de desarrollo.')">D) TSP automatiza la documentacion y PSP automatiza las pruebas unitarias</button>
+      </div>
+      <div class="feedback-box" id="fb-q8"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q8')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q9">
+      <p class="question-text"><strong>9.</strong> ¿Qué diferencia al nivel CMMI 5 (Optimizando) del nivel 4 (Gestionado Cuantitativamente)?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q9','incorrect','Documentar procesos es una caracteristica del nivel 3 (Definido), no lo que distingue al nivel 5 del nivel 4.')">A) En el nivel 5 los procesos se documentan por primera vez</button>
+        <button class="option-btn" onclick="answer(this,'q9','incorrect','La medicion cuantitativa ya existe en el nivel 4; el nivel 5 va mas alla e incorpora mejora continua e innovacion.')">B) En el nivel 5 se abandona la medicion cuantitativa para enfocarse en agilidad</button>
+        <button class="option-btn" onclick="answer(this,'q9','incorrect','Certificar proveedores externos no es el criterio que distingue el nivel 5 del nivel 4 en CMMI.')">C) En el nivel 5 se certifica a todos los proveedores externos del proyecto</button>
+        <button class="option-btn" onclick="answer(this,'q9','correct','Correcto. En el nivel 4 (Gestionado Cuantitativamente) los procesos se controlan con tecnicas estadisticas. En el nivel 5 (Optimizando) la organizacion ademas implementa mejora continua e innovacion de forma sistematica, usando los datos para identificar y desplegar mejoras incrementales y disruptivas.')">D) En el nivel 5 la organizacion implementa mejora continua e innovacion sistematica basada en los datos recogidos</button>
+      </div>
+      <div class="feedback-box" id="fb-q9"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q9')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q10">
+      <p class="question-text"><strong>10.</strong> La norma ISO/IEC 33000 amplía a ISO/IEC 15504 (SPICE) incorporando un elemento que los modelos anteriores no consideraban explícitamente. ¿Cuál es?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q10','incorrect','La gestion de riesgos ya estaba cubierta en modelos anteriores como CMMI; no es la novedad principal de ISO/IEC 33000.')">A) La gestion de riesgos del proyecto</button>
+        <button class="option-btn" onclick="answer(this,'q10','incorrect','La medicion de la satisfaccion del cliente tampoco es la novedad exclusiva de ISO/IEC 33000.')">B) La medicion de la satisfaccion del cliente</button>
+        <button class="option-btn" onclick="answer(this,'q10','correct','Correcto. ISO/IEC 33000 incorpora explicitamente la sustentabilidad como dimension de evaluacion de procesos, lo que lo distingue de su predecesor ISO/IEC 15504 y lo alinea con preocupaciones contemporaneas de responsabilidad ambiental y social.')">C) La sustentabilidad como dimension de evaluacion de procesos</button>
+        <button class="option-btn" onclick="answer(this,'q10','incorrect','La integracion con metodologias agiles no es el elemento diferenciador principal de ISO/IEC 33000 respecto a SPICE.')">D) La integracion obligatoria con metodologias agiles como Scrum</button>
+      </div>
+      <div class="feedback-box" id="fb-q10"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q10')">Reintentar</button>
+    </div>
+
+  </section>
+
+  <div class="page-nav">
+    <a class="btn btn-secondary" href="quiz-gestion-1-tiempos-costos-riesgo.html">← Anterior: Tiempos y Costos</a>
+    <a class="btn btn-primary" href="quiz-gestion-3-metodologias.html">Siguiente: Metodologías →</a>
+  </div>
+
+</div>
+
+<script src="../../js/quiz.js"></script>
+</body>
+</html>

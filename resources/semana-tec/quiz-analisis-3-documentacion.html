@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz — Técnicas y Herramientas de Documentación (Semana Tec)</title>
+  <link rel="stylesheet" href="../../css/styles.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a class="nav-brand" href="../../index.html">EGEL Plus ISOFT</a>
+    <button class="hamburger" onclick="toggleMenu()" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-links" id="navLinks">
+      <a href="../../index.html">Inicio</a>
+      <a href="../../areas/analisis/index.html">Análisis</a>
+      <a href="quiz-analisis-1-requerimientos.html">Quiz Requerimientos</a>
+      <a href="quiz-analisis-2-tecnicas.html">Quiz Técnicas</a>
+    </div>
+  </div>
+</nav>
+
+<div class="hero" style="background:linear-gradient(135deg,#1a5c3a 0%,#2e8653 100%);">
+  <nav class="breadcrumb">
+    <a href="../../index.html">Inicio</a> ›
+    <a href="../../areas/analisis/index.html">Área 1 · Análisis</a> ›
+    <span>Quiz Técnicas y Herramientas de Documentación</span>
+  </nav>
+  <h1>Quiz · Técnicas y Herramientas de Documentación</h1>
+  <p>RTM · Casos de uso · Historias de usuario · SRS · Diagrama de contexto</p>
+  <div class="badge-row">
+    <span class="badge">10 preguntas</span>
+    <span class="badge">Semana Tec — Presentación 3</span>
+  </div>
+</div>
+
+<div class="container">
+
+  <section id="practica">
+    <h2>Práctica <span id="quiz-score"></span></h2>
+
+    <div class="quiz-card" id="q1">
+      <p class="question-text"><strong>1.</strong> La trazabilidad hacia adelante (forward traceability) en una RTM sirve principalmente para:</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q1','incorrect','Identificar la causa raiz de un defecto es el proposito de la trazabilidad hacia atras (backward), que va del defecto al requerimiento original.')">A) Identificar la causa raiz de un defecto encontrado en produccion.</button>
+        <button class="option-btn" onclick="answer(this,'q1','correct','Correcto. La trazabilidad hacia adelante parte de los requerimientos hacia los artefactos que los implementan (diseno, codigo, pruebas), verificando que cada requerimiento esta cubierto y que el producto avanza en la direccion correcta.')">B) Verificar que cada requerimiento esta cubierto por artefactos de diseno, codigo y pruebas, confirmando la direccion del producto.</button>
+        <button class="option-btn" onclick="answer(this,'q1','incorrect','Priorizar los requerimientos por impacto es una actividad de analisis, no un proposito de la trazabilidad hacia adelante de la RTM.')">C) Priorizar los requerimientos segun su impacto en el negocio.</button>
+        <button class="option-btn" onclick="answer(this,'q1','incorrect','Documentar las historias de usuario es una tecnica de elicitacion y documentacion, no la funcion de la trazabilidad forward de la RTM.')">D) Documentar las historias de usuario en el formato estandar Como/Deseo/Para.</button>
+      </div>
+      <div class="feedback-box" id="fb-q1"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q1')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q2">
+      <p class="question-text"><strong>2.</strong> En un diagrama de casos de uso UML, ¿cuál simbolo representa al caso de uso (la funcionalidad del sistema)?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q2','incorrect','El rectangulo representa el sistema o el limite del sistema (system boundary), no el caso de uso en si.')">A) Un rectangulo</button>
+        <button class="option-btn" onclick="answer(this,'q2','incorrect','La figura de persona (stickman) representa al actor, es decir, al usuario u otro sistema externo que interactua con el sistema.')">B) Una figura de persona (stickman)</button>
+        <button class="option-btn" onclick="answer(this,'q2','correct','Correcto. El ovalo (elipse) representa el caso de uso en UML. Dentro del ovalo se escribe el nombre de la funcionalidad que el sistema debe proveer.')">C) Un ovalo (elipse)</button>
+        <button class="option-btn" onclick="answer(this,'q2','incorrect','Un rombo se usa en diagramas de actividades para representar un nodo de decision, no en diagramas de casos de uso.')">D) Un rombo</button>
+      </div>
+      <div class="feedback-box" id="fb-q2"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q2')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q3">
+      <p class="question-text"><strong>3.</strong> En un diagrama de casos de uso, la relacion de inclusion (include) significa que:</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q3','incorrect','Esa es la definicion de la relacion extend: el caso de uso base puede opcionalmente ejecutar el caso de uso extendido bajo ciertas condiciones.')">A) Un caso de uso base puede opcionalmente invocar a otro bajo ciertas condiciones.</button>
+        <button class="option-btn" onclick="answer(this,'q3','correct','Correcto. La relacion include indica que el caso de uso base siempre invoca obligatoriamente al caso de uso incluido. Se usa cuando un comportamiento es comun y necesario para varios casos de uso.')">B) Un caso de uso base siempre invoca obligatoriamente a otro como parte de su ejecucion.</button>
+        <button class="option-btn" onclick="answer(this,'q3','incorrect','Esa es la definicion de generalizacion: un caso de uso hijo hereda el comportamiento del padre y puede especializarlo.')">C) Un caso de uso hijo hereda el comportamiento de un caso de uso padre y puede especializarlo.</button>
+        <button class="option-btn" onclick="answer(this,'q3','incorrect','La generalizacion entre actores representa que dos actores tienen el mismo rol, no la relacion include entre casos de uso.')">D) Dos actores tienen el mismo rol y pueden realizar los mismos casos de uso.</button>
+      </div>
+      <div class="feedback-box" id="fb-q3"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q3')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q4">
+      <p class="question-text"><strong>4.</strong> La relacion de extension (extend) en un diagrama de casos de uso se usa cuando:</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q4','incorrect','Un comportamiento comun y obligatorio a multiples casos de uso se modela con include, no extend.')">A) Un comportamiento es comun y obligatorio para varios casos de uso.</button>
+        <button class="option-btn" onclick="answer(this,'q4','incorrect','La herencia de comportamiento entre actores se representa con generalizacion entre actores, no con extend entre casos de uso.')">B) Un actor hereda los permisos y comportamientos de otro actor.</button>
+        <button class="option-btn" onclick="answer(this,'q4','correct','Correcto. La relacion extend modela comportamiento opcional: el caso de uso extensor agrega funcionalidad al caso de uso base solo bajo ciertas condiciones o puntos de extension definidos.')">C) Un caso de uso agrega comportamiento opcional al caso de uso base solo bajo ciertas condiciones.</button>
+        <button class="option-btn" onclick="answer(this,'q4','incorrect','Que un actor pueda realizar varios casos de uso se representa con lineas de asociacion entre el actor y cada caso de uso, no con extend.')">D) Un actor puede desempenar multiples roles dentro del mismo sistema.</button>
+      </div>
+      <div class="feedback-box" id="fb-q4"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q4')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q5">
+      <p class="question-text"><strong>5.</strong> Segun el formato de Mike Cohn, una historia de usuario bien redactada sigue la estructura:</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q5','incorrect','El formato Dado/Cuando/Entonces es el de los criterios de aceptacion en BDD, no el formato de historia de usuario de Mike Cohn.')">A) Dado [contexto], Cuando [accion], Entonces [resultado esperado].</button>
+        <button class="option-btn" onclick="answer(this,'q5','correct','Correcto. El formato de Mike Cohn es: Como [tipo de usuario], Deseo [funcionalidad], Para [beneficio o razon]. Este formato centra la historia en el valor que aporta al usuario.')">B) Como [tipo de usuario], Deseo [funcionalidad], Para [beneficio o razon].</button>
+        <button class="option-btn" onclick="answer(this,'q5','incorrect','El formato El sistema debe [accion] para [actor] es el formato de requerimiento funcional clasico, no una historia de usuario.')">C) El sistema debe [accion] para que [actor] pueda [objetivo].</button>
+        <button class="option-btn" onclick="answer(this,'q5','incorrect','Describir el requerimiento con ID, prioridad y descripcion tecnica es el formato de un elemento del backlog tecnico, no de una historia de usuario de Cohn.')">D) ID [numero], Prioridad [alta/media/baja], Descripcion [detalle tecnico].</button>
+      </div>
+      <div class="feedback-box" id="fb-q5"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q5')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q6">
+      <p class="question-text"><strong>6.</strong> El diagrama de contexto se diferencia del diagrama de casos de uso en que:</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q6','incorrect','El diagrama de casos de uso si muestra las relaciones entre actores y las funcionalidades del sistema.')">A) El diagrama de casos de uso no muestra relaciones entre actores y el sistema.</button>
+        <button class="option-btn" onclick="answer(this,'q6','incorrect','El diagrama de contexto no detalla funciones internas; su limitacion es precisamente que muestra al sistema como caja negra sin describir sus procesos internos.')">B) El diagrama de contexto detalla todas las funciones internas del sistema; el de casos de uso solo muestra actores.</button>
+        <button class="option-btn" onclick="answer(this,'q6','correct','Correcto. El diagrama de contexto muestra el sistema como una caja negra con sus flujos de datos externos (entradas, salidas, fuentes, destinos), sin describir funciones internas. El de casos de uso detalla las interacciones especificas entre actores y funcionalidades.')">C) El diagrama de contexto muestra el sistema como caja negra con flujos externos; el de casos de uso detalla las interacciones especificas entre actores y funcionalidades.</button>
+        <button class="option-btn" onclick="answer(this,'q6','incorrect','Los diagramas de casos de uso si pertenecen al estandar UML; el diagrama de contexto es un concepto de modelado de flujos de datos (DFD de nivel 0).')">D) El diagrama de casos de uso no pertenece al estandar UML; el de contexto si.</button>
+      </div>
+      <div class="feedback-box" id="fb-q6"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q6')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q7">
+      <p class="question-text"><strong>7.</strong> ¿Cuál es el proposito principal del SRS (Software Requirements Specification)?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q7','incorrect','El plan del proyecto con cronograma, costo y recursos es un documento de gestion del proyecto, no el SRS.')">A) Describir el cronograma, costo y recursos necesarios para desarrollar el sistema.</button>
+        <button class="option-btn" onclick="answer(this,'q7','incorrect','El codigo fuente es el producto de la implementacion; el SRS es un documento de requerimientos que precede al desarrollo.')">B) Contener el codigo fuente del sistema y sus pruebas unitarias.</button>
+        <button class="option-btn" onclick="answer(this,'q7','correct','Correcto. El SRS describe que hard el software y como se espera que funcione, documentando los requerimientos funcionales, no funcionales y las restricciones, para satisfacer las necesidades de todos los stakeholders.')">C) Describir que hard el software y como se espera que funcione, documentando requerimientos funcionales y no funcionales para satisfacer a los stakeholders.</button>
+        <button class="option-btn" onclick="answer(this,'q7','incorrect','Los manuales de usuario y guias de instalacion son documentos de soporte al producto final, no el SRS.')">D) Proporcionar el manual de usuario y la guia de instalacion del sistema.</button>
+      </div>
+      <div class="feedback-box" id="fb-q7"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q7')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q8">
+      <p class="question-text"><strong>8.</strong> Segun el estandar IEEE/ANSI 830-1998, ¿en cuál seccion del SRS se documentan los requerimientos funcionales y no funcionales del sistema?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q8','incorrect','La seccion 1 (Introduccion) contiene el proposito del documento, el alcance, definiciones, acronimos y un resumen; no los requerimientos especificos.')">A) Seccion 1: Introduccion</button>
+        <button class="option-btn" onclick="answer(this,'q8','incorrect','La seccion 2 (Descripcion General) incluye la perspectiva del producto, funciones de alto nivel, caracteristicas de usuarios, limitaciones y suposiciones; no los requerimientos detallados.')">B) Seccion 2: Descripcion General</button>
+        <button class="option-btn" onclick="answer(this,'q8','correct','Correcto. La seccion 3 del estandar IEEE 830-1998 se denomina Requerimientos Especificos e incluye los requerimientos funcionales y no funcionales detallados del sistema.')">C) Seccion 3: Requerimientos Especificos</button>
+        <button class="option-btn" onclick="answer(this,'q8','incorrect','La seccion 4 corresponde a los Apendices, con informacion complementaria como glosarios o tablas de datos; no los requerimientos del sistema.')">D) Seccion 4: Apendices</button>
+      </div>
+      <div class="feedback-box" id="fb-q8"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q8')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q9">
+      <p class="question-text"><strong>9.</strong> La trazabilidad hacia atras (backward traceability) en una RTM permite:</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q9','incorrect','Confirmar que todos los requerimientos tienen artefactos asociados es el proposito de la trazabilidad hacia adelante (forward), no la backward.')">A) Confirmar que todos los requerimientos estan cubiertos por casos de prueba.</button>
+        <button class="option-btn" onclick="answer(this,'q9','incorrect','Organizar los requerimientos por prioridad es una actividad de analisis o gestion del backlog, no el proposito de la trazabilidad hacia atras.')">B) Organizar los requerimientos en orden de prioridad para la planeacion de sprints.</button>
+        <button class="option-btn" onclick="answer(this,'q9','correct','Correcto. La trazabilidad hacia atras parte de un defecto, cambio o componente del sistema y lo relaciona con el requerimiento original que lo genero, facilitando el analisis de causa raiz y el control de cambios.')">C) Identificar el requerimiento original que dio origen a un defecto o componente del sistema, facilitando el analisis de causa raiz.</button>
+        <button class="option-btn" onclick="answer(this,'q9','incorrect','Documentar los casos de uso con actores y flujos es una tecnica de documentacion, no el proposito de la trazabilidad hacia atras.')">D) Documentar los casos de uso con sus actores, flujos basicos y flujos alternos.</button>
+      </div>
+      <div class="feedback-box" id="fb-q9"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q9')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q10">
+      <p class="question-text"><strong>10.</strong> ¿Cuál es la principal limitacion del diagrama de contexto como herramienta de documentacion de requerimientos?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q10','incorrect','El diagrama de contexto si muestra las interacciones con entidades externas; es precisamente su proposito principal.')">A) No muestra las interacciones del sistema con entidades externas.</button>
+        <button class="option-btn" onclick="answer(this,'q10','incorrect','El diagrama de contexto si describe los flujos de datos entre el sistema y los actores externos. Lo que no hace es detallar los procesos internos.')">B) No puede representar flujos de datos entre el sistema y los actores externos.</button>
+        <button class="option-btn" onclick="answer(this,'q10','incorrect','El diagrama de contexto si proporciona una vision general del alcance del sistema al mostrar sus limites y las entidades con las que interactua.')">C) No permite visualizar el alcance general del sistema.</button>
+        <button class="option-btn" onclick="answer(this,'q10','correct','Correcto. La principal limitacion del diagrama de contexto es que no describe las funciones o procesos internos del sistema; solo muestra al sistema como una caja negra con sus flujos de entrada y salida externos.')">D) No proporciona detalles sobre las funcionalidades internas del sistema ni sobre sus procesos.</button>
+      </div>
+      <div class="feedback-box" id="fb-q10"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q10')">Reintentar</button>
+    </div>
+
+  </section>
+
+  <div class="page-nav">
+    <a href="quiz-analisis-2-tecnicas.html" class="btn btn-secondary">← Quiz Técnicas</a>
+    <a href="../../areas/analisis/index.html" class="btn btn-primary">Área 1 · Análisis →</a>
+  </div>
+
+</div>
+
+<script src="../../js/quiz.js"></script>
+</body>
+</html>
