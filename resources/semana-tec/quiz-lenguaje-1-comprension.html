@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz — Comprensión Lectora (EGEL Plus)</title>
+  <link rel="stylesheet" href="../../css/styles.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a class="nav-brand" href="../../index.html">EGEL Plus ISOFT</a>
+    <button class="hamburger" onclick="toggleMenu()" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-links" id="navLinks">
+      <a href="../../index.html">Inicio</a>
+      <a href="../../areas/lenguaje/index.html">Lenguaje</a>
+      <a href="quiz-lenguaje-2-redaccion.html">Quiz Redacción</a>
+    </div>
+  </div>
+</nav>
+
+<div class="hero" style="background:linear-gradient(135deg,#0d4d6b 0%,#1a7ba6 100%);">
+  <nav class="breadcrumb">
+    <a href="../../index.html">Inicio</a> ›
+    <a href="../../areas/lenguaje/index.html">Área 5 · Lenguaje</a> ›
+    <span>Quiz Comprensión Lectora</span>
+  </nav>
+  <h1>Quiz · Comprensión Lectora</h1>
+  <p>Identificación · Interpretación · Evaluación · Géneros textuales</p>
+  <div class="badge-row">
+    <span class="badge">10 preguntas</span>
+    <span class="badge">EGEL Plus — Lenguaje y Comunicación</span>
+  </div>
+</div>
+
+<div class="container">
+
+  <section id="practica">
+    <h2>Práctica <span id="quiz-score"></span></h2>
+
+    <!-- ── TEXTO A ── -->
+    <div class="quiz-card" style="background:#f0f7ff;border-left:4px solid #1a7ba6;padding:1rem 1.25rem;margin-bottom:.5rem;">
+      <p style="margin:0;font-size:.9rem;color:#555;font-weight:600;">TEXTO A — Lee el siguiente fragmento y responde las preguntas 1, 2 y 3.</p>
+      <p style="margin:.75rem 0 0;font-size:.95rem;line-height:1.6;">
+        El acceso a Internet ha transformado la manera en que las personas obtienen información. Sin embargo, esta transformación no ha sido equitativa: mientras que los habitantes de zonas urbanas disfrutan de conexiones rápidas y dispositivos modernos, muchas comunidades rurales permanecen al margen de la llamada <em>sociedad del conocimiento</em>. Esta brecha digital no solo limita el acceso a la información, sino que también reproduce y amplifica las desigualdades socioeconómicas preexistentes.
+      </p>
+    </div>
+
+    <div class="quiz-card" id="q1">
+      <p class="question-text"><strong>1.</strong> De acuerdo con el texto, ¿qué ocurre con las comunidades rurales respecto a la transformación digital?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q1','incorrect','El texto no afirma que las comunidades rurales tengan acceso a dispositivos modernos; al contrario, menciona que permanecen al margen.')">A) Disfrutan de conexiones rapidas y dispositivos modernos</button>
+        <button class="option-btn" onclick="answer(this,'q1','correct','Correcto. El texto afirma explicitamente que muchas comunidades rurales permanecen al margen de la sociedad del conocimiento. Esta es una pregunta de identificacion (proceso 1): localizar informacion explicita en el texto.')">B) Permanecen al margen de la sociedad del conocimiento</button>
+        <button class="option-btn" onclick="answer(this,'q1','incorrect','El texto no menciona que las comunidades rurales lideren ninguna iniciativa tecnologica.')">C) Lideran iniciativas de alfabetizacion digital</button>
+        <button class="option-btn" onclick="answer(this,'q1','incorrect','El texto no indica que las comunidades rurales rechacen la tecnologia; habla de una exclusion estructural, no de rechazo voluntario.')">D) Rechazan voluntariamente el uso de Internet</button>
+      </div>
+      <div class="feedback-box" id="fb-q1"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q1')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q2">
+      <p class="question-text"><strong>2.</strong> ¿Cuál es la idea central del fragmento?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q2','incorrect','La velocidad de Internet es un detalle mencionado, pero no la idea central del fragmento.')">A) La velocidad de Internet en zonas urbanas supera a la de zonas rurales</button>
+        <button class="option-btn" onclick="answer(this,'q2','incorrect','El texto no propone soluciones; describe una situacion. Ademas, mencionar programas gubernamentales no corresponde a lo que se dice.')">B) Los programas gubernamentales deben garantizar acceso a Internet en zonas rurales</button>
+        <button class="option-btn" onclick="answer(this,'q2','correct','Correcto. Esta es una pregunta de interpretacion (proceso 2). La idea central integra los tres enunciados del parrafo: la transformacion digital existe pero es desigual, excluye a comunidades rurales y esa exclusion agrava las desigualdades socioeconomicas previas.')">C) La transformacion digital es inequitativa y agrava las desigualdades socioeconomicas preexistentes</button>
+        <button class="option-btn" onclick="answer(this,'q2','incorrect','La comparacion entre regiones es un recurso argumentativo del texto, pero no la idea central que el autor quiere comunicar.')">D) Las diferencias tecnologicas entre paises desarrollados y en desarrollo son inevitables</button>
+      </div>
+      <div class="feedback-box" id="fb-q2"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q2')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q3">
+      <p class="question-text"><strong>3.</strong> ¿Cuál es el propósito del autor al escribir este fragmento?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q3','incorrect','El texto no da instrucciones para conectarse a Internet ni es un manual de procedimientos; su tono es critico-analitico.')">A) Instruir al lector sobre como conectarse a Internet en zonas rurales</button>
+        <button class="option-btn" onclick="answer(this,'q3','incorrect','El texto no narra una historia ni describe experiencias personales; es un texto expositivo-argumentativo.')">B) Narrar la experiencia personal de un habitante rural sin acceso digital</button>
+        <button class="option-btn" onclick="answer(this,'q3','incorrect','Celebrar los avances tecnologicos seria contradictorio con el tono critico del fragmento, que senal que la transformacion no ha sido equitativa.')">C) Celebrar los avances tecnologicos que Internet ha traido a la sociedad</button>
+        <button class="option-btn" onclick="answer(this,'q3','correct','Correcto. Esta es una pregunta de evaluacion (proceso 3). El autor usa datos y argumentos para visibilizar y criticar la desigualdad en el acceso digital, con el proposito de sensibilizar al lector sobre las implicaciones socioeconomicas de la brecha digital.')">D) Visibilizar y criticar la desigualdad en el acceso a la tecnologia y sus implicaciones sociales</button>
+      </div>
+      <div class="feedback-box" id="fb-q3"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q3')">Reintentar</button>
+    </div>
+
+    <!-- ── TEXTO B ── -->
+    <div class="quiz-card" style="background:#f0f7ff;border-left:4px solid #1a7ba6;padding:1rem 1.25rem;margin-bottom:.5rem;">
+      <p style="margin:0;font-size:.9rem;color:#555;font-weight:600;">TEXTO B — Lee el siguiente fragmento y responde las preguntas 4 y 5.</p>
+      <p style="margin:.75rem 0 0;font-size:.95rem;line-height:1.6;">
+        Era la tercera vez esa semana que Renata llegaba tarde al laboratorio. Sus colegas ya no preguntaban; sabían que, si ella llegaba con los ojos brillantes y esa sonrisa apenas disimulada, algo había encontrado en los datos. Y esta mañana, sus manos temblaban ligeramente mientras encendía el proyector.
+        —Creo que lo tenemos —dijo, sin más preámbulo.
+        Nadie preguntó qué. Todos lo sabían.
+      </p>
+    </div>
+
+    <div class="quiz-card" id="q4">
+      <p class="question-text"><strong>4.</strong> Según el texto, ¿por qué los colegas de Renata no le preguntaban la razón de sus llegadas tarde?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q4','incorrect','El texto no menciona que sus colegas estuvieran enojados; la descripcion sugiere comprension y anticipacion, no molestia.')">A) Estaban enojados con ella por su falta de puntualidad</button>
+        <button class="option-btn" onclick="answer(this,'q4','correct','Correcto. Identificacion (proceso 1): el texto dice explicitamente que sus colegas sabian que cuando Renata llegaba con ojos brillantes y esa sonrisa, es porque habia encontrado algo en los datos. Por eso no preguntaban.')">B) Sabian que cuando llegaba con esa actitud, significaba que habia encontrado algo importante en los datos</button>
+        <button class="option-btn" onclick="answer(this,'q4','incorrect','El texto no menciona ninguna norma de puntualidad ni reglas del laboratorio.')">C) Una norma del laboratorio prohibia hacer preguntas personales</button>
+        <button class="option-btn" onclick="answer(this,'q4','incorrect','El texto no indica que los colegas ignoraran a Renata; al contrario, la observan y comprenden sus senales.')">D) No se daban cuenta de que ella llegaba tarde</button>
+      </div>
+      <div class="feedback-box" id="fb-q4"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q4')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q5">
+      <p class="question-text"><strong>5.</strong> ¿Qué se puede inferir de la frase "Nadie preguntó qué. Todos lo sabían"?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q5','incorrect','El texto no sugiere desinteres; la atencion del equipo hacia Renata y los temblores de sus manos indican que todos estan muy involucrados.')">A) El equipo era indiferente a los resultados de la investigacion</button>
+        <button class="option-btn" onclick="answer(this,'q5','incorrect','El texto no da indicios de que el descubrimiento fuera negativo; el tono es de expectativa y emocion positiva.')">B) El descubrimiento era negativo y todos preferian no confirmarlo</button>
+        <button class="option-btn" onclick="answer(this,'q5','correct','Correcto. Interpretacion (proceso 2): la inferencia correcta es que el equipo comparte un objetivo comun durante tanto tiempo que no necesitan palabras para entenderse. La frase condensa la expectativa colectiva y la comprension tacita de lo que significa el anuncio de Renata.')">C) El equipo compartia un objetivo comun y entendia tacitamente el significado del anuncio</button>
+        <button class="option-btn" onclick="answer(this,'q5','incorrect','El texto no da indicios de secretismo ni de planes individuales; la atmosfera es de equipo cohesionado.')">D) Cada miembro del equipo tenia planes distintos con los resultados</button>
+      </div>
+      <div class="feedback-box" id="fb-q5"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q5')">Reintentar</button>
+    </div>
+
+    <!-- ── Preguntas independientes ── -->
+    <div class="quiz-card" id="q6">
+      <p class="question-text"><strong>6.</strong> Un texto que analiza y evalúa críticamente una obra literaria o científica reciente, presentando sus principales aportaciones y limitaciones para orientar a posibles lectores, se denomina:</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q6','incorrect','El ensayo literario expresa la perspectiva personal del autor sobre un tema; no tiene la funcion de orientar sobre si leer o no una obra especifica.')">A) Ensayo literario</button>
+        <button class="option-btn" onclick="answer(this,'q6','incorrect','La nota informativa reporta hechos de actualidad de forma objetiva y breve; no evalua obras ni guia lectores.')">B) Nota informativa</button>
+        <button class="option-btn" onclick="answer(this,'q6','correct','Correcto. La resena academica (o critica) analiza y valora una obra (libro, pelicula, articulo), presenta sus aportaciones y limitaciones, y tiene la funcion de orientar al lector potencial. Es un genero textual con estructura especifica: presentacion, analisis, valoracion y recomendacion.')">C) Reseña academica</button>
+        <button class="option-btn" onclick="answer(this,'q6','incorrect','El articulo de investigacion reporta resultados de un estudio empirico original; no tiene como funcion principal evaluar el trabajo de otro.')">D) Articulo de investigacion</button>
+      </div>
+      <div class="feedback-box" id="fb-q6"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q6')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q7">
+      <p class="question-text"><strong>7.</strong> En el EGEL Plus, los reactivos de comprensión lectora se agrupan en tres procesos cognitivos. ¿A qué proceso pertenece la tarea "identificar el significado de una expresión a partir del contexto del texto"?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q7','incorrect','El proceso 1 (Identificacion) localiza informacion explicita, literal. Inferir significado por contexto implica ir mas alla de lo literal.')">A) Proceso 1 — Identificacion de informacion explicita</button>
+        <button class="option-btn" onclick="answer(this,'q7','correct','Correcto. El proceso 2 (Interpretacion) incluye tareas como inferir el significado de palabras o expresiones por contexto, determinar la idea central, deducir informacion implicita y establecer relaciones entre partes del texto. Requiere ir mas alla de lo literal.')">B) Proceso 2 — Interpretacion e inferencia</button>
+        <button class="option-btn" onclick="answer(this,'q7','incorrect','El proceso 3 (Evaluacion) implica emitir juicios sobre el texto: valorar la pertinencia de un ejemplo, identificar el proposito del autor o reconocer la paradoja de un argumento.')">C) Proceso 3 — Evaluacion y juicio critico</button>
+        <button class="option-btn" onclick="answer(this,'q7','incorrect','No existe un proceso 4 en la clasificacion de comprension lectora del EGEL Plus; solo hay tres procesos.')">D) Proceso 4 — Analisis de estructura textual</button>
+      </div>
+      <div class="feedback-box" id="fb-q7"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q7')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q8">
+      <p class="question-text"><strong>8.</strong> En los reactivos tipo <em>multirreactivo</em> del EGEL Plus, ¿cuál es la estrategia correcta para abordar el estímulo compartido?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q8','incorrect','Leer solo la primera pregunta antes de ver el texto reduce la comprension; el texto debe leerse completo para responder cualquiera de las preguntas asociadas.')">A) Leer la primera pregunta y luego buscar solo esa respuesta en el texto</button>
+        <button class="option-btn" onclick="answer(this,'q8','incorrect','Responder de memoria sin leer el texto en el examen es riesgoso; el examen siempre incluye informacion especifica del estimulo que no puede saberse de antemano.')">B) Responder todas las preguntas de memoria sin releer el estimulo</button>
+        <button class="option-btn" onclick="answer(this,'q8','correct','Correcto. La estrategia correcta para los multirreactivos es leer el estimulo completo antes de responder cualquier pregunta. Las preguntas son independientes entre si pero dependen del mismo texto. Si hay duda, se puede volver al estimulo para verificar la informacion antes de seleccionar la opcion.')">C) Leer el estimulo completo antes de responder; volver al texto para verificar cada respuesta</button>
+        <button class="option-btn" onclick="answer(this,'q8','incorrect','Omitir el estimulo y responder solo por las opciones es una estrategia de adivinanza, no de comprension lectora.')">D) Omitir el estimulo y responder unicamente con base en las opciones disponibles</button>
+      </div>
+      <div class="feedback-box" id="fb-q8"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q8')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q9">
+      <p class="question-text"><strong>9.</strong> Un texto con estructura de introducción, desarrollo y conclusión, donde el autor argumenta su postura personal ante un tema cultural o social, recurriendo a ejemplos, citas y reflexiones, corresponde al género:</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q9','incorrect','La convocatoria es un genero funcional que invita a participar en un proceso (concurso, cargo, etc.); no argumenta postura personal ante temas culturales.')">A) Convocatoria</button>
+        <button class="option-btn" onclick="answer(this,'q9','incorrect','El cuento es un genero narrativo literario con personajes, trama y desenlace; no tiene la estructura argumentativa descrita.')">B) Cuento</button>
+        <button class="option-btn" onclick="answer(this,'q9','correct','Correcto. El ensayo es el genero argumentativo por excelencia: el autor defiende una tesis personal sobre un tema cultural, social o intelectual, apoyandose en argumentos, ejemplos, reflexiones y citas. Tiene estructura de introduccion (tesis), desarrollo (argumentos) y conclusion (sintesis/valoracion).')">C) Ensayo</button>
+        <button class="option-btn" onclick="answer(this,'q9','incorrect','El articulo de investigacion reporta un estudio empirico con metodologia, resultados y discusion; su objetivo es informar sobre hallazgos, no argumentar una postura personal.')">D) Articulo de investigacion</button>
+      </div>
+      <div class="feedback-box" id="fb-q9"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q9')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q10">
+      <p class="question-text"><strong>10.</strong> Lee el siguiente enunciado: <em>"El autor afirma que la tecnología resuelve todos los problemas sociales, pero a lo largo del texto presenta evidencia de que la tecnología también genera nuevas desigualdades."</em> ¿A qué proceso de comprensión lectora corresponde identificar esta contradicción?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q10','incorrect','El proceso 1 localiza informacion explicita, literal. Identificar una contradiccion entre lo que el autor afirma y la evidencia que presenta requiere ir mas alla de lo literal.')">A) Proceso 1 — porque se localiza informacion explicita del texto</button>
+        <button class="option-btn" onclick="answer(this,'q10','incorrect','El proceso 2 infiere significados implicitos, pero la deteccion de una contradiccion entre tesis y evidencia requiere ademas un juicio critico sobre la solidez del argumento.')">B) Proceso 2 — porque se infiere informacion implicita entre parrafos</button>
+        <button class="option-btn" onclick="answer(this,'q10','correct','Correcto. Detectar que los argumentos o la evidencia contradicen la tesis del autor es una tarea de evaluacion (proceso 3). Este proceso implica emitir juicios criticos: valorar la coherencia interna del texto, identificar paradojas o falacias, y reconocer el proposito real del autor mas alla de lo que declara.')">C) Proceso 3 — porque se evalua la coherencia entre la tesis del autor y la evidencia que presenta</button>
+        <button class="option-btn" onclick="answer(this,'q10','incorrect','No existe un proceso 4 en la clasificacion de comprension lectora del EGEL Plus.')">D) Proceso 4 — porque se analiza la estructura retorica del texto</button>
+      </div>
+      <div class="feedback-box" id="fb-q10"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q10')">Reintentar</button>
+    </div>
+
+  </section>
+
+  <div class="page-nav">
+    <span></span>
+    <a class="btn btn-primary" href="quiz-lenguaje-2-redaccion.html">Siguiente: Redacción →</a>
+  </div>
+
+</div>
+
+<script src="../../js/quiz.js"></script>
+</body>
+</html>

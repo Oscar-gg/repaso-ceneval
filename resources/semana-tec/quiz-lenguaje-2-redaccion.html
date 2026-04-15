@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz — Redacción Indirecta (EGEL Plus)</title>
+  <link rel="stylesheet" href="../../css/styles.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a class="nav-brand" href="../../index.html">EGEL Plus ISOFT</a>
+    <button class="hamburger" onclick="toggleMenu()" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-links" id="navLinks">
+      <a href="../../index.html">Inicio</a>
+      <a href="../../areas/lenguaje/index.html">Lenguaje</a>
+      <a href="quiz-lenguaje-1-comprension.html">Quiz Comprensión</a>
+    </div>
+  </div>
+</nav>
+
+<div class="hero" style="background:linear-gradient(135deg,#0d4d6b 0%,#1a7ba6 100%);">
+  <nav class="breadcrumb">
+    <a href="../../index.html">Inicio</a> ›
+    <a href="../../areas/lenguaje/index.html">Área 5 · Lenguaje</a> ›
+    <span>Quiz Redacción Indirecta</span>
+  </nav>
+  <h1>Quiz · Redacción Indirecta</h1>
+  <p>Dimensión comunicativa · Gramatical · Ortográfica</p>
+  <div class="badge-row">
+    <span class="badge">10 preguntas</span>
+    <span class="badge">EGEL Plus — Lenguaje y Comunicación</span>
+  </div>
+</div>
+
+<div class="container">
+
+  <section id="practica">
+    <h2>Práctica <span id="quiz-score"></span></h2>
+
+    <!-- ── DIMENSIÓN COMUNICATIVA ── -->
+    <div class="quiz-card" id="q1">
+      <p class="question-text"><strong>1.</strong> Un estudiante universitario debe redactar el resumen ejecutivo de su tesis de licenciatura para incluirlo en el protocolo de investigación que entregará a su comité evaluador. ¿Cuál de las siguientes opciones es más adecuada para ese fragmento?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q1','incorrect','El registro informal y el uso de primera persona plural sin estructura academica no son adecuados para un protocolo de investigacion que sera evaluado por un comite.')">A) En este trabajo queremos hablar de como el software falla y por que a veces los proyectos salen mal, algo que nos paso en clase.</button>
+        <button class="option-btn" onclick="answer(this,'q1','correct','Correcto. Esta opcion emplea el registro formal especializado (dimension comunicativa), usa vocabulario tecnico preciso (modelos de estimacion, factores de riesgo, precision predictiva), presenta el objeto de estudio con claridad y es coherente con el genero textual de un protocolo de investigacion academico.')">B) La presente investigacion analiza los principales modelos de estimacion de esfuerzo en proyectos de software, con el objetivo de determinar los factores de riesgo que afectan su precision predictiva.</button>
+        <button class="option-btn" onclick="answer(this,'q1','incorrect','Aunque usa primera persona singular, el tono conversacional y la vaguedad del planteamiento no corresponden al registro formal de un protocolo de investigacion.')">C) Yo decidí estudiar por que los proyectos de software fallan porque es algo que me parece muy interesante y creo que puede ser util para las empresas.</button>
+        <button class="option-btn" onclick="answer(this,'q1','incorrect','Usar preguntas retorica informales y exclamaciones no corresponde al registro de un documento academico formal.')">D) ¿Sabias que muchos proyectos de software fracasan? En este trabajo te explicamos por que sucede eso y como podemos evitarlo!</button>
+      </div>
+      <div class="feedback-box" id="fb-q1"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q1')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q2">
+      <p class="question-text"><strong>2.</strong> Un texto que convoca a profesionales del área de tecnología a participar en un congreso, indicando fechas, requisitos de ponencia y proceso de registro, corresponde al género textual:</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q2','incorrect','El ensayo argumenta una postura personal ante un tema; no tiene como funcion primaria convocar ni establecer requisitos de participacion.')">A) Ensayo argumentativo</button>
+        <button class="option-btn" onclick="answer(this,'q2','incorrect','La nota informativa reporta hechos de actualidad; no invita a participar ni establece procesos de registro.')">B) Nota informativa</button>
+        <button class="option-btn" onclick="answer(this,'q2','correct','Correcto. La convocatoria es el genero funcional cuya proposito principal es invitar a un publico especifico a participar en un evento, concurso o proceso, estableciendo las condiciones, requisitos y fechas del mismo. Tiene estructura fija: nombre del evento, publico, requisitos, fechas y datos de contacto.')">C) Convocatoria</button>
+        <button class="option-btn" onclick="answer(this,'q2','incorrect','La resena academica evalua y critica una obra; no convoca ni establece requisitos de participacion en un evento.')">D) Reseña academica</button>
+      </div>
+      <div class="feedback-box" id="fb-q2"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q2')">Reintentar</button>
+    </div>
+
+    <!-- ── DIMENSIÓN GRAMATICAL ── -->
+    <div class="quiz-card" id="q3">
+      <p class="question-text"><strong>3.</strong> Elige la opción que resuelve correctamente la concordancia en el siguiente fragmento: <em>"Tanto la directora como el jefe de proyecto ___ que el sistema necesita más pruebas."</em></p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q3','incorrect','Con sujeto compuesto (dos personas), el verbo debe ir en plural. Considera (singular) no concuerda con el sujeto compuesto.')">A) considera</button>
+        <button class="option-btn" onclick="answer(this,'q3','correct','Correcto. Cuando el sujeto esta compuesto por dos o mas elementos unidos con la estructura tanto...como, el verbo debe ir en tercera persona del plural, porque el sujeto es plural (la directora + el jefe de proyecto = ellos). La forma correcta es consideran.')">B) consideran</button>
+        <button class="option-btn" onclick="answer(this,'q3','incorrect','Consideramos implica primera persona del plural (nosotros), que no corresponde al sujeto de la oracion (la directora y el jefe de proyecto).')">C) consideramos</button>
+        <button class="option-btn" onclick="answer(this,'q3','incorrect','Considereis es una forma del subjuntivo de segunda persona del plural (vosotros), que no corresponde al sujeto ni al modo indicativo del enunciado.')">D) considereis</button>
+      </div>
+      <div class="feedback-box" id="fb-q3"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q3')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q4">
+      <p class="question-text"><strong>4.</strong> Elige el marcador textual que establece una relación de <em>contraste</em> en el siguiente fragmento: <em>"El sistema pasó todas las pruebas de integración; ___, en producción presentó errores críticos."</em></p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q4','incorrect','Por lo tanto introduce una consecuencia o conclusion logica, no un contraste. No es adecuado si lo que viene es opuesto a lo anterior.')">A) por lo tanto</button>
+        <button class="option-btn" onclick="answer(this,'q4','incorrect','Asimismo indica adicion o suma de ideas del mismo tipo; no establece contraste entre las dos partes.')">B) asimismo</button>
+        <button class="option-btn" onclick="answer(this,'q4','correct','Correcto. Sin embargo es un marcador de contraste o concesion: introduce una idea que se opone o contradice a la anterior. En este caso, el buen resultado en pruebas contrasta con los errores en produccion. Otros marcadores de contraste son: no obstante, a pesar de ello, con todo.')">C) sin embargo</button>
+        <button class="option-btn" onclick="answer(this,'q4','incorrect','En consecuencia introduce el resultado o efecto de lo anterior, que es lo opuesto a contrastar; aqui no es logico que los errores sean consecuencia de pasar las pruebas.')">D) en consecuencia</button>
+      </div>
+      <div class="feedback-box" id="fb-q4"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q4')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q5">
+      <p class="question-text"><strong>5.</strong> Identifica el error de cohesión en el siguiente párrafo y elige la versión corregida: <em>"El equipo presentó el prototipo. El equipo recibió retroalimentación positiva. El equipo decidió avanzar a la siguiente etapa."</em></p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q5','incorrect','Repetir exactamente el mismo sujeto tres veces produce un texto mecanico y con escasa cohesion. El error original persiste.')">A) El equipo presentó el prototipo. El equipo recibió retroalimentacion positiva. El equipo decidio avanzar.</button>
+        <button class="option-btn" onclick="answer(this,'q5','correct','Correcto. El error es la repeticion innecesaria del sustantivo sujeto (El equipo) en cada oracion. La cohesion gramatical se logra mediante la sustitucion pronominal y la elipsis: se introduce el referente (El equipo) y luego se usa un pronombre (este) o se elide el sujeto en los verbos subsiguientes (recibio / decidio sin sujeto explicito).')">B) El equipo presentó el prototipo; este recibio retroalimentacion positiva y decidio avanzar a la siguiente etapa.</button>
+        <button class="option-btn" onclick="answer(this,'q5','incorrect','Cambiar el orden de las oraciones no corrige el problema de cohesion; la repeticion del sujeto sigue siendo el error principal.')">C) El prototipo fue presentado. Recibio retroalimentacion. Avanzar era la decision del equipo.</button>
+        <button class="option-btn" onclick="answer(this,'q5','incorrect','Aunque se reduce la repeticion, empezar con Los miembros introduce un referente nuevo sin necesidad; la elipsis o el pronombre son mas cohesivos y naturales.')">D) El equipo presentó el prototipo. Los miembros recibieron retroalimentacion positiva. Ellos decidieron avanzar.</button>
+      </div>
+      <div class="feedback-box" id="fb-q5"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q5')">Reintentar</button>
+    </div>
+
+    <!-- ── DIMENSIÓN ORTOGRÁFICA ── -->
+    <div class="quiz-card" id="q6">
+      <p class="question-text"><strong>6.</strong> Elige la opción con el uso correcto de la tilde diacrítica en todas las palabras destacadas: <em>"___ dijo que ___ libro no era ___."</em> (la primera persona habla de pertenencia y certeza)</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q6','incorrect','Tu sin tilde es el posesivo (tu libro). El es articulo sin tilde. Mio no tiene tilde diacritica en cuestion. La primera casilla necesita el pronombre personal Tu con tilde.')">A) Tu — el — mio</button>
+        <button class="option-btn" onclick="answer(this,'q6','correct','Correcto. Tu con tilde (pronombre personal sujeto, equivale a usted), el sin tilde (articulo definido que acompana a libro), mio (pronombre posesivo, sin tilde diacritica, indica pertenencia al hablante). La frase completa: Tu dijiste que el libro no era mio.')">B) Tú — el — mío</button>
+        <button class="option-btn" onclick="answer(this,'q6','incorrect','Tu con tilde + el con tilde (pronombre masculino, no el articulo) + mi sin tilde (posesivo adjetivo) produce una combinacion incorrecta para el sentido de la frase.')">C) Tú — él — mi</button>
+        <button class="option-btn" onclick="answer(this,'q6','incorrect','Tu sin tilde (posesivo) + el sin tilde (articulo) + mi sin tilde (posesivo) es incorrecto: la primera casilla requiere el pronombre personal Tu con tilde.')">D) Tu — el — mi</button>
+      </div>
+      <div class="feedback-box" id="fb-q6"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q6')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q7">
+      <p class="question-text"><strong>7.</strong> Elige la opción que usa correctamente <em>sé / se</em> y <em>más / mas</em> en el siguiente fragmento: <em>"No ___ si llegaras a tiempo, ___ espero que no faltes."</em></p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q7','incorrect','Se sin tilde es pronombre reflexivo o impersonal (se fue, se dice); aqui funciona como forma del verbo saber (primera persona del singular del presente), que requiere tilde. Mas sin tilde es la conjuncion adversativa correcta para este contexto.')">A) se — mas</button>
+        <button class="option-btn" onclick="answer(this,'q7','incorrect','Se sin tilde es pronombre, no el verbo saber. Mas con tilde es el adverbio de cantidad (mas rapido), que no corresponde al sentido adversativo de pero.')">B) se — más</button>
+        <button class="option-btn" onclick="answer(this,'q7','correct','Correcto. Se con tilde es la primera persona del singular del verbo saber (yo se = yo conozco/sé). Mas sin tilde es la conjuncion adversativa equivalente a pero (literaria, formal). La frase: No se si llegaras a tiempo, mas espero que no faltes.')">C) sé — mas</button>
+        <button class="option-btn" onclick="answer(this,'q7','incorrect','Se con tilde es correcto para el verbo saber. Mas con tilde es el adverbio de cantidad (mas libros), no la conjuncion adversativa que necesita la frase.')">D) sé — más</button>
+      </div>
+      <div class="feedback-box" id="fb-q7"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q7')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q8">
+      <p class="question-text"><strong>8.</strong> ¿Cuál de las siguientes oraciones usa correctamente el acento en la palabra <em>aún / aun</em>?</p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q8','incorrect','En esta oracion, aun equivale a incluso (aun si = incluso si), por lo que no lleva tilde. La opcion es incorrecta.')">A) Aún si falla el servidor, el sistema debe responder.</button>
+        <button class="option-btn" onclick="answer(this,'q8','incorrect','Aun sin tilde significa incluso o hasta. Pero en la oracion el sentido es todavia (el proyecto no ha terminado todavia), por lo que requiere tilde: aun.')">B) Aun no han entregado el informe final del proyecto.</button>
+        <button class="option-btn" onclick="answer(this,'q8','correct','Correcto. Aun con tilde equivale a todavia (aun no han entregado = todavia no han entregado). Sin tilde, aun equivale a incluso o hasta. La regla: si puedes sustituirla por todavia, lleva tilde; si puedes sustituirla por incluso, no lleva tilde.')">C) Aún no han entregado el informe final del proyecto.</button>
+        <button class="option-btn" onclick="answer(this,'q8','incorrect','Aun con tilde (todavia) no corresponde aqui porque el sentido es incluso los expertos no lo saben. La forma correcta seria aun sin tilde.')">D) Aún los expertos en seguridad desconocen el origen del ataque.</button>
+      </div>
+      <div class="feedback-box" id="fb-q8"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q8')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q9">
+      <p class="question-text"><strong>9.</strong> Elige la opción con el uso correcto de la coma en la siguiente oración: <em>"Los módulos de autenticación, autorización y registro de auditoría ___ fueron refactorizados durante el sprint."</em></p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q9','incorrect','Colocar una coma antes del verbo (fueron) separa el sujeto de su predicado, lo cual es un error ortografico en español.')">A) Los modulos de autenticacion, autorizacion y registro de auditoria, fueron refactorizados durante el sprint.</button>
+        <button class="option-btn" onclick="answer(this,'q9','incorrect','Agregar coma despues del verbo (refactorizados,) no tiene justificacion gramatical; el complemento circunstancial no requiere coma en esta posicion.')">B) Los modulos de autenticacion, autorizacion y registro de auditoria fueron refactorizados, durante el sprint.</button>
+        <button class="option-btn" onclick="answer(this,'q9','correct','Correcto. Esta es la forma correcta. Las comas separan los elementos de una enumeracion (autenticacion, autorizacion y registro), pero no se pone coma antes del verbo (fueron) porque eso separaria el sujeto del predicado. Tampoco se pone coma antes del complemento circunstancial en esta posicion.')">C) Los modulos de autenticacion, autorizacion y registro de auditoria fueron refactorizados durante el sprint.</button>
+        <button class="option-btn" onclick="answer(this,'q9','incorrect','No usar ninguna coma en la enumeracion de tres o mas elementos es un error: los elementos de una lista deben separarse con coma.')">D) Los modulos de autenticacion autorizacion y registro de auditoria fueron refactorizados durante el sprint.</button>
+      </div>
+      <div class="feedback-box" id="fb-q9"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q9')">Reintentar</button>
+    </div>
+
+    <div class="quiz-card" id="q10">
+      <p class="question-text"><strong>10.</strong> Elige la palabra que mantiene el sentido del fragmento y es el sinónimo más preciso para el contexto: <em>"La documentación técnica debe ser ___ para que cualquier desarrollador pueda incorporarse al proyecto sin necesidad de asistencia adicional."</em></p>
+      <div class="options">
+        <button class="option-btn" onclick="answer(this,'q10','incorrect','Abundante hace referencia a la cantidad de documentacion, no a su calidad para ser comprendida sin ayuda. Una documentacion puede ser abundante y aun asi confusa.')">A) abundante</button>
+        <button class="option-btn" onclick="answer(this,'q10','incorrect','Extensa tambien refiere a la cantidad (longitud), no a la claridad o autonomia que permite al lector entenderla sin asistencia.')">B) extensa</button>
+        <button class="option-btn" onclick="answer(this,'q10','correct','Correcto. Autoexplicativa (o autosuficiente) significa que el documento contiene toda la informacion necesaria para ser comprendido sin necesidad de apoyo externo, lo cual es exactamente lo que el contexto requiere: que cualquier desarrollador pueda incorporarse sin asistencia adicional.')">C) autoexplicativa</button>
+        <button class="option-btn" onclick="answer(this,'q10','incorrect','Detallada refiere a la precision y nivel de especificidad, pero no garantiza que sea comprensible de forma autonoma sin asistencia. Un documento puede ser muy detallado y aun necesitar orientacion para interpretarse.')">D) detallada</button>
+      </div>
+      <div class="feedback-box" id="fb-q10"></div>
+      <button class="btn btn-sm btn-secondary" style="margin-top:.5rem;" onclick="resetQ('q10')">Reintentar</button>
+    </div>
+
+  </section>
+
+  <div class="page-nav">
+    <a class="btn btn-secondary" href="quiz-lenguaje-1-comprension.html">← Anterior: Comprensión Lectora</a>
+    <span></span>
+  </div>
+
+</div>
+
+<script src="../../js/quiz.js"></script>
+</body>
+</html>
